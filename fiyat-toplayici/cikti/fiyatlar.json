@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-11-29T05:03:14.288Z",
+  "guncelleme": "2026-11-29T05:04:34.157Z",
   "fiyatlar": {
     "matkap": [
       {
@@ -1320,6 +1320,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "pamuk": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 74.95,
+        "url": "https://www.trendyol.com/papatya/hidrofil-pamuk-100-gr-p-109598549",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "pasif-buzzer": [
       {
         "magaza": "Hepsiburada",
@@ -1438,6 +1446,14 @@
         "fiyat": 209.93,
         "url": "https://www.hepsiburada.com/senpai-potikareli-5-li-pamuklu-beslenme-sunum-ortusu-kurulama-bezi-servis-pecetesi-mutfak-havlusu-renkli-p-HBCV0000DEB6M2",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "toka": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 153.97,
+        "url": "https://www.trendyol.com/e-tuhafiye/6-adet-pirinc-renk-cok-amacli-ayar-tokasi-2-5x2-cm-p-1166277807",
+        "guncelleme": "2026-11-29"
       }
     ],
     "torf": [
@@ -1830,6 +1846,14 @@
         "guncelleme": "2026-11-27"
       }
     ],
+    "cam-veya-pleksi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 1144.5,
+        "url": "https://www.trendyol.com/doga-marketing/2-8mm-seffaf-pleksi-levha-cam-gorunumlu-pleksi-saydam-pleksi-akrilik-levha-pleksiglas-30-x-40-cm-p-729879201",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "canli-bitki-seti": [
       {
         "magaza": "Hepsiburada",
@@ -2100,6 +2124,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "fircali-dc-motor": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 25,
+        "url": "https://www.trendyol.com/robopazar/130-tipi-dc-mikro-motor-3v-6v-2-mm-milli-yuksek-hizli-mini-motor-p-1182580037",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "fitil-yapistiricisi-cift-tarafli-bant": [
       {
         "magaza": "Hepsiburada",
@@ -2228,6 +2260,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "iletki": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 74.9,
+        "url": "https://www.trendyol.com/genel-markalar/marka-yildizlar-iletki-buyuk-kod-092-kategori-kirtasiye-seti-p-152983191",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "ince-firca-seti": [
       {
         "magaza": "Trendyol",
@@ -2316,6 +2356,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "kavela-seti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 190,
+        "url": "https://www.trendyol.com/konur-store/ahsap-kavela-8x35-mm-100-adet-p-175453794",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "kaydirmali-samandira-3-5-g": [
       {
         "magaza": "Trendyol",
@@ -2378,6 +2426,14 @@
         "fiyat": 198.16,
         "url": "https://www.hepsiburada.com/artlantis-celik-kiskac-klips-25-mm-12-adet-1-paket-metal-mandal-binder-clips-kiska-60-sayfa-kapasiteli-cok-amacli-kullanim-pm-HBC00003YZBLD",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "kolye-kilidi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 218.45,
+        "url": "https://www.trendyol.com/hedef-bijuteri/50-adet-gold-renk-metal-503-papagan-kilit-14x7mm-armut-istakoz-klips-taki-klipsi-p-87256452",
+        "guncelleme": "2026-11-29"
       }
     ],
     "kompost": [
@@ -2930,6 +2986,14 @@
         "fiyat": 636.65,
         "url": "https://www.hepsiburada.com/seffaf-sabun-bazi-2-kg-yuksek-miktarda-gliserin-icerir-pm-HBC0000AGE8HB",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "serit-metre": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 134.9,
+        "url": "https://www.trendyol.com/ikon-tools/serit-metre-3m-x-16mm-profesyonel-olcu-metresi-dayanikli-govde-kilitli-mekanizma-hassas-olcum-p-1136294732",
+        "guncelleme": "2026-11-29"
       }
     ],
     "sg90-mikro-servo": [
