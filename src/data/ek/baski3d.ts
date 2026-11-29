@@ -325,7 +325,8 @@ export const BASKI3D_EK: Proje[] = [
     [
       YAZ,
       ["Tabla yapıştırıcısı (glue stick)", "1 adet"],
-      ["İzopropil alkol + bez", "1 set"],
+      ["İzopropil alkol", "1 şişe"],
+      ["Bez", "1 adet"],
       ["Test modeli (stringing test)", "—"],
     ],
     [

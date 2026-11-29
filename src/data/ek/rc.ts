@@ -14,12 +14,14 @@ export const RC_EK: Proje[] = [
     ozet: "XPS köpükten, fırçalı motorlu ve dümenli uzaktan kumandalı tekne.",
     malzemeler: [
       m("rc-tk1", "XPS köpük levha 3 cm", "1 levha"),
-      m("rc-tk2", "Fırçalı DC motor + su geçirmez ESC", "1 set"),
+      m("rc-tk2", "Fırçalı DC motor", "1 set"),
+      m("rc-tk2b", "Su geçirmez ESC", "1 set"),
       m("rc-tk3", "Pervane şaftı ve pervane (tekne tipi)", "1 set"),
       m("rc-tk4", "Mikro servo (dümen)", "1 adet"),
       m("rc-tk5", "2 kanallı kumanda + alıcı", "1 set", true),
       m("rc-tk6", "2S LiPo veya NiMH pil", "1 adet"),
-      m("rc-tk7", "Epoksi + ince fiber kumaş (su yalıtımı)", "1 set"),
+      m("rc-tk7", "Epoksi reçine", "1 set"),
+      m("rc-tk7b", "İnce fiber kumaş", "1 m"),
     ],
     adimlar: [
       a("Gövde", "Köpüğü 40 cm boyunda tekne formuna kes, iç kısmı ekipman için oy."),
@@ -50,7 +52,8 @@ export const RC_EK: Proje[] = [
       m("rc-ra2", "Lastik yapıştırıcısı (CA, ince)", "1 adet"),
       m("rc-ra3", "Altıgen tornavida seti (1,5–2,5 mm)", "1 set", true),
       m("rc-ra4", "Kumpas", "1 adet", true),
-      m("rc-ra5", "Temizlik bezi + izopropil alkol", "1 set"),
+      m("rc-ra5", "Bez", "1 adet"),
+      m("rc-ra5b", "İzopropil alkol", "1 şişe"),
     ],
     adimlar: [
       a("Amortisörleri sök", "Amortisörleri araçtan çıkar, alt kapağını aç, eski yağı boşalt."),
@@ -104,7 +107,8 @@ export const RC_EK: Proje[] = [
     ozet: "Düz köpük levhadan, fırçasız motorlu yavaş eğitim uçağı.",
     malzemeler: [
       m("rc-md1", "Depron / XPS köpük 6 mm", "2 levha"),
-      m("rc-md2", "Fırçasız motor 2204–2208 + ESC 20 A", "1 set"),
+      m("rc-md2", "Fırçasız motor 2204–2208", "1 set"),
+      m("rc-md2b", "ESC 20 A", "1 set"),
       m("rc-md3", "Pervane 8×4", "2 adet"),
       m("rc-md4", "9 g mikro servo", "3 adet"),
       m("rc-md5", "4+ kanallı kumanda ve alıcı", "1 set", true),
@@ -519,7 +523,8 @@ void loop() {
       m("rc-lf3", "Direnç 150 Ω", "4 adet"),
       m("rc-lf4", "Servo uzatma kablosu (alıcıya takmak için)", "1 adet"),
       m("rc-lf5", "Daralan makaron", "1 paket"),
-      m("rc-lf6", "Havya + lehim", "1 set", true),
+      m("rc-lf6", "Havya", "1 adet", true),
+      m("rc-lf6b", "Lehim teli", "1 makara"),
     ],
     adimlar: [
       a("Delikleri aç", "Gövdenin far ve stop yerlerine 5 mm delik aç."),
@@ -545,7 +550,8 @@ void loop() {
       m("rc-rp2", "Menteşe", "2 adet"),
       m("rc-rp3", "Ahşap çıta 2×4 cm", "1 m"),
       m("rc-rp4", "Kaydırmaz zemin bandı", "1 m"),
-      m("rc-rp5", "Vida + matkap", "1 set", true),
+      m("rc-rp5", "Vida", "1 paket"),
+      m("rc-rp5b", "Matkap", "1 adet", true),
     ],
     adimlar: [
       a("Rampa yüzeyi", "Kontrplağı 60×40 cm kes, ön kenarını incelterek pahla."),

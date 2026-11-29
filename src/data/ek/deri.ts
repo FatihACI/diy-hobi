@@ -20,7 +20,8 @@ export const DERI_EK: Proje[] = [
       ["Mumlu dikiş ipi 0,6 mm", "5 m"],
       ["Zımba seti (4 mm, 4 dişli)", "1 set", true],
       ["Dikiş iğnesi (2 adet)", "2 adet", true],
-      ["Kenar kırıcı + kenar cilası", "1 set", true],
+      ["Kenar kırıcı", "1 adet", true],
+      ["Kenar cilası", "1 adet"],
       ["Deri yapıştırıcısı", "1 adet"],
     ],
     [
@@ -46,8 +47,10 @@ export const DERI_EK: Proje[] = [
       ["Bitkisel tabaklı deri 1,8 mm", "10×30 cm"],
       ["Saat kayış pimi (yaylı pim)", "2 adet"],
       ["Toka", "1 adet"],
-      ["Zımba seti + yuvarlak zımba", "1 set", true],
-      ["Dikiş ipi + iğne", "1 set"],
+      ["Zımba seti", "1 set", true],
+      ["Yuvarlak zımba", "1 adet", true],
+      ["Dikiş ipi", "1 makara"],
+      ["Dikiş iğnesi", "1 paket"],
     ],
     [
       ["Ölç", "Saatin kulak arası genişliğini ölç (ör. 20 mm)."],
@@ -70,7 +73,8 @@ export const DERI_EK: Proje[] = [
     [
       ["Yumuşak deri 1 mm", "30×25 cm"],
       ["Deri bağcık", "60 cm"],
-      ["Dikiş ipi + iğne", "1 set"],
+      ["Dikiş ipi", "1 makara"],
+      ["Dikiş iğnesi", "1 paket"],
       ["Zımba", "1 adet", true],
     ],
     [
@@ -94,7 +98,8 @@ export const DERI_EK: Proje[] = [
       ["Deri şerit 2 cm × 22 cm", "1 adet"],
       ["Çıtçıt seti", "1 set"],
       ["Çıtçıt pensesi veya çakma aparatı", "1 adet", true],
-      ["Maket bıçağı + cetvel", "1 set", true],
+      ["Maket bıçağı", "1 adet", true],
+      ["Çelik cetvel", "1 adet", true],
     ],
     [
       ["Kes", "Şeridin uçlarından 2 cm boş bırakarak ortasını boyuna üç şeride ayır."],
@@ -115,7 +120,8 @@ export const DERI_EK: Proje[] = [
     "Perçinli, tokalı dayanıklı köpek tasması.",
     [
       ["Kalın bitkisel deri 3 mm", "4×60 cm"],
-      ["Toka + D-halka", "1 set"],
+      ["Toka", "1 adet"],
+      ["D-halka", "1 adet"],
       ["Çift başlı perçin", "6 adet"],
       ["Perçin çakma seti", "1 set", true],
       ["Kenar cilası", "1 adet"],
@@ -140,7 +146,8 @@ export const DERI_EK: Proje[] = [
     "Kart cepli, el dikimi pasaport kabı.",
     [
       ["Bitkisel deri 1,2 mm", "25×20 cm"],
-      ["Dikiş ipi + 2 iğne", "1 set"],
+      ["Dikiş ipi", "1 makara"],
+      ["Dikiş iğnesi", "1 paket"],
       ["Zımba seti", "1 set", true],
       ["Kenar kırıcı", "1 adet", true],
     ],
@@ -212,7 +219,8 @@ export const DERI_EK: Proje[] = [
       ["Deri", "15×12 cm"],
       ["Anahtar halkası vidası", "1 set"],
       ["Çıtçıt", "1 set"],
-      ["Dikiş ipi + iğne", "1 set"],
+      ["Dikiş ipi", "1 makara"],
+      ["Dikiş iğnesi", "1 paket"],
     ],
     [
       ["Kes", "Kapaklı zarf şeklinde kes."],
@@ -235,7 +243,8 @@ export const DERI_EK: Proje[] = [
       ["Kalın deri 2 mm", "20×20 cm"],
       ["Çıtçıt veya perçin", "4 set"],
       ["Çakma seti", "1 set", true],
-      ["Cetvel + maket bıçağı", "1 set", true],
+      ["Maket bıçağı", "1 adet", true],
+      ["Çelik cetvel", "1 adet", true],
     ],
     [
       ["Kes", "20×20 cm kare kes."],
@@ -259,7 +268,8 @@ export const DERI_EK: Proje[] = [
       ["Deri damga seti", "1 set", true],
       ["Ham deri tokmak (poli)", "1 adet", true],
       ["Mermer veya granit altlık", "1 adet", true],
-      ["Sünger + su", "1 set"],
+      ["Sünger", "1 adet"],
+      ["Su", "1 set"],
     ],
     [
       ["Nemlendir", "Deriyi süngerle eşit ıslat; rengi koyulaşıp tekrar açılmaya başlayınca hazırdır."],
@@ -328,7 +338,8 @@ export const DERI_EK: Proje[] = [
     [
       ["Orta kalınlıkta deri 1,4 mm", "50×40 cm"],
       ["Metal fermuar 18 cm", "1 adet"],
-      ["Dikiş ipi + iğne", "1 set"],
+      ["Dikiş ipi", "1 makara"],
+      ["Dikiş iğnesi", "1 paket"],
       ["Zımba seti", "1 set", true],
       ["Deri yapıştırıcısı", "1 adet"],
     ],

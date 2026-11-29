@@ -287,7 +287,11 @@ export const EN_PIROGRAFI: Record<string, ProjeCeviri> = {
       ["Set", "If the paint is oven-bake type, bake per the instructions."],
     ],
     ipuclari: ["Draw the outline lines without breaks; the paint won't overflow."],
-    guvenlik: ["Don't paint the rim that touches the mouth.", "Work with paints and varnishes in a ventilated area."],
+    guvenlik: [
+      "Don't paint the rim that touches the mouth.",
+      "Work with paints and varnishes in a ventilated area.",
+      "Alcohol and solvents ignite easily; use them away from flames in a ventilated area.",
+    ],
     ad: "Painting a Glass Jar / Tumbler",
     ozet: "A stained-glass-look jar with glass paint.",
   },

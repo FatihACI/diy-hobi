@@ -18,7 +18,8 @@ export const EPOKSI_EK: Proje[] = [
       ["Şeffaf epoksi seti", "100 g"],
       ["Harf silikon kalıbı", "1 set"],
       ["Sim, pul veya kuru çiçek", "1 paket"],
-      ["Anahtarlık halkası + vida halkası", "3 set"],
+      ["Anahtarlık halkası", "3 set"],
+      ["Vida halkası", "3 set"],
       ["Ölçü kabı + karıştırma çubuğu", "1 set"],
     ],
     [
@@ -65,7 +66,8 @@ export const EPOKSI_EK: Proje[] = [
     "Kristal görünümlü geode (jeot) tarzı servis tepsisi.",
     [
       ["Epoksi seti", "600 g"],
-      ["Kontrplak taban + kenar bandı", "1 adet"],
+      ["Kontrplak taban", "1 adet"],
+      ["Kenar bandı", "1 rulo"],
       ["Kırık cam / kristal taşlar", "200 g"],
       ["Pigment (mor, beyaz, altın)", "1 set"],
       ["Isı tabancası", "1 adet", true],
@@ -93,7 +95,8 @@ export const EPOKSI_EK: Proje[] = [
       ["Yuvarlak silikon kalıp Ø30 cm", "1 adet"],
       ["Pigment (mavi, turkuaz, beyaz)", "1 set"],
       ["Saat mekanizması + ibreler", "1 set"],
-      ["Matkap + 8 mm uç", "1 adet", true],
+      ["Matkap", "1 adet", true],
+      ["Matkap ucu Ø8 mm", "1 adet", true],
     ],
     [
       ["Döküm", "Renkli reçineyi katlar halinde kalıba dök."],
@@ -188,7 +191,8 @@ export const EPOKSI_EK: Proje[] = [
       ["Gıdaya uygun sertifikalı epoksi", "200 g"],
       ["Pigment", "1 adet"],
       ["Koli bandı", "1 rulo"],
-      ["Zımpara + yağ", "1 set"],
+      ["Zımpara", "1 set"],
+      ["Ahşap yağı", "1 adet"],
     ],
     [
       ["Kalıp", "Sap kısmının etrafını bantla kapatarak kalıp yap."],
@@ -235,7 +239,8 @@ export const EPOKSI_EK: Proje[] = [
       ["UV reçine", "30 g"],
       ["İnce kum, minik deniz kabuğu", "1 tutam"],
       ["Mavi pigment", "1 adet"],
-      ["Kolye halkası + zincir", "1 set"],
+      ["Kolye zinciri", "1 adet"],
+      ["Ara halka (jump ring)", "1 paket"],
     ],
     [
       ["Kum", "Kalıbın dibine kum ve kabukları yerleştir, ince reçineyle sabitle."],
@@ -256,7 +261,8 @@ export const EPOKSI_EK: Proje[] = [
     "Yıpranmış masa üstünü parlak epoksi ile kaplama.",
     [
       ["Kaplama tipi epoksi (masa büyüklüğüne göre)", "2–4 kg"],
-      ["Zımpara makinesi + 80–180 kum", "1 set", true],
+      ["Zımpara makinesi", "1 adet", true],
+      ["Zımpara diski 80–180", "1 set"],
       ["Spatula ve rulo", "1 set", true],
       ["Isı tabancası", "1 adet", true],
       ["Koli bandı", "1 rulo"],
@@ -307,7 +313,8 @@ export const EPOKSI_EK: Proje[] = [
       ["Düğme silikon kalıbı", "1 adet"],
       ["UV reçine", "30 g"],
       ["Sim/pigment", "1 set"],
-      ["İnce matkap ucu 1,5 mm + el matkabı", "1 adet", true],
+      ["El matkabı", "1 adet", true],
+      ["Matkap ucu 1,5 mm", "1 adet", true],
     ],
     [
       ["Döküm", "Kalıba renkli reçine dök."],
@@ -381,8 +388,10 @@ export const EPOKSI_EK: Proje[] = [
       ["Kalem kiti (mekanizma + boru)", "1 set"],
       ["Epoksi veya poliüretan döküm reçinesi", "100 g"],
       ["Kalem boşluğu kalıbı", "1 adet"],
-      ["Mini ahşap torna + kalem mandreli", "1 set", true],
-      ["Zımpara 240–2000 + cila", "1 set"],
+      ["Mini ahşap torna", "1 adet", true],
+      ["Kalem mandreli", "1 adet", true],
+      ["Zımpara 240–2000", "1 set"],
+      ["Cila", "1 adet"],
     ],
     [
       ["Döküm", "Pirinç boruyu kalıba yerleştirip renkli reçine dök."],

@@ -1,5 +1,123 @@
 [
   {
+    "id": "matkap",
+    "ad": "Matkap",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "ahsap-araba",
+      "sunger-filtre",
+      "kus-yuvasi"
+    ],
+    "projeler": [
+      "ahsap-araba",
+      "sunger-filtre",
+      "yuzer-raf",
+      "kus-yuvasi",
+      "solucan-kompost",
+      "cicek-kutusu",
+      "ayakkabilik",
+      "duvar-askilik",
+      "ahsap-saat",
+      "tabure",
+      "bitki-merdiveni",
+      "kutuk-kalemlik",
+      "havlu-askisi",
+      "akvaryum-sehpasi",
+      "sicak-kompost",
+      "yukseltilmis-yatak",
+      "yagmur-suyu",
+      "kasik-yem",
+      "canli-yem-kovasi",
+      "epoksi-saat",
+      "kopek-kulubesi",
+      "kedi-raflari",
+      "makrome-duvar-rafi",
+      "cekme-ordek",
+      "pirografi-saat",
+      "rc-rampa"
+    ],
+    "satirlar": [
+      "aa7",
+      "sf8",
+      "yr5",
+      "ky5",
+      "sk-e",
+      "cicek-kutusu-6",
+      "ayakkabilik-6",
+      "duvar-askilik-5",
+      "ahsap-saat-4",
+      "tabure-6",
+      "bitki-merdiveni-7",
+      "kutuk-kalemlik-3",
+      "havlu-askisi-3",
+      "akvaryum-sehpasi-6",
+      "sicak-kompost-2",
+      "yukseltilmis-yatak-8",
+      "yagmur-suyu-6",
+      "kasik-yem-7",
+      "canli-yem-kovasi-5",
+      "epoksi-saat-5",
+      "kopek-kulubesi-7",
+      "kedi-raflari-5",
+      "makrome-duvar-rafi-4",
+      "oy-co6b",
+      "pirografi-saat-4",
+      "rc-rp5b"
+    ]
+  },
+  {
+    "id": "akrilik-boya",
+    "ad": "Akrilik boya",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "taki-tabagi"
+    ],
+    "projeler": [
+      "ahsap-sahte-yem",
+      "diorama-zemin",
+      "taki-tabagi",
+      "akiskan-resim",
+      "kil-saksi",
+      "kil-mekan-plakasi",
+      "kil-mum-tutucu",
+      "kil-tabak-baski",
+      "kil-kalemlik",
+      "kil-saat",
+      "tel-agac",
+      "diorama-su",
+      "deniz-feneri",
+      "strafor-kale",
+      "karton-kale",
+      "kukla-tiyatrosu",
+      "tas-boyama-mandala",
+      "akiskan-resim-bardak-alti"
+    ],
+    "satirlar": [
+      "sy6",
+      "dz7",
+      "tt3",
+      "ar2",
+      "kil-saksi-3",
+      "kil-mekan-plakasi-5",
+      "kil-mum-tutucu-4",
+      "kil-tabak-baski-5",
+      "kil-kalemlik-4",
+      "kil-saat-5",
+      "mk-ta4",
+      "mk-ds4",
+      "mk-df5",
+      "mk-sk4",
+      "oy-kk5",
+      "oy-kt4",
+      "tas-boyama-mandala-2",
+      "akiskan-resim-bardak-alti-2"
+    ]
+  },
+  {
     "id": "fdm-3d-yazici",
     "ad": "FDM 3D yazıcı",
     "arac": true,
@@ -48,6 +166,59 @@
       "eklemli-ejderha-1",
       "kulaklik-askisi-1",
       "baski-hata-cozumu-1"
+    ]
+  },
+  {
+    "id": "maket-bicagi",
+    "ad": "Maket bıçağı",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "bilye-parkuru",
+      "plastik-maket",
+      "depron-planor",
+      "kus-yemligi"
+    ],
+    "projeler": [
+      "bilye-parkuru",
+      "ahsap-sahte-yem",
+      "plastik-maket",
+      "mini-oda",
+      "depron-planor",
+      "kus-yemligi",
+      "arka-fon",
+      "mini-sera",
+      "kamis-halka",
+      "deri-bileklik",
+      "deri-kulaklik-tutucu",
+      "deri-tabak-tepsi",
+      "duvar-kagidi",
+      "kibrit-ev",
+      "papercraft",
+      "bal-mumu-mum",
+      "karton-kale",
+      "kukla-tiyatrosu"
+    ],
+    "satirlar": [
+      "bp5",
+      "sy9",
+      "pm7",
+      "mo7",
+      "dp5",
+      "yk5",
+      "arka-fon-5",
+      "mini-sera-2",
+      "kamis-halka-4",
+      "deri-bileklik-4",
+      "deri-kulaklik-tutucu-4",
+      "deri-tabak-tepsi-4",
+      "duvar-kagidi-5",
+      "mk-ke4",
+      "mk-pc4b",
+      "bal-mumu-mum-4",
+      "oy-kk4",
+      "oy-kt5"
     ]
   },
   {
@@ -167,35 +338,74 @@
     ]
   },
   {
-    "id": "akrilik-boya",
-    "ad": "Akrilik boya (kahverengi, gri, siyah)",
+    "id": "bez",
+    "ad": "Bez",
     "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
+    "evde": true,
+    "altin": true,
+    "altinProjeler": [
+      "musluk-conta"
+    ],
     "projeler": [
-      "diorama-zemin",
-      "akiskan-resim",
-      "tel-agac",
-      "diorama-su",
-      "deniz-feneri",
-      "strafor-kale",
-      "karton-kale",
-      "kukla-tiyatrosu",
-      "tas-boyama-mandala",
-      "akiskan-resim-bardak-alti"
+      "fren-ayari",
+      "musluk-conta",
+      "silikon-yenileme",
+      "baski-hata-cozumu",
+      "kaset-temizligi",
+      "kis-depolama",
+      "kapi-gicirtisi",
+      "pencere-fitili",
+      "kuf-temizligi",
+      "radyator-hava-alma",
+      "rc-araba-ayar"
     ],
     "satirlar": [
-      "dz7",
-      "ar2",
-      "mk-ta4",
-      "mk-ds4",
-      "mk-df5",
-      "mk-sk4",
-      "oy-kk5",
-      "oy-kt4",
-      "tas-boyama-mandala-2",
-      "akiskan-resim-bardak-alti-2"
+      "fa4b",
+      "mc5",
+      "sl5b",
+      "baski-hata-cozumu-4",
+      "kaset-temizligi-3",
+      "kis-depolama-2",
+      "kapi-gicirtisi-3",
+      "pencere-fitili-4",
+      "kuf-temizligi-6",
+      "radyator-hava-alma-3",
+      "rc-ra5"
+    ]
+  },
+  {
+    "id": "ahsap-tutkali",
+    "ad": "Ahşap tutkalı",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "ahsap-araba",
+      "ahsap-kutu"
+    ],
+    "projeler": [
+      "ahsap-araba",
+      "ahsap-kutu",
+      "servis-tepsisi",
+      "duvar-askilik",
+      "tabure",
+      "baharat-rafi",
+      "resim-cercevesi",
+      "havlu-askisi",
+      "mama-standi",
+      "ahsap-gemi"
+    ],
+    "satirlar": [
+      "aa5",
+      "ak3",
+      "servis-tepsisi-3",
+      "duvar-askilik-3",
+      "tabure-3",
+      "baharat-rafi-4",
+      "resim-cercevesi-5",
+      "havlu-askisi-5",
+      "mama-standi-4",
+      "mk-ag2"
     ]
   },
   {
@@ -233,64 +443,263 @@
     ]
   },
   {
-    "id": "maket-bicagi",
-    "ad": "Maket bıçağı",
-    "arac": true,
+    "id": "220-direnc",
+    "ad": "220 Ω direnç",
+    "arac": false,
     "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "bilye-parkuru",
-      "plastik-maket",
-      "kus-yemligi"
-    ],
+    "altin": false,
+    "altinProjeler": [],
     "projeler": [
-      "bilye-parkuru",
-      "plastik-maket",
-      "kus-yemligi",
-      "mini-sera",
-      "kamis-halka",
-      "deri-kulaklik-tutucu",
-      "duvar-kagidi",
-      "karton-kale"
+      "nem-sensoru",
+      "led-yanip-sonme",
+      "butonlu-led",
+      "pot-led-parlaklik",
+      "ldr-gece-lambasi",
+      "rgb-led-renk",
+      "reaksiyon-oyunu",
+      "hareket-alarmi",
+      "elektronik-zar"
     ],
     "satirlar": [
-      "bp5",
-      "pm7",
-      "yk5",
-      "mini-sera-2",
-      "kamis-halka-4",
-      "deri-kulaklik-tutucu-4",
-      "duvar-kagidi-4",
-      "oy-kk4"
+      "ns4b",
+      "led-yanip-sonme-4",
+      "butonlu-led-5",
+      "pot-led-parlaklik-5",
+      "ldr-gece-lambasi-6",
+      "rgb-led-renk-4",
+      "reaksiyon-oyunu-4",
+      "hareket-alarmi-6",
+      "elektronik-zar-4"
     ]
   },
   {
-    "id": "ahsap-tutkali",
-    "ad": "Ahşap tutkalı",
+    "id": "izopropil-alkol",
+    "ad": "İzopropil alkol",
     "arac": false,
     "evde": false,
     "altin": true,
     "altinProjeler": [
-      "ahsap-araba",
-      "ahsap-kutu"
+      "ilk-baski"
     ],
     "projeler": [
-      "ahsap-araba",
-      "ahsap-kutu",
-      "duvar-askilik",
-      "tabure",
-      "resim-cercevesi",
-      "havlu-askisi",
-      "ahsap-gemi"
+      "ilk-baski",
+      "fren-ayari",
+      "silikon-yenileme",
+      "baski-hata-cozumu",
+      "disk-balata",
+      "pencere-fitili",
+      "seramik-kupa-boyama",
+      "cam-boyama",
+      "rc-araba-ayar"
     ],
     "satirlar": [
-      "aa5",
-      "ak3",
-      "duvar-askilik-3",
-      "tabure-3",
-      "resim-cercevesi-4",
-      "havlu-askisi-4",
-      "mk-ag2"
+      "kb4",
+      "fa4",
+      "sl5",
+      "baski-hata-cozumu-3",
+      "disk-balata-4",
+      "pencere-fitili-3",
+      "seramik-kupa-boyama-3",
+      "cam-boyama-4",
+      "rc-ra5b"
+    ]
+  },
+  {
+    "id": "nitril-eldiven",
+    "ad": "Nitril eldiven",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "epoksi-altlik"
+    ],
+    "projeler": [
+      "soguk-sabun",
+      "epoksi-altlik",
+      "beton-saksi",
+      "hidrolik-fren-hava",
+      "deri-boyama",
+      "epoksi-kase",
+      "kuf-temizligi",
+      "zeytinyagli-kastil",
+      "defne-sabunu"
+    ],
+    "satirlar": [
+      "ss7b",
+      "ea6",
+      "beton-saksi-7",
+      "hidrolik-fren-hava-3",
+      "deri-boyama-5",
+      "epoksi-kase-5",
+      "kuf-temizligi-2",
+      "zeytinyagli-kastil-7",
+      "defne-sabunu-8"
+    ]
+  },
+  {
+    "id": "dikis-ignesi",
+    "ad": "Dikiş iğnesi (2 adet)",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "deri-cuzdan",
+      "deri-saat-kayisi",
+      "deri-kalemlik",
+      "deri-pasaport-kilifi",
+      "deri-anahtar-cebi",
+      "deri-kemer-canta",
+      "kalip-mum",
+      "taki-brosh"
+    ],
+    "satirlar": [
+      "deri-cuzdan-4",
+      "deri-saat-kayisi-7",
+      "deri-kalemlik-4",
+      "deri-pasaport-kilifi-3",
+      "deri-anahtar-cebi-5",
+      "deri-kemer-canta-4",
+      "kalip-mum-4",
+      "taki-brosh-5"
+    ]
+  },
+  {
+    "id": "makas",
+    "ad": "Makas",
+    "arac": true,
+    "evde": true,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "gidon-bandi",
+      "pencere-fitili",
+      "makrome-anahtarlik",
+      "makrome-perde",
+      "makrome-tuy",
+      "makrome-canta",
+      "ponpon-hali",
+      "firildak"
+    ],
+    "satirlar": [
+      "gidon-bandi-3",
+      "pencere-fitili-2",
+      "makrome-anahtarlik-3",
+      "makrome-perde-4",
+      "makrome-tuy-4",
+      "makrome-canta-3",
+      "ponpon-hali-4",
+      "oy-fr5"
+    ]
+  },
+  {
+    "id": "testere",
+    "ad": "Testere",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "kus-yuvasi"
+    ],
+    "projeler": [
+      "kus-yuvasi",
+      "cicek-kutusu",
+      "resim-cercevesi",
+      "bitki-merdiveni",
+      "yukseltilmis-yatak",
+      "kus-tunegi",
+      "kirpi-evi",
+      "wardian-kutusu"
+    ],
+    "satirlar": [
+      "ky6",
+      "cicek-kutusu-5",
+      "resim-cercevesi-3",
+      "bitki-merdiveni-6",
+      "yukseltilmis-yatak-7",
+      "kus-tunegi-3",
+      "kirpi-evi-5",
+      "wardian-kutusu-5"
+    ]
+  },
+  {
+    "id": "5-mm-led",
+    "ad": "5 mm LED (kırmızı)",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "nem-sensoru",
+      "led-yanip-sonme",
+      "butonlu-led",
+      "pot-led-parlaklik",
+      "ldr-gece-lambasi",
+      "reaksiyon-oyunu",
+      "hareket-alarmi"
+    ],
+    "satirlar": [
+      "ns4",
+      "led-yanip-sonme-3",
+      "butonlu-led-4",
+      "pot-led-parlaklik-4",
+      "ldr-gece-lambasi-5",
+      "reaksiyon-oyunu-3",
+      "hareket-alarmi-5"
+    ]
+  },
+  {
+    "id": "alyan-anahtar-seti",
+    "ad": "Alyan anahtar seti",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "fren-ayari",
+      "surus-oncesi-kontrol",
+      "vites-ayari",
+      "disk-balata",
+      "sele-yukseklik",
+      "fren-kablosu-degisimi",
+      "kapi-kolu-degisimi"
+    ],
+    "satirlar": [
+      "fa2",
+      "surus-oncesi-kontrol-2",
+      "vites-ayari-1",
+      "disk-balata-3",
+      "sele-yukseklik-1",
+      "fren-kablosu-degisimi-3",
+      "kapi-kolu-degisimi-3"
+    ]
+  },
+  {
+    "id": "celik-cetvel",
+    "ad": "Çelik cetvel",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "depron-planor"
+    ],
+    "projeler": [
+      "mini-oda",
+      "depron-planor",
+      "deri-bileklik",
+      "deri-tabak-tepsi",
+      "kibrit-ev",
+      "mimari-maket",
+      "bal-mumu-mum"
+    ],
+    "satirlar": [
+      "mo7b",
+      "dp5b",
+      "deri-bileklik-5",
+      "deri-tabak-tepsi-5",
+      "mk-ke4b",
+      "mk-mm2",
+      "bal-mumu-mum-5"
     ]
   },
   {
@@ -348,6 +757,32 @@
     ]
   },
   {
+    "id": "koli-bandi",
+    "ad": "Koli bandı",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "nehir-tahta",
+      "epoksi-kesme-tahtasi-sap",
+      "epoksi-masa-kaplama",
+      "epoksi-tamir",
+      "diorama-su",
+      "kaleydoskop",
+      "ucurtma"
+    ],
+    "satirlar": [
+      "nt3b",
+      "epoksi-kesme-tahtasi-sap-4",
+      "epoksi-masa-kaplama-6",
+      "epoksi-tamir-3",
+      "mk-ds5",
+      "oy-ky6",
+      "oy-uc5"
+    ]
+  },
+  {
     "id": "pigment",
     "ad": "Pigment (beyaz, mavi)",
     "arac": false,
@@ -365,7 +800,7 @@
     ],
     "satirlar": [
       "epoksi-kase-4",
-      "epoksi-tepsi-4",
+      "epoksi-tepsi-5",
       "epoksi-saat-3",
       "epoksi-bardak-alti-agac-4",
       "epoksi-kesme-tahtasi-sap-3",
@@ -402,51 +837,132 @@
     ]
   },
   {
-    "id": "alyan-anahtar-seti",
-    "ad": "Alyan anahtar seti",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "fren-ayari",
-      "surus-oncesi-kontrol",
-      "vites-ayari",
-      "disk-balata",
-      "sele-yukseklik",
-      "fren-kablosu-degisimi"
-    ],
-    "satirlar": [
-      "fa2",
-      "surus-oncesi-kontrol-2",
-      "vites-ayari-1",
-      "disk-balata-3",
-      "sele-yukseklik-1",
-      "fren-kablosu-degisimi-3"
-    ]
-  },
-  {
-    "id": "koli-bandi",
-    "ad": "Koli bandı",
+    "id": "vernik",
+    "ad": "Vernik",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "epoksi-kesme-tahtasi-sap",
-      "epoksi-masa-kaplama",
-      "epoksi-tamir",
-      "diorama-su",
-      "kaleydoskop",
-      "ucurtma"
+      "kil-mekan-plakasi",
+      "kil-mum-tutucu",
+      "kil-tabak-baski",
+      "kil-kalemlik",
+      "kil-esarp-halkasi",
+      "kil-saat",
+      "tas-boyama-mandala"
     ],
     "satirlar": [
-      "epoksi-kesme-tahtasi-sap-4",
-      "epoksi-masa-kaplama-5",
-      "epoksi-tamir-3",
-      "mk-ds5",
-      "oy-ky6",
-      "oy-uc5"
+      "kil-mekan-plakasi-6",
+      "kil-mum-tutucu-5",
+      "kil-tabak-baski-6",
+      "kil-kalemlik-5",
+      "kil-esarp-halkasi-4",
+      "kil-saat-6",
+      "tas-boyama-mandala-4"
+    ]
+  },
+  {
+    "id": "yan-keski",
+    "ad": "Yan keski (maket pensesi)",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "plastik-maket",
+      "boncuk-kupe"
+    ],
+    "projeler": [
+      "plastik-maket",
+      "tel-sarma-kolye",
+      "boncuk-kupe",
+      "lehim-baslangic",
+      "tank-maketi",
+      "tel-agac",
+      "taki-dogal-tas-kupe"
+    ],
+    "satirlar": [
+      "pm6",
+      "tk5",
+      "bk5b",
+      "lehim-baslangic-4",
+      "mk-tk7b",
+      "mk-ta5",
+      "taki-dogal-tas-kupe-5"
+    ]
+  },
+  {
+    "id": "dekupaj-testere",
+    "ad": "Dekupaj testere",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "kesme-tahtasi"
+    ],
+    "projeler": [
+      "kesme-tahtasi",
+      "kitap-standi",
+      "ayakkabilik",
+      "akvaryum-sehpasi",
+      "ahsap-yapboz",
+      "cekme-ordek"
+    ],
+    "satirlar": [
+      "kt5",
+      "kitap-standi-4",
+      "ayakkabilik-5",
+      "akvaryum-sehpasi-5",
+      "oy-ay2",
+      "oy-co6"
+    ]
+  },
+  {
+    "id": "dikis-ipi",
+    "ad": "Dikiş ipi",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "deri-saat-kayisi",
+      "deri-kalemlik",
+      "deri-pasaport-kilifi",
+      "deri-anahtar-cebi",
+      "deri-kemer-canta",
+      "taki-brosh"
+    ],
+    "satirlar": [
+      "deri-saat-kayisi-6",
+      "deri-kalemlik-3",
+      "deri-pasaport-kilifi-2",
+      "deri-anahtar-cebi-4",
+      "deri-kemer-canta-3",
+      "taki-brosh-4"
+    ]
+  },
+  {
+    "id": "kova",
+    "ad": "Kova (sadece akvaryum için)",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "su-degisimi",
+      "dis-filtre-bakimi",
+      "bisiklet-yikama",
+      "lavabo-sifon-temizligi",
+      "rezervuar-ic-takim",
+      "fayans-derz-yenileme"
+    ],
+    "satirlar": [
+      "su-degisimi-2",
+      "dis-filtre-bakimi-1",
+      "bisiklet-yikama-1",
+      "lavabo-sifon-temizligi-1",
+      "rezervuar-ic-takim-4",
+      "fayans-derz-yenileme-5"
     ]
   },
   {
@@ -473,6 +989,30 @@
       "pirografi-kutu-2",
       "pirografi-kalemlik-2",
       "pirografi-isimlik-2"
+    ]
+  },
+  {
+    "id": "su-terazisi",
+    "ad": "Su terazisi",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "yuzer-raf",
+      "akvaryum-sehpasi",
+      "raf-montaji",
+      "tv-duvar-montaji",
+      "kornis-montaji",
+      "kedi-raflari"
+    ],
+    "satirlar": [
+      "yr6",
+      "akvaryum-sehpasi-4",
+      "raf-montaji-4",
+      "tv-duvar-montaji-4",
+      "kornis-montaji-4",
+      "kedi-raflari-6"
     ]
   },
   {
@@ -550,49 +1090,49 @@
     ]
   },
   {
-    "id": "makas",
-    "ad": "Makas",
-    "arac": true,
-    "evde": true,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "gidon-bandi",
-      "pencere-fitili",
-      "makrome-anahtarlik",
-      "ponpon-hali",
-      "firildak"
-    ],
-    "satirlar": [
-      "gidon-bandi-3",
-      "pencere-fitili-2",
-      "makrome-anahtarlik-3",
-      "ponpon-hali-4",
-      "oy-fr5"
-    ]
-  },
-  {
-    "id": "maket-bicagi-cetvel",
-    "ad": "Maket bıçağı + cetvel",
-    "arac": true,
+    "id": "kolye-zinciri",
+    "ad": "Kolye zinciri",
+    "arac": false,
     "evde": false,
     "altin": true,
     "altinProjeler": [
-      "depron-planor"
+      "epoksi-kolye"
     ],
     "projeler": [
-      "mini-oda",
-      "depron-planor",
-      "deri-bileklik",
-      "kibrit-ev",
-      "bal-mumu-mum"
+      "epoksi-kolye",
+      "epoksi-kolye-sise",
+      "kil-isim-kolye",
+      "taki-hayat-agaci",
+      "taki-dijital-boyama"
     ],
     "satirlar": [
-      "mo7",
-      "dp5",
-      "deri-bileklik-4",
-      "mk-ke4",
-      "bal-mumu-mum-4"
+      "ek4",
+      "epoksi-kolye-sise-5",
+      "kil-isim-kolye-3",
+      "taki-hayat-agaci-5",
+      "taki-dijital-boyama-5"
+    ]
+  },
+  {
+    "id": "koruyucu-gozluk",
+    "ad": "Koruyucu gözlük",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "soguk-sabun",
+      "lehim-baslangic",
+      "kuf-temizligi",
+      "zeytinyagli-kastil",
+      "defne-sabunu"
+    ],
+    "satirlar": [
+      "ss7",
+      "lehim-baslangic-6",
+      "kuf-temizligi-4",
+      "zeytinyagli-kastil-6",
+      "defne-sabunu-7"
     ]
   },
   {
@@ -615,6 +1155,30 @@
       "kil-sabunluk-2",
       "kil-tabak-baski-3",
       "kil-saat-3"
+    ]
+  },
+  {
+    "id": "mezura",
+    "ad": "Mezura",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "makrome-aski"
+    ],
+    "projeler": [
+      "makrome-aski",
+      "cekmece-bolme",
+      "sele-yukseklik",
+      "makrome-perde",
+      "makrome-canta"
+    ],
+    "satirlar": [
+      "ma4",
+      "cekmece-bolme-4",
+      "sele-yukseklik-2",
+      "makrome-perde-5",
+      "makrome-canta-4"
     ]
   },
   {
@@ -686,43 +1250,67 @@
     ]
   },
   {
-    "id": "dikis-ipi-igne",
-    "ad": "Dikiş ipi + iğne",
+    "id": "ara-halka",
+    "ad": "Ara halka (jump ring)",
     "arac": false,
     "evde": false,
-    "altin": false,
-    "altinProjeler": [],
+    "altin": true,
+    "altinProjeler": [
+      "epoksi-kolye"
+    ],
     "projeler": [
-      "deri-saat-kayisi",
-      "deri-kalemlik",
-      "deri-anahtar-cebi",
-      "deri-kemer-canta"
+      "epoksi-kolye",
+      "epoksi-kolye-sise",
+      "kil-isim-kolye",
+      "taki-dijital-boyama"
     ],
     "satirlar": [
-      "deri-saat-kayisi-5",
-      "deri-kalemlik-3",
-      "deri-anahtar-cebi-4",
-      "deri-kemer-canta-3"
+      "ek4b",
+      "epoksi-kolye-sise-6",
+      "kil-isim-kolye-4",
+      "taki-dijital-boyama-6"
     ]
   },
   {
-    "id": "izopropil-alkol-bez",
-    "ad": "İzopropil alkol + bez",
+    "id": "hava-hortumu",
+    "ad": "Hava hortumu",
     "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "sunger-filtre"
+    ],
+    "projeler": [
+      "sunger-filtre",
+      "diy-co2",
+      "artemia",
+      "canli-yem-kovasi"
+    ],
+    "satirlar": [
+      "sf5",
+      "co5",
+      "artemia-4",
+      "canli-yem-kovasi-4"
+    ]
+  },
+  {
+    "id": "havya",
+    "ad": "Havya",
+    "arac": true,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "fren-ayari",
-      "silikon-yenileme",
-      "baski-hata-cozumu",
-      "pencere-fitili"
+      "mini-drone",
+      "arka-fon",
+      "isikli-diorama",
+      "rc-led-far"
     ],
     "satirlar": [
-      "fa4",
-      "sl5",
-      "baski-hata-cozumu-3",
-      "pencere-fitili-3"
+      "md8",
+      "arka-fon-6",
+      "mk-id5",
+      "rc-lf6"
     ]
   },
   {
@@ -813,8 +1401,28 @@
     ]
   },
   {
-    "id": "matkap-8-mm-uc",
-    "ad": "Matkap + Ø8 mm uç",
+    "id": "lehim-teli",
+    "ad": "Lehim teli",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "mini-drone",
+      "lehim-baslangic",
+      "isikli-diorama",
+      "rc-led-far"
+    ],
+    "satirlar": [
+      "md8b",
+      "lehim-baslangic-3",
+      "mk-id5b",
+      "rc-lf6b"
+    ]
+  },
+  {
+    "id": "matkap-ucu-8-mm",
+    "ad": "Matkap ucu Ø8 mm",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -826,10 +1434,74 @@
       "pirografi-saat"
     ],
     "satirlar": [
-      "ahsap-saat-4",
-      "sicak-kompost-2",
-      "epoksi-saat-5",
-      "pirografi-saat-4"
+      "ahsap-saat-5",
+      "sicak-kompost-3",
+      "epoksi-saat-6",
+      "pirografi-saat-5"
+    ]
+  },
+  {
+    "id": "mentese",
+    "ad": "Menteşe (küçük)",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "kus-yuvasi"
+    ],
+    "projeler": [
+      "kus-yuvasi",
+      "bitki-merdiveni",
+      "kedi-tuvalet-dolabi",
+      "rc-rampa"
+    ],
+    "satirlar": [
+      "ky3",
+      "bitki-merdiveni-3",
+      "kedi-tuvalet-dolabi-4",
+      "rc-rp2"
+    ]
+  },
+  {
+    "id": "mikrofiber-bez",
+    "ad": "Mikrofiber bez",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "ilk-baski"
+    ],
+    "projeler": [
+      "ilk-baski",
+      "bisiklet-yikama",
+      "deri-tamir-bakim",
+      "terraryum-bakimi"
+    ],
+    "satirlar": [
+      "kb4b",
+      "bisiklet-yikama-5",
+      "deri-tamir-bakim-3",
+      "terraryum-bakimi-4"
+    ]
+  },
+  {
+    "id": "pamuk-fitil",
+    "ad": "Pamuk fitil",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "kendi-sulayan-saksi",
+      "bal-mumu-mum",
+      "kalip-mum",
+      "masaj-mumu"
+    ],
+    "satirlar": [
+      "kendi-sulayan-saksi-4",
+      "bal-mumu-mum-2",
+      "kalip-mum-3",
+      "masaj-mumu-6"
     ]
   },
   {
@@ -848,7 +1520,7 @@
     "satirlar": [
       "butonlu-led-3",
       "buzzer-melodi-4",
-      "reaksiyon-oyunu-4",
+      "reaksiyon-oyunu-5",
       "elektronik-zar-5"
     ]
   },
@@ -870,6 +1542,28 @@
       "toprak-ph-2",
       "zeytinyagli-kastil-3",
       "defne-sabunu-4"
+    ]
+  },
+  {
+    "id": "sicak-silikon-tabancasi",
+    "ad": "Sıcak silikon tabancası",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "bilye-parkuru"
+    ],
+    "projeler": [
+      "bilye-parkuru",
+      "mini-oda",
+      "karton-kale",
+      "kukla-tiyatrosu"
+    ],
+    "satirlar": [
+      "bp4",
+      "mo5",
+      "oy-kk3",
+      "oy-kt5b"
     ]
   },
   {
@@ -895,6 +1589,26 @@
     ]
   },
   {
+    "id": "su",
+    "ad": "Su",
+    "arac": false,
+    "evde": true,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "hamur-yemi",
+      "deri-damgalama",
+      "kil-kalemlik",
+      "sivi-sabun"
+    ],
+    "satirlar": [
+      "hamur-yemi-4",
+      "deri-damgalama-6",
+      "kil-kalemlik-3",
+      "sivi-sabun-2"
+    ]
+  },
+  {
     "id": "su-bazli-oyuncak-boyasi-en-71-3",
     "ad": "Su bazlı oyuncak boyası (EN 71-3)",
     "arac": false,
@@ -914,26 +1628,6 @@
       "oy-ay4",
       "oy-tg5",
       "oy-co7"
-    ]
-  },
-  {
-    "id": "su-terazisi",
-    "ad": "Su terazisi",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "yuzer-raf",
-      "akvaryum-sehpasi",
-      "raf-montaji",
-      "tv-duvar-montaji"
-    ],
-    "satirlar": [
-      "yr6",
-      "akvaryum-sehpasi-4",
-      "raf-montaji-3",
-      "tv-duvar-montaji-3"
     ]
   },
   {
@@ -959,25 +1653,23 @@
     ]
   },
   {
-    "id": "yan-keski",
-    "ad": "Yan keski (maket pensesi)",
+    "id": "zimba-seti",
+    "ad": "Zımba seti (4 mm, 4 dişli)",
     "arac": true,
     "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "plastik-maket"
-    ],
+    "altin": false,
+    "altinProjeler": [],
     "projeler": [
-      "plastik-maket",
-      "tel-sarma-kolye",
-      "lehim-baslangic",
-      "tel-agac"
+      "deri-cuzdan",
+      "deri-saat-kayisi",
+      "deri-pasaport-kilifi",
+      "deri-kemer-canta"
     ],
     "satirlar": [
-      "pm6",
-      "tk5",
-      "lehim-baslangic-4",
-      "mk-ta5"
+      "deri-cuzdan-3",
+      "deri-saat-kayisi-4",
+      "deri-pasaport-kilifi-4",
+      "deri-kemer-canta-5"
     ]
   },
   {
@@ -999,21 +1691,21 @@
     ]
   },
   {
-    "id": "220-direnc",
-    "ad": "220 Ω direnç",
+    "id": "ahsap-yagi",
+    "ad": "Ahşap yağı",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "led-yanip-sonme",
-      "rgb-led-renk",
-      "elektronik-zar"
+      "tablet-standi",
+      "epoksi-kesme-tahtasi-sap",
+      "pirografi-isimlik"
     ],
     "satirlar": [
-      "led-yanip-sonme-4",
-      "rgb-led-renk-4",
-      "elektronik-zar-4"
+      "tablet-standi-4",
+      "epoksi-kesme-tahtasi-sap-6",
+      "pirografi-isimlik-4"
     ]
   },
   {
@@ -1032,6 +1724,26 @@
       "hareket-alarmi-4",
       "su-seviye-alarmi-3",
       "kapi-alarmi-3"
+    ]
+  },
+  {
+    "id": "anahtarlik-halkasi",
+    "ad": "Anahtarlık halkası",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "deri-anahtarlik"
+    ],
+    "projeler": [
+      "deri-anahtarlik",
+      "epoksi-anahtarlik",
+      "makrome-anahtarlik"
+    ],
+    "satirlar": [
+      "da3",
+      "epoksi-anahtarlik-4",
+      "makrome-anahtarlik-2"
     ]
   },
   {
@@ -1073,26 +1785,6 @@
     ]
   },
   {
-    "id": "bez",
-    "ad": "Bez (çizilmeyi önlemek için)",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "musluk-conta"
-    ],
-    "projeler": [
-      "musluk-conta",
-      "kaset-temizligi",
-      "kapi-gicirtisi"
-    ],
-    "satirlar": [
-      "mc5",
-      "kaset-temizligi-3",
-      "kapi-gicirtisi-3"
-    ]
-  },
-  {
     "id": "boncuk",
     "ad": "Boncuk (isteğe bağlı)",
     "arac": false,
@@ -1108,24 +1800,6 @@
       "makrome-bileklik-2",
       "taki-kupe-halka-2",
       "taki-halhal-3"
-    ]
-  },
-  {
-    "id": "boya-vernik",
-    "ad": "Boya + vernik",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kil-tabak-baski",
-      "kil-kalemlik",
-      "kil-saat"
-    ],
-    "satirlar": [
-      "kil-tabak-baski-5",
-      "kil-kalemlik-4",
-      "kil-saat-5"
     ]
   },
   {
@@ -1147,8 +1821,8 @@
     ]
   },
   {
-    "id": "darbeli-matkap-matkap-uclari",
-    "ad": "Darbeli matkap + matkap uçları",
+    "id": "darbeli-matkap",
+    "ad": "Darbeli matkap",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -1182,6 +1856,44 @@
       "kb5",
       "tc4",
       "kalibrasyon-kupu-4"
+    ]
+  },
+  {
+    "id": "eksantrik-zimpara-makinesi",
+    "ad": "Eksantrik zımpara makinesi",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "kesme-tahtasi"
+    ],
+    "projeler": [
+      "kesme-tahtasi",
+      "nehir-tahta",
+      "palet-sehpa"
+    ],
+    "satirlar": [
+      "kt6",
+      "nt6",
+      "palet-sehpa-3"
+    ]
+  },
+  {
+    "id": "el-blenderi",
+    "ad": "El blenderı (sadece sabun için)",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "soguk-sabun",
+      "zeytinyagli-kastil",
+      "defne-sabunu"
+    ],
+    "satirlar": [
+      "ss6",
+      "zeytinyagli-kastil-5",
+      "defne-sabunu-6"
     ]
   },
   {
@@ -1256,8 +1968,8 @@
     ],
     "satirlar": [
       "ahsap-kasik-6",
-      "servis-tepsisi-5",
-      "mama-standi-5"
+      "servis-tepsisi-6",
+      "mama-standi-6"
     ]
   },
   {
@@ -1291,8 +2003,8 @@
       "epoksi-tabak-duvar"
     ],
     "satirlar": [
-      "epoksi-tepsi-5",
-      "epoksi-masa-kaplama-4",
+      "epoksi-tepsi-6",
+      "epoksi-masa-kaplama-5",
       "epoksi-tabak-duvar-5"
     ]
   },
@@ -1333,23 +2045,23 @@
     ]
   },
   {
-    "id": "kolye-halkasi-zincir",
-    "ad": "Kolye halkası + zincir",
+    "id": "kenar-cilasi",
+    "ad": "Kenar cilası",
     "arac": false,
     "evde": false,
     "altin": true,
     "altinProjeler": [
-      "epoksi-kolye"
+      "deri-kartlik"
     ],
     "projeler": [
-      "epoksi-kolye",
-      "epoksi-kolye-sise",
-      "kil-isim-kolye"
+      "deri-kartlik",
+      "deri-cuzdan",
+      "deri-tasma"
     ],
     "satirlar": [
-      "ek4",
-      "epoksi-kolye-sise-5",
-      "kil-isim-kolye-3"
+      "dk7b",
+      "deri-cuzdan-6",
+      "deri-tasma-6"
     ]
   },
   {
@@ -1373,6 +2085,26 @@
     ]
   },
   {
+    "id": "kopuk-uyumlu-yapistirici",
+    "ad": "Köpük uyumlu yapıştırıcı (UHU Por vb.)",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "depron-planor"
+    ],
+    "projeler": [
+      "depron-planor",
+      "mimari-maket",
+      "strafor-kale"
+    ],
+    "satirlar": [
+      "dp3",
+      "mk-mm4b",
+      "mk-sk5"
+    ]
+  },
+  {
     "id": "kostik-soda-sodyum-hidroksit-saf",
     "ad": "Kostik soda (sodyum hidroksit, saf)",
     "arac": false,
@@ -1391,24 +2123,6 @@
     ]
   },
   {
-    "id": "kova",
-    "ad": "Kova (sadece akvaryum için)",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "su-degisimi",
-      "dis-filtre-bakimi",
-      "lavabo-sifon-temizligi"
-    ],
-    "satirlar": [
-      "su-degisimi-2",
-      "dis-filtre-bakimi-1",
-      "lavabo-sifon-temizligi-1"
-    ]
-  },
-  {
     "id": "kursun-kalem",
     "ad": "Kurşun kalem",
     "arac": false,
@@ -1422,7 +2136,7 @@
     ],
     "satirlar": [
       "pirografi-kasik-3",
-      "pirografi-mandala-4",
+      "pirografi-mandala-5",
       "pirografi-deri-3"
     ]
   },
@@ -1445,24 +2159,6 @@
     ]
   },
   {
-    "id": "led-220-direnc",
-    "ad": "LED + 220 Ω direnç",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "butonlu-led",
-      "pot-led-parlaklik",
-      "reaksiyon-oyunu"
-    ],
-    "satirlar": [
-      "butonlu-led-4",
-      "pot-led-parlaklik-4",
-      "reaksiyon-oyunu-3"
-    ]
-  },
-  {
     "id": "mat-vernik",
     "ad": "Mat vernik",
     "arac": false,
@@ -1478,122 +2174,26 @@
     ],
     "satirlar": [
       "py5",
-      "ahsap-saat-5",
+      "ahsap-saat-6",
       "kutuk-kalemlik-4"
     ]
   },
   {
-    "id": "matkap",
-    "ad": "Matkap",
-    "arac": true,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "kus-yuvasi"
-    ],
-    "projeler": [
-      "kus-yuvasi",
-      "kutuk-kalemlik",
-      "canli-yem-kovasi"
-    ],
-    "satirlar": [
-      "ky5",
-      "kutuk-kalemlik-3",
-      "canli-yem-kovasi-4"
-    ]
-  },
-  {
-    "id": "mentese",
-    "ad": "Menteşe (küçük)",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "kus-yuvasi"
-    ],
-    "projeler": [
-      "kus-yuvasi",
-      "kedi-tuvalet-dolabi",
-      "rc-rampa"
-    ],
-    "satirlar": [
-      "ky3",
-      "kedi-tuvalet-dolabi-4",
-      "rc-rp2"
-    ]
-  },
-  {
-    "id": "mezura",
-    "ad": "Mezura",
-    "arac": true,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "makrome-aski"
-    ],
-    "projeler": [
-      "makrome-aski",
-      "cekmece-bolme",
-      "sele-yukseklik"
-    ],
-    "satirlar": [
-      "ma4",
-      "cekmece-bolme-4",
-      "sele-yukseklik-2"
-    ]
-  },
-  {
-    "id": "mikrofiber-bez",
-    "ad": "Mikrofiber bez",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "bisiklet-yikama",
-      "deri-tamir-bakim",
-      "terraryum-bakimi"
-    ],
-    "satirlar": [
-      "bisiklet-yikama-4",
-      "deri-tamir-bakim-3",
-      "terraryum-bakimi-4"
-    ]
-  },
-  {
-    "id": "nitril-eldiven",
-    "ad": "Nitril eldiven",
+    "id": "matkap-ucu-seti",
+    "ad": "Matkap ucu seti",
     "arac": true,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "hidrolik-fren-hava",
-      "deri-boyama",
-      "epoksi-kase"
+      "raf-montaji",
+      "tv-duvar-montaji",
+      "kornis-montaji"
     ],
     "satirlar": [
-      "hidrolik-fren-hava-3",
-      "deri-boyama-5",
-      "epoksi-kase-5"
-    ]
-  },
-  {
-    "id": "pamuk-fitil",
-    "ad": "Pamuk fitil",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kendi-sulayan-saksi",
-      "bal-mumu-mum",
-      "masaj-mumu"
-    ],
-    "satirlar": [
-      "kendi-sulayan-saksi-4",
-      "bal-mumu-mum-2",
-      "masaj-mumu-6"
+      "raf-montaji-2",
+      "tv-duvar-montaji-3",
+      "kornis-montaji-3"
     ]
   },
   {
@@ -1633,9 +2233,9 @@
     ]
   },
   {
-    "id": "sicak-silikon-tabancasi-cubuk",
-    "ad": "Sıcak silikon tabancası + çubuk",
-    "arac": true,
+    "id": "silikon-cubuk",
+    "ad": "Silikon çubuk",
+    "arac": false,
     "evde": false,
     "altin": true,
     "altinProjeler": [
@@ -1647,27 +2247,9 @@
       "karton-kale"
     ],
     "satirlar": [
-      "bp4",
-      "mo5",
-      "oy-kk3"
-    ]
-  },
-  {
-    "id": "su",
-    "ad": "Su",
-    "arac": false,
-    "evde": true,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "hamur-yemi",
-      "kil-kalemlik",
-      "sivi-sabun"
-    ],
-    "satirlar": [
-      "hamur-yemi-4",
-      "kil-kalemlik-3",
-      "sivi-sabun-2"
+      "bp4b",
+      "mo5b",
+      "oy-kk3b"
     ]
   },
   {
@@ -1686,8 +2268,26 @@
     ],
     "satirlar": [
       "na9",
-      "karides-akvaryumu-6",
+      "karides-akvaryumu-7",
       "yosun-kontrol-4"
+    ]
+  },
+  {
+    "id": "sunger",
+    "ad": "Sünger",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "deri-damgalama",
+      "rezervuar-ic-takim",
+      "fayans-derz-yenileme"
+    ],
+    "satirlar": [
+      "deri-damgalama-5",
+      "rezervuar-ic-takim-3",
+      "fayans-derz-yenileme-4"
     ]
   },
   {
@@ -1705,25 +2305,27 @@
     "satirlar": [
       "sise-bahcesi-3",
       "led-terraryum-4",
-      "akvaryumdan-terraryum-3"
+      "akvaryumdan-terraryum-4"
     ]
   },
   {
-    "id": "testere-matkap",
-    "ad": "Testere + matkap",
+    "id": "toz-maskesi",
+    "ad": "Toz maskesi",
     "arac": true,
     "evde": false,
-    "altin": false,
-    "altinProjeler": [],
+    "altin": true,
+    "altinProjeler": [
+      "epoksi-altlik"
+    ],
     "projeler": [
-      "cicek-kutusu",
-      "bitki-merdiveni",
-      "yukseltilmis-yatak"
+      "epoksi-altlik",
+      "beton-saksi",
+      "kuf-temizligi"
     ],
     "satirlar": [
-      "cicek-kutusu-5",
-      "bitki-merdiveni-5",
-      "yukseltilmis-yatak-6"
+      "ea6b",
+      "beton-saksi-6",
+      "kuf-temizligi-3"
     ]
   },
   {
@@ -1763,21 +2365,23 @@
     ]
   },
   {
-    "id": "zimba-seti",
-    "ad": "Zımba seti (4 mm, 4 dişli)",
+    "id": "yuvarlak-agizli-pense",
+    "ad": "Yuvarlak ağızlı pense",
     "arac": true,
     "evde": false,
-    "altin": false,
-    "altinProjeler": [],
+    "altin": true,
+    "altinProjeler": [
+      "boncuk-kupe"
+    ],
     "projeler": [
-      "deri-cuzdan",
-      "deri-pasaport-kilifi",
-      "deri-kemer-canta"
+      "tel-sarma-kolye",
+      "boncuk-kupe",
+      "taki-dogal-tas-kupe"
     ],
     "satirlar": [
-      "deri-cuzdan-3",
-      "deri-pasaport-kilifi-3",
-      "deri-kemer-canta-4"
+      "tk4",
+      "bk5",
+      "taki-dogal-tas-kupe-4"
     ]
   },
   {
@@ -1831,7 +2435,7 @@
     "satirlar": [
       "surus-oncesi-kontrol-3",
       "kaset-temizligi-4",
-      "kis-depolama-3"
+      "kis-depolama-4"
     ]
   },
   {
@@ -1933,6 +2537,24 @@
     ]
   },
   {
+    "id": "aa-pil",
+    "ad": "AA pil",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "bluetooth-araba"
+    ],
+    "projeler": [
+      "bluetooth-araba",
+      "ahsap-saat"
+    ],
+    "satirlar": [
+      "ba6b",
+      "ahsap-saat-3"
+    ]
+  },
+  {
     "id": "ahsap-halka",
     "ad": "Ahşap halka",
     "arac": false,
@@ -2011,39 +2633,7 @@
     ],
     "satirlar": [
       "yr4",
-      "palet-sehpa-4"
-    ]
-  },
-  {
-    "id": "ahsap-yagi",
-    "ad": "Ahşap yağı",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "tablet-standi",
-      "pirografi-isimlik"
-    ],
-    "satirlar": [
-      "tablet-standi-4",
-      "pirografi-isimlik-4"
-    ]
-  },
-  {
-    "id": "akrilik-boya-vernik",
-    "ad": "Akrilik boya + vernik",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kil-mekan-plakasi",
-      "kil-mum-tutucu"
-    ],
-    "satirlar": [
-      "kil-mekan-plakasi-5",
-      "kil-mum-tutucu-4"
+      "palet-sehpa-5"
     ]
   },
   {
@@ -2065,6 +2655,22 @@
     ]
   },
   {
+    "id": "akvaryum-hava-pompasi",
+    "ad": "Akvaryum hava pompası",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "karides-akvaryumu",
+      "artemia"
+    ],
+    "satirlar": [
+      "karides-akvaryumu-3",
+      "artemia-3"
+    ]
+  },
+  {
     "id": "akvaryum-silikonu",
     "ad": "Akvaryum silikonu",
     "arac": false,
@@ -2081,6 +2687,24 @@
     ]
   },
   {
+    "id": "altin-yaldiz-boya",
+    "ad": "Altın yaldız boya",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "taki-tabagi"
+    ],
+    "projeler": [
+      "taki-tabagi",
+      "kil-yuzuk-tabagi"
+    ],
+    "satirlar": [
+      "tt3b",
+      "kil-yuzuk-tabagi-4"
+    ]
+  },
+  {
     "id": "aluminyum-folyo",
     "ad": "Alüminyum folyo",
     "arac": false,
@@ -2094,24 +2718,6 @@
     "satirlar": [
       "kil-yuzuk-tabagi-2",
       "taki-temizleme-1"
-    ]
-  },
-  {
-    "id": "anahtarlik-halkasi",
-    "ad": "Anahtarlık halkası",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "deri-anahtarlik"
-    ],
-    "projeler": [
-      "deri-anahtarlik",
-      "makrome-anahtarlik"
-    ],
-    "satirlar": [
-      "da3",
-      "makrome-anahtarlik-2"
     ]
   },
   {
@@ -2146,6 +2752,38 @@
     "satirlar": [
       "rc-nk1",
       "rc-st1"
+    ]
+  },
+  {
+    "id": "astar",
+    "ad": "Astar",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "ahsap-sahte-yem",
+      "duvar-boyama"
+    ],
+    "satirlar": [
+      "sy6b",
+      "duvar-boyama-2"
+    ]
+  },
+  {
+    "id": "bahce-topragi",
+    "ad": "Bahçe toprağı",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "sicak-kompost",
+      "yukseltilmis-yatak"
+    ],
+    "satirlar": [
+      "sicak-kompost-5",
+      "yukseltilmis-yatak-5"
     ]
   },
   {
@@ -2277,7 +2915,7 @@
       "deri-canta-sapi"
     ],
     "satirlar": [
-      "deri-tasma-3",
+      "deri-tasma-4",
       "deri-canta-sapi-2"
     ]
   },
@@ -2316,6 +2954,22 @@
     ]
   },
   {
+    "id": "d-halka",
+    "ad": "D-halka",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "deri-tasma",
+      "paracord-tasma"
+    ],
+    "satirlar": [
+      "deri-tasma-3",
+      "paracord-tasma-3"
+    ]
+  },
+  {
     "id": "dal-parcalari",
     "ad": "Dal parçaları (çit için)",
     "arac": false,
@@ -2334,24 +2988,6 @@
     ]
   },
   {
-    "id": "dekupaj-testere",
-    "ad": "Dekupaj testere",
-    "arac": true,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "kesme-tahtasi"
-    ],
-    "projeler": [
-      "kesme-tahtasi",
-      "kitap-standi"
-    ],
-    "satirlar": [
-      "kt5",
-      "kitap-standi-4"
-    ]
-  },
-  {
     "id": "delik-testere-dekupaj",
     "ad": "Delik testere / dekupaj",
     "arac": true,
@@ -2363,7 +2999,7 @@
       "kedi-tuvalet-dolabi"
     ],
     "satirlar": [
-      "mama-standi-4",
+      "mama-standi-5",
       "kedi-tuvalet-dolabi-2"
     ]
   },
@@ -2395,8 +3031,8 @@
       "deri-kemer-canta"
     ],
     "satirlar": [
-      "deri-cuzdan-6",
-      "deri-kemer-canta-5"
+      "deri-cuzdan-7",
+      "deri-kemer-canta-6"
     ]
   },
   {
@@ -2452,6 +3088,38 @@
     ]
   },
   {
+    "id": "drenaj-filesi",
+    "ad": "Drenaj filesi",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "akvaryumdan-terraryum",
+      "biyoaktif-terraryum"
+    ],
+    "satirlar": [
+      "akvaryumdan-terraryum-3",
+      "biyoaktif-terraryum-3"
+    ]
+  },
+  {
+    "id": "drenaj-tasi",
+    "ad": "Drenaj taşı",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "akvaryumdan-terraryum",
+      "biyoaktif-terraryum"
+    ],
+    "satirlar": [
+      "akvaryumdan-terraryum-2",
+      "biyoaktif-terraryum-2"
+    ]
+  },
+  {
     "id": "dubel-ve-vida",
     "ad": "Dübel ve vida (duvara uygun)",
     "arac": false,
@@ -2480,7 +3148,7 @@
     ],
     "satirlar": [
       "yr3",
-      "raf-montaji-2"
+      "raf-montaji-3"
     ]
   },
   {
@@ -2497,22 +3165,6 @@
     "satirlar": [
       "kus-banyosu-4",
       "zen-bahcesi-3"
-    ]
-  },
-  {
-    "id": "el-blenderi",
-    "ad": "El blenderı (sadece sabun için)",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "soguk-sabun",
-      "zeytinyagli-kastil"
-    ],
-    "satirlar": [
-      "ss6",
-      "zeytinyagli-kastil-5"
     ]
   },
   {
@@ -2547,6 +3199,24 @@
     "satirlar": [
       "kt3",
       "pirografi-kasik-4"
+    ]
+  },
+  {
+    "id": "gonye",
+    "ad": "Gönye",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "ahsap-kutu"
+    ],
+    "projeler": [
+      "ahsap-kutu",
+      "wardian-kutusu"
+    ],
+    "satirlar": [
+      "ak5",
+      "wardian-kutusu-6"
     ]
   },
   {
@@ -2614,8 +3284,24 @@
     ]
   },
   {
-    "id": "hava-hortumu",
-    "ad": "Hava hortumu",
+    "id": "hassas-terazi",
+    "ad": "Hassas terazi",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "zeytinyagli-kastil",
+      "defne-sabunu"
+    ],
+    "satirlar": [
+      "zeytinyagli-kastil-4",
+      "defne-sabunu-5"
+    ]
+  },
+  {
+    "id": "hava-tasi",
+    "ad": "Hava taşı (küçük)",
     "arac": false,
     "evde": false,
     "altin": true,
@@ -2624,27 +3310,11 @@
     ],
     "projeler": [
       "sunger-filtre",
-      "diy-co2"
+      "canli-yem-kovasi"
     ],
     "satirlar": [
-      "sf5",
-      "co5"
-    ]
-  },
-  {
-    "id": "havya-lehim",
-    "ad": "Havya + lehim (isteğe bağlı)",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "isikli-diorama",
-      "rc-led-far"
-    ],
-    "satirlar": [
-      "mk-id5",
-      "rc-lf6"
+      "sf7",
+      "canli-yem-kovasi-3"
     ]
   },
   {
@@ -2718,6 +3388,22 @@
     ]
   },
   {
+    "id": "ilik-su",
+    "ad": "Ilık su",
+    "arac": false,
+    "evde": true,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "dogal-yaprak-biti",
+      "bisiklet-yikama"
+    ],
+    "satirlar": [
+      "dogal-yaprak-biti-3",
+      "bisiklet-yikama-2"
+    ]
+  },
+  {
     "id": "izopropil-alkol-sprey",
     "ad": "İzopropil alkol sprey",
     "arac": false,
@@ -2765,8 +3451,8 @@
       "tv-duvar-montaji"
     ],
     "satirlar": [
-      "raf-montaji-4",
-      "tv-duvar-montaji-4"
+      "raf-montaji-5",
+      "tv-duvar-montaji-5"
     ]
   },
   {
@@ -2886,6 +3572,40 @@
     ]
   },
   {
+    "id": "kenar-kirici",
+    "ad": "Kenar kırıcı",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "deri-cuzdan",
+      "deri-pasaport-kilifi"
+    ],
+    "satirlar": [
+      "deri-cuzdan-5",
+      "deri-pasaport-kilifi-5"
+    ]
+  },
+  {
+    "id": "kenar-yuvarlatici",
+    "ad": "Kenar yuvarlatıcı",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "deri-kartlik"
+    ],
+    "projeler": [
+      "deri-kartlik",
+      "deri-kemer"
+    ],
+    "satirlar": [
+      "dk7",
+      "dkm5"
+    ]
+  },
+  {
     "id": "kesilmeye-dayanikli-eldiven",
     "ad": "Kesilmeye dayanıklı eldiven",
     "arac": true,
@@ -2918,22 +3638,6 @@
     ]
   },
   {
-    "id": "kirmizi-led-220-direnc",
-    "ad": "Kırmızı LED + 220 Ω direnç",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "nem-sensoru",
-      "hareket-alarmi"
-    ],
-    "satirlar": [
-      "ns4",
-      "hareket-alarmi-5"
-    ]
-  },
-  {
     "id": "kontrplak-9-mm",
     "ad": "Kontrplak 9 mm (kavak veya huş)",
     "arac": false,
@@ -2947,24 +3651,6 @@
     "satirlar": [
       "oy-ay1",
       "rc-rp1"
-    ]
-  },
-  {
-    "id": "kopuk-uyumlu-yapistirici",
-    "ad": "Köpük uyumlu yapıştırıcı (UHU Por vb.)",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "depron-planor"
-    ],
-    "projeler": [
-      "depron-planor",
-      "strafor-kale"
-    ],
-    "satirlar": [
-      "dp3",
-      "mk-sk5"
     ]
   },
   {
@@ -3018,19 +3704,21 @@
     ]
   },
   {
-    "id": "makas-mezura",
-    "ad": "Makas + mezura",
-    "arac": true,
+    "id": "maket-yapistiricisi",
+    "ad": "Maket yapıştırıcısı (ince uçlu)",
+    "arac": false,
     "evde": false,
-    "altin": false,
-    "altinProjeler": [],
+    "altin": true,
+    "altinProjeler": [
+      "plastik-maket"
+    ],
     "projeler": [
-      "makrome-perde",
-      "makrome-canta"
+      "plastik-maket",
+      "tank-maketi"
     ],
     "satirlar": [
-      "makrome-perde-4",
-      "makrome-canta-3"
+      "pm2",
+      "mk-tk7"
     ]
   },
   {
@@ -3047,6 +3735,22 @@
     "satirlar": [
       "makrome-anahtarlik-1",
       "makrome-tavuk-1"
+    ]
+  },
+  {
+    "id": "maskeleme-bandi",
+    "ad": "Maskeleme bandı",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "duvar-boyama",
+      "suluboya-kartpostal"
+    ],
+    "satirlar": [
+      "duvar-boyama-7",
+      "suluboya-kartpostal-4"
     ]
   },
   {
@@ -3134,6 +3838,22 @@
     ]
   },
   {
+    "id": "pamuk",
+    "ad": "Pamuk",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "seramik-kupa-boyama",
+      "cam-boyama"
+    ],
+    "satirlar": [
+      "seramik-kupa-boyama-4",
+      "cam-boyama-5"
+    ]
+  },
+  {
     "id": "pamuklu-ip",
     "ad": "Pamuklu ip (4 kalınlık)",
     "arac": false,
@@ -3211,8 +3931,24 @@
       "deri-canta-sapi"
     ],
     "satirlar": [
-      "deri-tasma-4",
+      "deri-tasma-5",
       "deri-canta-sapi-3"
+    ]
+  },
+  {
+    "id": "perlit",
+    "ad": "Perlit",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "celikle-cogaltma",
+      "etcil-terraryum"
+    ],
+    "satirlar": [
+      "celikle-cogaltma-3",
+      "etcil-terraryum-3"
     ]
   },
   {
@@ -3245,6 +3981,22 @@
     "satirlar": [
       "tc3",
       "renkli-anahtarlik-3d-2"
+    ]
+  },
+  {
+    "id": "plastik-spatula",
+    "ad": "Plastik spatula",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "laminat-cizik-tamiri",
+      "duvar-kagidi"
+    ],
+    "satirlar": [
+      "laminat-cizik-tamiri-2",
+      "duvar-kagidi-4"
     ]
   },
   {
@@ -3501,6 +4253,22 @@
     ]
   },
   {
+    "id": "su-gecirmez-parlak-vernik",
+    "ad": "Su geçirmez parlak vernik",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "kil-saksi",
+      "kil-sabunluk"
+    ],
+    "satirlar": [
+      "kil-saksi-4",
+      "kil-sabunluk-4"
+    ]
+  },
+  {
     "id": "su-gecirmez-vernik",
     "ad": "Su geçirmez vernik",
     "arac": false,
@@ -3512,24 +4280,8 @@
       "wardian-kutusu"
     ],
     "satirlar": [
-      "akvaryum-sehpasi-6",
+      "akvaryum-sehpasi-7",
       "wardian-kutusu-4"
-    ]
-  },
-  {
-    "id": "sunger-kova",
-    "ad": "Sünger + kova",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "rezervuar-ic-takim",
-      "fayans-derz-yenileme"
-    ],
-    "satirlar": [
-      "rezervuar-ic-takim-3",
-      "fayans-derz-yenileme-4"
     ]
   },
   {
@@ -3601,24 +4353,6 @@
     ]
   },
   {
-    "id": "testere",
-    "ad": "Testere",
-    "arac": true,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "kus-yuvasi"
-    ],
-    "projeler": [
-      "kus-yuvasi",
-      "kus-tunegi"
-    ],
-    "satirlar": [
-      "ky6",
-      "kus-tunegi-3"
-    ]
-  },
-  {
     "id": "tillandsia",
     "ad": "Tillandsia (hava bitkisi)",
     "arac": false,
@@ -3632,6 +4366,54 @@
     "satirlar": [
       "at-b",
       "hava-bitkisi-duvari-2"
+    ]
+  },
+  {
+    "id": "toka",
+    "ad": "Toka",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "deri-saat-kayisi",
+      "deri-tasma"
+    ],
+    "satirlar": [
+      "deri-saat-kayisi-3",
+      "deri-tasma-2"
+    ]
+  },
+  {
+    "id": "torf",
+    "ad": "Torf",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "celikle-cogaltma",
+      "kokedama"
+    ],
+    "satirlar": [
+      "celikle-cogaltma-4",
+      "kokedama-2"
+    ]
+  },
+  {
+    "id": "tornavida-seti",
+    "ad": "Tornavida seti",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "kapi-ayari",
+      "kapi-kolu-degisimi"
+    ],
+    "satirlar": [
+      "kapi-ayari-1",
+      "kapi-kolu-degisimi-2"
     ]
   },
   {
@@ -3701,19 +4483,19 @@
     ]
   },
   {
-    "id": "vernik",
-    "ad": "Vernik",
+    "id": "vida",
+    "ad": "Vida",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "kil-esarp-halkasi",
-      "tas-boyama-mandala"
+      "kirpi-evi",
+      "rc-rampa"
     ],
     "satirlar": [
-      "kil-esarp-halkasi-4",
-      "tas-boyama-mandala-4"
+      "kirpi-evi-4",
+      "rc-rp5"
     ]
   },
   {
@@ -3808,7 +4590,7 @@
       "deri-makas-kilifi"
     ],
     "satirlar": [
-      "deri-kalemlik-4",
+      "deri-kalemlik-5",
       "deri-makas-kilifi-3"
     ]
   },
@@ -4177,20 +4959,6 @@
     ]
   },
   {
-    "id": "5-mm-led",
-    "ad": "5 mm LED",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "led-yanip-sonme"
-    ],
-    "satirlar": [
-      "led-yanip-sonme-3"
-    ]
-  },
-  {
     "id": "5-v-dc-fan",
     "ad": "5 V DC fan",
     "arac": false,
@@ -4277,8 +5045,8 @@
     ]
   },
   {
-    "id": "9-v-pil-klipsli-jak",
-    "ad": "9 V pil + klipsli jak",
+    "id": "9-v-pil",
+    "ad": "9 V pil",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -4291,17 +5059,17 @@
     ]
   },
   {
-    "id": "aa-pil",
-    "ad": "AA pil",
+    "id": "9-v-pil-klipsi",
+    "ad": "9 V pil klipsi (jaklı)",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "ahsap-saat"
+      "su-seviye-alarmi"
     ],
     "satirlar": [
-      "ahsap-saat-3"
+      "su-seviye-alarmi-5"
     ]
   },
   {
@@ -4661,6 +5429,20 @@
     ]
   },
   {
+    "id": "ahsap-matkap-ucu-seti",
+    "ad": "Ahşap matkap ucu seti",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "yuzer-raf"
+    ],
+    "satirlar": [
+      "yr5b"
+    ]
+  },
+  {
     "id": "ahsap-raf-tahtasi-40-15-cm",
     "ad": "Ahşap raf tahtası 40×15 cm (4 delikli)",
     "arac": false,
@@ -4686,20 +5468,6 @@
     ],
     "satirlar": [
       "mama-standi-1"
-    ]
-  },
-  {
-    "id": "ahsap-tutkali-kucuk-civi",
-    "ad": "Ahşap tutkalı + küçük çivi",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "servis-tepsisi"
-    ],
-    "satirlar": [
-      "servis-tepsisi-3"
     ]
   },
   {
@@ -4775,6 +5543,20 @@
     ]
   },
   {
+    "id": "ahsap-vidasi",
+    "ad": "Ahşap vidası",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "mama-standi"
+    ],
+    "satirlar": [
+      "mama-standi-3"
+    ]
+  },
+  {
     "id": "ahsap-vidasi-3-5-30-mm",
     "ad": "Ahşap vidası 3,5×30 mm",
     "arac": false,
@@ -4802,20 +5584,6 @@
     ],
     "satirlar": [
       "kd4"
-    ]
-  },
-  {
-    "id": "ahsap-vidasi-tutkal",
-    "ad": "Ahşap vidası + tutkal",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "mama-standi"
-    ],
-    "satirlar": [
-      "mama-standi-3"
     ]
   },
   {
@@ -4875,34 +5643,6 @@
     ]
   },
   {
-    "id": "akrilik-boya-astar",
-    "ad": "Akrilik boya + astar",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "ahsap-sahte-yem"
-    ],
-    "satirlar": [
-      "sy6"
-    ]
-  },
-  {
-    "id": "akrilik-boya-su-gecirmez-vernik",
-    "ad": "Akrilik boya + su geçirmez vernik",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kil-saksi"
-    ],
-    "satirlar": [
-      "kil-saksi-3"
-    ]
-  },
-  {
     "id": "akrilik-boya-veya-renkli-bant",
     "ad": "Akrilik boya veya renkli bant",
     "arac": false,
@@ -4914,22 +5654,6 @@
     ],
     "satirlar": [
       "oy-sb2"
-    ]
-  },
-  {
-    "id": "akrilik-boya-yaldiz-boya",
-    "ad": "Akrilik boya + yaldız boya",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "taki-tabagi"
-    ],
-    "projeler": [
-      "taki-tabagi"
-    ],
-    "satirlar": [
-      "tt3"
     ]
   },
   {
@@ -5165,20 +5889,6 @@
     ]
   },
   {
-    "id": "alkol-pamuk",
-    "ad": "Alkol + pamuk",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "cam-boyama"
-    ],
-    "satirlar": [
-      "cam-boyama-3"
-    ]
-  },
-  {
     "id": "altigen-tornavida-seti",
     "ad": "Altıgen tornavida seti (1,5–2,5 mm)",
     "arac": true,
@@ -5204,20 +5914,6 @@
     ],
     "satirlar": [
       "epoksi-kase-3"
-    ]
-  },
-  {
-    "id": "altin-yaldiz-boya",
-    "ad": "Altın yaldız boya",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kil-yuzuk-tabagi"
-    ],
-    "satirlar": [
-      "kil-yuzuk-tabagi-4"
     ]
   },
   {
@@ -5277,20 +5973,6 @@
     ]
   },
   {
-    "id": "anahtarlik-halkasi-vida-halkasi",
-    "ad": "Anahtarlık halkası + vida halkası",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "epoksi-anahtarlik"
-    ],
-    "satirlar": [
-      "epoksi-anahtarlik-4"
-    ]
-  },
-  {
     "id": "analog-joystick-modulu",
     "ad": "Analog joystick modülü",
     "arac": false,
@@ -5315,7 +5997,7 @@
       "karides-akvaryumu"
     ],
     "satirlar": [
-      "karides-akvaryumu-3"
+      "karides-akvaryumu-4"
     ]
   },
   {
@@ -5432,20 +6114,6 @@
     ],
     "satirlar": [
       "na2"
-    ]
-  },
-  {
-    "id": "astar",
-    "ad": "Astar",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "duvar-boyama"
-    ],
-    "satirlar": [
-      "duvar-boyama-2"
     ]
   },
   {
@@ -5621,6 +6289,20 @@
     ]
   },
   {
+    "id": "baglama-ipligi",
+    "ad": "Bağlama ipliği",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "suni-sinek"
+    ],
+    "satirlar": [
+      "suni-sinek-4"
+    ]
+  },
+  {
     "id": "baglama-mengenesi",
     "ad": "Bağlama mengenesi",
     "arac": true,
@@ -5649,20 +6331,6 @@
     ]
   },
   {
-    "id": "bahce-topragi",
-    "ad": "Bahçe toprağı",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "sicak-kompost"
-    ],
-    "satirlar": [
-      "sicak-kompost-4"
-    ]
-  },
-  {
     "id": "bahce-topragi-gubresiz",
     "ad": "Bahçe toprağı (gübresiz)",
     "arac": false,
@@ -5674,20 +6342,6 @@
     ],
     "satirlar": [
       "kedi-cimi-3"
-    ]
-  },
-  {
-    "id": "bahce-topragi-kompost",
-    "ad": "Bahçe toprağı + kompost",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "yukseltilmis-yatak"
-    ],
-    "satirlar": [
-      "yukseltilmis-yatak-5"
     ]
   },
   {
@@ -5957,20 +6611,6 @@
     ]
   },
   {
-    "id": "beyaz-led-220-direnc",
-    "ad": "Beyaz LED + 220 Ω direnç",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "ldr-gece-lambasi"
-    ],
-    "satirlar": [
-      "ldr-gece-lambasi-5"
-    ]
-  },
-  {
     "id": "beyaz-pla",
     "ad": "Beyaz PLA",
     "arac": false,
@@ -6024,34 +6664,6 @@
     ],
     "satirlar": [
       "kalipli-sabun-hediye-1"
-    ]
-  },
-  {
-    "id": "bez-kucuk-kap",
-    "ad": "Bez + küçük kap",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "radyator-hava-alma"
-    ],
-    "satirlar": [
-      "radyator-hava-alma-3"
-    ]
-  },
-  {
-    "id": "bez-temizleyici",
-    "ad": "Bez + temizleyici",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kis-depolama"
-    ],
-    "satirlar": [
-      "kis-depolama-2"
     ]
   },
   {
@@ -6135,7 +6747,7 @@
       "kis-depolama"
     ],
     "satirlar": [
-      "kis-depolama-4"
+      "kis-depolama-5"
     ]
   },
   {
@@ -6149,7 +6761,7 @@
       "bisiklet-yikama"
     ],
     "satirlar": [
-      "bisiklet-yikama-2"
+      "bisiklet-yikama-3"
     ]
   },
   {
@@ -6251,7 +6863,7 @@
       "biyoaktif-terraryum"
     ],
     "satirlar": [
-      "biyoaktif-terraryum-6"
+      "biyoaktif-terraryum-7"
     ]
   },
   {
@@ -6323,12 +6935,12 @@
       "biyoaktif-terraryum"
     ],
     "satirlar": [
-      "biyoaktif-terraryum-3"
+      "biyoaktif-terraryum-4"
     ]
   },
   {
-    "id": "bobin-tutucu-baglama-ipligi",
-    "ad": "Bobin tutucu + bağlama ipliği",
+    "id": "bobin-tutucu",
+    "ad": "Bobin tutucu",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -6397,8 +7009,8 @@
     ]
   },
   {
-    "id": "bonsai-topragi-turba",
-    "ad": "Bonsai toprağı (akadama) + turba",
+    "id": "bonsai-topragi",
+    "ad": "Bonsai toprağı (akadama)",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -6450,6 +7062,48 @@
     ],
     "satirlar": [
       "mk-sg1"
+    ]
+  },
+  {
+    "id": "boya-paleti",
+    "ad": "Boya paleti",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "akrilik-tuval-manzara"
+    ],
+    "satirlar": [
+      "akrilik-tuval-manzara-4"
+    ]
+  },
+  {
+    "id": "boya-rulosu",
+    "ad": "Boya rulosu",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "duvar-boyama"
+    ],
+    "satirlar": [
+      "duvar-boyama-3"
+    ]
+  },
+  {
+    "id": "boya-tavasi",
+    "ad": "Boya tavası",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "duvar-boyama"
+    ],
+    "satirlar": [
+      "duvar-boyama-4"
     ]
   },
   {
@@ -6619,7 +7273,7 @@
       "reaksiyon-oyunu"
     ],
     "satirlar": [
-      "reaksiyon-oyunu-5"
+      "reaksiyon-oyunu-6"
     ]
   },
   {
@@ -6661,7 +7315,7 @@
       "palet-sehpa"
     ],
     "satirlar": [
-      "palet-sehpa-5"
+      "palet-sehpa-6"
     ]
   },
   {
@@ -6697,8 +7351,8 @@
     ]
   },
   {
-    "id": "cam-boyasi-kontur",
-    "ad": "Cam boyası + kontür",
+    "id": "cam-boyasi",
+    "ad": "Cam boyası",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -6885,8 +7539,8 @@
     ]
   },
   {
-    "id": "cam-veya-pleksi-arka-mdf",
-    "ad": "Cam veya pleksi + arka MDF",
+    "id": "cam-veya-pleksi",
+    "ad": "Cam veya pleksi",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -6895,7 +7549,7 @@
       "resim-cercevesi"
     ],
     "satirlar": [
-      "resim-cercevesi-5"
+      "resim-cercevesi-6"
     ]
   },
   {
@@ -6997,21 +7651,7 @@
       "duvar-kagidi"
     ],
     "satirlar": [
-      "duvar-kagidi-5"
-    ]
-  },
-  {
-    "id": "celik-cetvel",
-    "ad": "Çelik cetvel",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "mimari-maket"
-    ],
-    "satirlar": [
-      "mk-mm2"
+      "duvar-kagidi-6"
     ]
   },
   {
@@ -7026,20 +7666,6 @@
     ],
     "satirlar": [
       "resim-cercevesi-1"
-    ]
-  },
-  {
-    "id": "cetvel-maket-bicagi",
-    "ad": "Cetvel + maket bıçağı",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "deri-tabak-tepsi"
-    ],
-    "satirlar": [
-      "deri-tabak-tepsi-4"
     ]
   },
   {
@@ -7112,6 +7738,20 @@
     ],
     "satirlar": [
       "oy-fr1"
+    ]
+  },
+  {
+    "id": "cila",
+    "ad": "Cila",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "epoksi-kalem"
+    ],
+    "satirlar": [
+      "epoksi-kalem-7"
     ]
   },
   {
@@ -7409,20 +8049,6 @@
     ]
   },
   {
-    "id": "d-halka",
-    "ad": "D halka (metal)",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "paracord-tasma"
-    ],
-    "satirlar": [
-      "paracord-tasma-3"
-    ]
-  },
-  {
     "id": "daha-uzun-ahsap-vidasi",
     "ad": "Daha uzun ahşap vidası (5×60 mm)",
     "arac": false,
@@ -7437,22 +8063,8 @@
     ]
   },
   {
-    "id": "daire-dekupaj-testere-matkap",
-    "ad": "Daire/dekupaj testere + matkap",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "ayakkabilik"
-    ],
-    "satirlar": [
-      "ayakkabilik-5"
-    ]
-  },
-  {
-    "id": "daire-testere-matkap",
-    "ad": "Daire testere + matkap",
+    "id": "daire-testere",
+    "ad": "Daire testere",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -7503,7 +8115,7 @@
       "etcil-terraryum"
     ],
     "satirlar": [
-      "etcil-terraryum-4"
+      "etcil-terraryum-5"
     ]
   },
   {
@@ -7653,22 +8265,8 @@
     ]
   },
   {
-    "id": "dekupaj-daire-testere-matkap",
-    "ad": "Dekupaj/daire testere + matkap",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "akvaryum-sehpasi"
-    ],
-    "satirlar": [
-      "akvaryum-sehpasi-5"
-    ]
-  },
-  {
-    "id": "dekupaj-testere-ince-ahsap-bicagi",
-    "ad": "Dekupaj testere + ince ahşap bıçağı",
+    "id": "dekupaj-bicagi",
+    "ad": "Dekupaj bıçağı (ince ahşap)",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -7677,21 +8275,7 @@
       "ahsap-yapboz"
     ],
     "satirlar": [
-      "oy-ay2"
-    ]
-  },
-  {
-    "id": "dekupaj-testere-matkap",
-    "ad": "Dekupaj testere + matkap",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "cekme-ordek"
-    ],
-    "satirlar": [
-      "oy-co6"
+      "oy-ay2b"
     ]
   },
   {
@@ -7851,8 +8435,8 @@
     ]
   },
   {
-    "id": "demir-testeresi-ege",
-    "ad": "Demir testeresi + eğe",
+    "id": "demir-testeresi",
+    "ad": "Demir testeresi",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -8183,48 +8767,6 @@
     ]
   },
   {
-    "id": "dikis-ignesi",
-    "ad": "Dikiş iğnesi (2 adet)",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "deri-cuzdan"
-    ],
-    "satirlar": [
-      "deri-cuzdan-4"
-    ]
-  },
-  {
-    "id": "dikis-ignesi-ip",
-    "ad": "Dikiş iğnesi + ip",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "taki-brosh"
-    ],
-    "satirlar": [
-      "taki-brosh-4"
-    ]
-  },
-  {
-    "id": "dikis-ipi-2-igne",
-    "ad": "Dikiş ipi + 2 iğne",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "deri-pasaport-kilifi"
-    ],
-    "satirlar": [
-      "deri-pasaport-kilifi-2"
-    ]
-  },
-  {
     "id": "dikis-ipligi-ve-igne-dikis-makinesi",
     "ad": "Dikiş ipliği ve iğne / dikiş makinesi",
     "arac": true,
@@ -8267,8 +8809,8 @@
     ]
   },
   {
-    "id": "diorama-tabani-kucuk-evler",
-    "ad": "Diorama tabanı + küçük evler (kağıt/maket)",
+    "id": "diorama-tabani",
+    "ad": "Diorama tabanı",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -8421,7 +8963,7 @@
       "bitki-merdiveni"
     ],
     "satirlar": [
-      "bitki-merdiveni-4"
+      "bitki-merdiveni-5"
     ]
   },
   {
@@ -8481,34 +9023,6 @@
     ]
   },
   {
-    "id": "drenaj-katmani-file",
-    "ad": "Drenaj katmanı + file",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "biyoaktif-terraryum"
-    ],
-    "satirlar": [
-      "biyoaktif-terraryum-2"
-    ]
-  },
-  {
-    "id": "drenaj-tasi-file",
-    "ad": "Drenaj taşı + file",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "akvaryumdan-terraryum"
-    ],
-    "satirlar": [
-      "akvaryumdan-terraryum-2"
-    ]
-  },
-  {
     "id": "drenaj-tasi-ponza",
     "ad": "Drenaj taşı / ponza (lav taşı)",
     "arac": false,
@@ -8563,7 +9077,7 @@
       "suni-sinek"
     ],
     "satirlar": [
-      "suni-sinek-5"
+      "suni-sinek-6"
     ]
   },
   {
@@ -8591,7 +9105,7 @@
       "kornis-montaji"
     ],
     "satirlar": [
-      "kornis-montaji-4"
+      "kornis-montaji-6"
     ]
   },
   {
@@ -8619,7 +9133,7 @@
       "taki-inci-kolye"
     ],
     "satirlar": [
-      "taki-inci-kolye-4"
+      "taki-inci-kolye-5"
     ]
   },
   {
@@ -8647,7 +9161,7 @@
       "baharat-rafi"
     ],
     "satirlar": [
-      "baharat-rafi-4"
+      "baharat-rafi-5"
     ]
   },
   {
@@ -8837,9 +9351,23 @@
     ]
   },
   {
-    "id": "eksantrik-zimpara-60-180-kum",
-    "ad": "Eksantrik zımpara + 60–180 kum",
+    "id": "ege",
+    "ad": "Eğe",
     "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "kasik-yem"
+    ],
+    "satirlar": [
+      "kasik-yem-6"
+    ]
+  },
+  {
+    "id": "eksantrik-zimpara-diski-60-180",
+    "ad": "Eksantrik zımpara diski 60–180",
+    "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
@@ -8847,13 +9375,13 @@
       "palet-sehpa"
     ],
     "satirlar": [
-      "palet-sehpa-3"
+      "palet-sehpa-4"
     ]
   },
   {
-    "id": "eksantrik-zimpara-80-400-kum",
-    "ad": "Eksantrik zımpara + 80–400 kum",
-    "arac": true,
+    "id": "eksantrik-zimpara-diski-80-400",
+    "ad": "Eksantrik zımpara diski 80–400",
+    "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
@@ -8861,23 +9389,7 @@
       "nehir-tahta"
     ],
     "satirlar": [
-      "nt6"
-    ]
-  },
-  {
-    "id": "eksantrik-zimpara-makinesi",
-    "ad": "Eksantrik zımpara makinesi",
-    "arac": true,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "kesme-tahtasi"
-    ],
-    "projeler": [
-      "kesme-tahtasi"
-    ],
-    "satirlar": [
-      "kt6"
+      "nt6b"
     ]
   },
   {
@@ -8892,6 +9404,20 @@
     ],
     "satirlar": [
       "dolap-mentese-ayari-3"
+    ]
+  },
+  {
+    "id": "el-matkabi",
+    "ad": "El matkabı",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "epoksi-dugme"
+    ],
+    "satirlar": [
+      "epoksi-dugme-4"
     ]
   },
   {
@@ -8967,17 +9493,17 @@
     ]
   },
   {
-    "id": "epoksi-ince-fiber-kumas",
-    "ad": "Epoksi + ince fiber kumaş (su yalıtımı)",
+    "id": "emniyet-zinciri",
+    "ad": "Emniyet zinciri",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "rc-tekne"
+      "bitki-merdiveni"
     ],
     "satirlar": [
-      "rc-tk7"
+      "bitki-merdiveni-4"
     ]
   },
   {
@@ -8994,6 +9520,20 @@
     ],
     "satirlar": [
       "ea3"
+    ]
+  },
+  {
+    "id": "epoksi-recine",
+    "ad": "Epoksi reçine",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "rc-tekne"
+    ],
+    "satirlar": [
+      "rc-tk7"
     ]
   },
   {
@@ -9024,6 +9564,20 @@
     ],
     "satirlar": [
       "sm7"
+    ]
+  },
+  {
+    "id": "esc-20-a",
+    "ad": "ESC 20 A",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "motorlu-depron"
+    ],
+    "satirlar": [
+      "rc-md2b"
     ]
   },
   {
@@ -9191,7 +9745,7 @@
       "seramik-kupa-boyama"
     ],
     "satirlar": [
-      "seramik-kupa-boyama-4"
+      "seramik-kupa-boyama-5"
     ]
   },
   {
@@ -9269,6 +9823,20 @@
     ]
   },
   {
+    "id": "firca",
+    "ad": "Fırça",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "kuf-temizligi"
+    ],
+    "satirlar": [
+      "kuf-temizligi-5"
+    ]
+  },
+  {
     "id": "firca-0-ve-00-numara",
     "ad": "Fırça 0 ve 00 numara",
     "arac": false,
@@ -9280,20 +9848,6 @@
     ],
     "satirlar": [
       "mk-fb3"
-    ]
-  },
-  {
-    "id": "firca-bez",
-    "ad": "Fırça + bez",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kuf-temizligi"
-    ],
-    "satirlar": [
-      "kuf-temizligi-3"
     ]
   },
   {
@@ -9311,8 +9865,8 @@
     ]
   },
   {
-    "id": "fircali-dc-motor-su-gecirmez-esc",
-    "ad": "Fırçalı DC motor + su geçirmez ESC",
+    "id": "fircali-dc-motor",
+    "ad": "Fırçalı DC motor",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -9325,8 +9879,8 @@
     ]
   },
   {
-    "id": "fircasiz-motor-2204-2208-esc-20-a",
-    "ad": "Fırçasız motor 2204–2208 + ESC 20 A",
+    "id": "fircasiz-motor-2204-2208",
+    "ad": "Fırçasız motor 2204–2208",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -9408,6 +9962,20 @@
     ],
     "satirlar": [
       "kutuk-kalemlik-2"
+    ]
+  },
+  {
+    "id": "forstner-uc-25-mm",
+    "ad": "Forstner uç Ø25 mm",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "havlu-askisi"
+    ],
+    "satirlar": [
+      "havlu-askisi-4"
     ]
   },
   {
@@ -9709,24 +10277,8 @@
     ]
   },
   {
-    "id": "gonye",
-    "ad": "Gönye",
-    "arac": true,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "ahsap-kutu"
-    ],
-    "projeler": [
-      "ahsap-kutu"
-    ],
-    "satirlar": [
-      "ak5"
-    ]
-  },
-  {
-    "id": "gonye-kutusu-testere",
-    "ad": "Gönye kutusu + testere",
+    "id": "gonye-kutusu",
+    "ad": "Gönye kutusu",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -9766,20 +10318,6 @@
     ],
     "satirlar": [
       "lastik-basinci-1"
-    ]
-  },
-  {
-    "id": "gozluk-eldiven",
-    "ad": "Gözlük + eldiven",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "zeytinyagli-kastil"
-    ],
-    "satirlar": [
-      "zeytinyagli-kastil-6"
     ]
   },
   {
@@ -10021,34 +10559,6 @@
     ]
   },
   {
-    "id": "hassas-terazi",
-    "ad": "Hassas terazi",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "zeytinyagli-kastil"
-    ],
-    "satirlar": [
-      "zeytinyagli-kastil-4"
-    ]
-  },
-  {
-    "id": "hassas-terazi-blender-koruyucu-ekipman",
-    "ad": "Hassas terazi + blender + koruyucu ekipman",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "defne-sabunu"
-    ],
-    "satirlar": [
-      "defne-sabunu-5"
-    ]
-  },
-  {
     "id": "hassas-zimpara-seti",
     "ad": "Hassas zımpara seti",
     "arac": false,
@@ -10093,50 +10603,6 @@
     ]
   },
   {
-    "id": "hava-pompasi-hortum",
-    "ad": "Hava pompası + hortum",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "artemia"
-    ],
-    "satirlar": [
-      "artemia-3"
-    ]
-  },
-  {
-    "id": "hava-tasi",
-    "ad": "Hava taşı (küçük)",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "sunger-filtre"
-    ],
-    "projeler": [
-      "sunger-filtre"
-    ],
-    "satirlar": [
-      "sf7"
-    ]
-  },
-  {
-    "id": "hava-tasi-hortum",
-    "ad": "Hava taşı + hortum",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "canli-yem-kovasi"
-    ],
-    "satirlar": [
-      "canli-yem-kovasi-3"
-    ]
-  },
-  {
     "id": "havlu",
     "ad": "Havlu",
     "arac": false,
@@ -10151,22 +10617,8 @@
     ]
   },
   {
-    "id": "havya-lehim-teli",
-    "ad": "Havya + lehim teli",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "mini-drone"
-    ],
-    "satirlar": [
-      "md8"
-    ]
-  },
-  {
-    "id": "hazir-alci-strafor",
-    "ad": "Hazır alçı + strafor (kayalık)",
+    "id": "hazir-alci",
+    "ad": "Hazır alçı",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -10445,7 +10897,7 @@
       "suni-sinek"
     ],
     "satirlar": [
-      "suni-sinek-4"
+      "suni-sinek-5"
     ]
   },
   {
@@ -10515,7 +10967,7 @@
       "kil-isim-kolye"
     ],
     "satirlar": [
-      "kil-isim-kolye-4"
+      "kil-isim-kolye-5"
     ]
   },
   {
@@ -10649,6 +11101,20 @@
     ]
   },
   {
+    "id": "iletki",
+    "ad": "İletki",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "pirografi-mandala"
+    ],
+    "satirlar": [
+      "pirografi-mandala-3"
+    ]
+  },
+  {
     "id": "ilik-sabunlu-su",
     "ad": "Ilık sabunlu su",
     "arac": false,
@@ -10660,20 +11126,6 @@
     ],
     "satirlar": [
       "kecili-sabun-3"
-    ]
-  },
-  {
-    "id": "ilik-su",
-    "ad": "Ilık su",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "dogal-yaprak-biti"
-    ],
-    "satirlar": [
-      "dogal-yaprak-biti-3"
     ]
   },
   {
@@ -10747,6 +11199,20 @@
     ]
   },
   {
+    "id": "ince-fiber-kumas",
+    "ad": "İnce fiber kumaş",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "rc-tekne"
+    ],
+    "satirlar": [
+      "rc-tk7b"
+    ]
+  },
+  {
     "id": "ince-firca",
     "ad": "İnce fırça",
     "arac": true,
@@ -10757,7 +11223,7 @@
       "cam-boyama"
     ],
     "satirlar": [
-      "cam-boyama-4"
+      "cam-boyama-6"
     ]
   },
   {
@@ -10816,20 +11282,6 @@
     ],
     "satirlar": [
       "epoksi-bardak-alti-agac-1"
-    ]
-  },
-  {
-    "id": "ince-matkap-ucu-1-5-mm-el-matkabi",
-    "ad": "İnce matkap ucu 1,5 mm + el matkabı",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "epoksi-dugme"
-    ],
-    "satirlar": [
-      "epoksi-dugme-4"
     ]
   },
   {
@@ -10960,6 +11412,20 @@
     ],
     "satirlar": [
       "oy-uc4"
+    ]
+  },
+  {
+    "id": "ip-ucu",
+    "ad": "İp ucu (bead tip)",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "taki-inci-kolye"
+    ],
+    "satirlar": [
+      "taki-inci-kolye-4"
     ]
   },
   {
@@ -11173,51 +11639,7 @@
       "biyoaktif-terraryum"
     ],
     "satirlar": [
-      "biyoaktif-terraryum-5"
-    ]
-  },
-  {
-    "id": "izopropil-alkol",
-    "ad": "İzopropil alkol",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "disk-balata"
-    ],
-    "satirlar": [
-      "disk-balata-4"
-    ]
-  },
-  {
-    "id": "izopropil-alkol-mikrofiber-bez",
-    "ad": "İzopropil alkol + mikrofiber bez",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "ilk-baski"
-    ],
-    "projeler": [
-      "ilk-baski"
-    ],
-    "satirlar": [
-      "kb4"
-    ]
-  },
-  {
-    "id": "izopropil-alkol-pamuk",
-    "ad": "İzopropil alkol + pamuk",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "seramik-kupa-boyama"
-    ],
-    "satirlar": [
-      "seramik-kupa-boyama-3"
+      "biyoaktif-terraryum-6"
     ]
   },
   {
@@ -11259,7 +11681,7 @@
       "karides-akvaryumu"
     ],
     "satirlar": [
-      "karides-akvaryumu-4"
+      "karides-akvaryumu-5"
     ]
   },
   {
@@ -11277,8 +11699,8 @@
     ]
   },
   {
-    "id": "jig-basligi-0-5-2-g-mini-silikon",
-    "ad": "Jig başlığı 0,5–2 g + mini silikon",
+    "id": "jig-basligi-0-5-2-g",
+    "ad": "Jig başlığı 0,5–2 g",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -11357,7 +11779,7 @@
       "kokedama"
     ],
     "satirlar": [
-      "kokedama-3"
+      "kokedama-4"
     ]
   },
   {
@@ -11596,6 +12018,20 @@
     ],
     "satirlar": [
       "epoksi-kalem-1"
+    ]
+  },
+  {
+    "id": "kalem-mandreli",
+    "ad": "Kalem mandreli",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "epoksi-kalem"
+    ],
+    "satirlar": [
+      "epoksi-kalem-5"
     ]
   },
   {
@@ -12235,9 +12671,9 @@
     ]
   },
   {
-    "id": "kavela-seti-matkap",
-    "ad": "Kavela seti + matkap",
-    "arac": true,
+    "id": "kavela-seti",
+    "ad": "Kavela seti",
+    "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
@@ -12435,50 +12871,22 @@
     ]
   },
   {
-    "id": "kenar-cilasi",
-    "ad": "Kenar cilası",
+    "id": "kenar-bandi",
+    "ad": "Kenar bandı",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "deri-tasma"
+      "epoksi-tepsi"
     ],
     "satirlar": [
-      "deri-tasma-5"
+      "epoksi-tepsi-3"
     ]
   },
   {
-    "id": "kenar-kirici",
-    "ad": "Kenar kırıcı",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "deri-pasaport-kilifi"
-    ],
-    "satirlar": [
-      "deri-pasaport-kilifi-4"
-    ]
-  },
-  {
-    "id": "kenar-kirici-kenar-cilasi",
-    "ad": "Kenar kırıcı + kenar cilası",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "deri-cuzdan"
-    ],
-    "satirlar": [
-      "deri-cuzdan-5"
-    ]
-  },
-  {
-    "id": "kenar-yuvarlatici-boya",
-    "ad": "Kenar yuvarlatıcı + boya",
+    "id": "kenar-boyasi",
+    "ad": "Kenar boyası",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -12487,23 +12895,7 @@
       "deri-kemer"
     ],
     "satirlar": [
-      "dkm5"
-    ]
-  },
-  {
-    "id": "kenar-yuvarlatici-kenar-cilasi",
-    "ad": "Kenar yuvarlatıcı + kenar cilası",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "deri-kartlik"
-    ],
-    "projeler": [
-      "deri-kartlik"
-    ],
-    "satirlar": [
-      "dk7"
+      "dkm5b"
     ]
   },
   {
@@ -12535,8 +12927,8 @@
     ]
   },
   {
-    "id": "kesim-altligi-maket-bicagi",
-    "ad": "Kesim altlığı + maket bıçağı",
+    "id": "kesim-altligi",
+    "ad": "Kesim altlığı",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -12615,7 +13007,7 @@
       "duvar-boyama"
     ],
     "satirlar": [
-      "duvar-boyama-4"
+      "duvar-boyama-6"
     ]
   },
   {
@@ -12646,20 +13038,6 @@
     ],
     "satirlar": [
       "kil-saksi-2"
-    ]
-  },
-  {
-    "id": "kilit-ip-ucu",
-    "ad": "Kilit + ip ucu (bead tip)",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "taki-inci-kolye"
-    ],
-    "satirlar": [
-      "taki-inci-kolye-3"
     ]
   },
   {
@@ -12701,7 +13079,7 @@
       "epoksi-tepsi"
     ],
     "satirlar": [
-      "epoksi-tepsi-3"
+      "epoksi-tepsi-4"
     ]
   },
   {
@@ -12773,7 +13151,7 @@
       "akvaryumdan-terraryum"
     ],
     "satirlar": [
-      "akvaryumdan-terraryum-4"
+      "akvaryumdan-terraryum-5"
     ]
   },
   {
@@ -12787,7 +13165,7 @@
       "celikle-cogaltma"
     ],
     "satirlar": [
-      "celikle-cogaltma-4"
+      "celikle-cogaltma-5"
     ]
   },
   {
@@ -12819,31 +13197,31 @@
     ]
   },
   {
-    "id": "kolye-zinciri",
-    "ad": "Kolye zinciri",
+    "id": "kolye-kilidi",
+    "ad": "Kolye kilidi",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "taki-hayat-agaci"
+      "taki-inci-kolye"
     ],
     "satirlar": [
-      "taki-hayat-agaci-5"
+      "taki-inci-kolye-3"
     ]
   },
   {
-    "id": "kolye-zinciri-halka",
-    "ad": "Kolye zinciri + halka",
+    "id": "kompost",
+    "ad": "Kompost",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "taki-dijital-boyama"
+      "yukseltilmis-yatak"
     ],
     "satirlar": [
-      "taki-dijital-boyama-5"
+      "yukseltilmis-yatak-6"
     ]
   },
   {
@@ -12889,6 +13267,20 @@
     ]
   },
   {
+    "id": "kontrplak-taban",
+    "ad": "Kontrplak taban",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "epoksi-tepsi"
+    ],
+    "satirlar": [
+      "epoksi-tepsi-2"
+    ]
+  },
+  {
     "id": "kontrplak-taban-40-40-cm-18-mm",
     "ad": "Kontrplak taban 40×40 cm, 18 mm",
     "arac": false,
@@ -12900,20 +13292,6 @@
     ],
     "satirlar": [
       "kd1"
-    ]
-  },
-  {
-    "id": "kontrplak-taban-kenar-bandi",
-    "ad": "Kontrplak taban + kenar bandı",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "epoksi-tepsi"
-    ],
-    "satirlar": [
-      "epoksi-tepsi-2"
     ]
   },
   {
@@ -12942,6 +13320,20 @@
     ],
     "satirlar": [
       "kitap-standi-1"
+    ]
+  },
+  {
+    "id": "kontur-boyasi",
+    "ad": "Kontür boyası",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "cam-boyama"
+    ],
+    "satirlar": [
+      "cam-boyama-3"
     ]
   },
   {
@@ -13015,34 +13407,6 @@
     ]
   },
   {
-    "id": "koruyucu-gozluk",
-    "ad": "Koruyucu gözlük",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "lehim-baslangic"
-    ],
-    "satirlar": [
-      "lehim-baslangic-6"
-    ]
-  },
-  {
-    "id": "koruyucu-gozluk-nitril-eldiven",
-    "ad": "Koruyucu gözlük + nitril eldiven",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "soguk-sabun"
-    ],
-    "satirlar": [
-      "ss7"
-    ]
-  },
-  {
     "id": "kose-dikmesi-5-5-cm",
     "ad": "Köşe dikmesi 5×5 cm",
     "arac": false,
@@ -13067,7 +13431,7 @@
       "resim-cercevesi"
     ],
     "satirlar": [
-      "resim-cercevesi-3"
+      "resim-cercevesi-4"
     ]
   },
   {
@@ -13098,20 +13462,6 @@
     ],
     "satirlar": [
       "dip-takimi-2"
-    ]
-  },
-  {
-    "id": "kova-ilik-su",
-    "ad": "Kova + ılık su",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "bisiklet-yikama"
-    ],
-    "satirlar": [
-      "bisiklet-yikama-1"
     ]
   },
   {
@@ -13285,7 +13635,7 @@
       "kokedama"
     ],
     "satirlar": [
-      "kokedama-4"
+      "kokedama-5"
     ]
   },
   {
@@ -13319,6 +13669,20 @@
     ]
   },
   {
+    "id": "kucuk-civi",
+    "ad": "Küçük çivi",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "servis-tepsisi"
+    ],
+    "satirlar": [
+      "servis-tepsisi-4"
+    ]
+  },
+  {
     "id": "kucuk-fermuarli-poset",
     "ad": "Küçük fermuarlı poşet",
     "arac": false,
@@ -13330,6 +13694,20 @@
     ],
     "satirlar": [
       "takim-kutusu-4"
+    ]
+  },
+  {
+    "id": "kucuk-kap",
+    "ad": "Küçük kap",
+    "arac": false,
+    "evde": true,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "radyator-hava-alma"
+    ],
+    "satirlar": [
+      "radyator-hava-alma-4"
     ]
   },
   {
@@ -13374,6 +13752,20 @@
     ],
     "satirlar": [
       "toprak-ph-3"
+    ]
+  },
+  {
+    "id": "kucuk-maket-evler",
+    "ad": "Küçük maket evler",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "isikli-diorama"
+    ],
+    "satirlar": [
+      "mk-id1b"
     ]
   },
   {
@@ -13447,8 +13839,8 @@
     ]
   },
   {
-    "id": "kucuk-vida-tutkal",
-    "ad": "Küçük vida + tutkal",
+    "id": "kucuk-vida",
+    "ad": "Küçük vida",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -13485,7 +13877,7 @@
       "kuf-temizligi"
     ],
     "satirlar": [
-      "kuf-temizligi-4"
+      "kuf-temizligi-7"
     ]
   },
   {
@@ -13867,7 +14259,7 @@
       "kokedama"
     ],
     "satirlar": [
-      "kokedama-2"
+      "kokedama-3"
     ]
   },
   {
@@ -13895,7 +14287,7 @@
       "sicak-kompost"
     ],
     "satirlar": [
-      "sicak-kompost-3"
+      "sicak-kompost-4"
     ]
   },
   {
@@ -13909,7 +14301,7 @@
       "biyoaktif-terraryum"
     ],
     "satirlar": [
-      "biyoaktif-terraryum-4"
+      "biyoaktif-terraryum-5"
     ]
   },
   {
@@ -14095,7 +14487,7 @@
       "kalip-mum"
     ],
     "satirlar": [
-      "kalip-mum-5"
+      "kalip-mum-6"
     ]
   },
   {
@@ -14243,20 +14635,6 @@
     ]
   },
   {
-    "id": "lehim-teli",
-    "ad": "Lehim teli (kurşunsuz, reçine özlü)",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "lehim-baslangic"
-    ],
-    "satirlar": [
-      "lehim-baslangic-3"
-    ]
-  },
-  {
     "id": "lojik-seviye-mosfet-modulu",
     "ad": "Lojik seviye MOSFET modülü",
     "arac": false,
@@ -14299,20 +14677,6 @@
     ]
   },
   {
-    "id": "makas-tel-firca",
-    "ad": "Makas + tel fırça",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "makrome-tuy"
-    ],
-    "satirlar": [
-      "makrome-tuy-4"
-    ]
-  },
-  {
     "id": "makas-veya-maket-bicagi",
     "ad": "Makas veya maket bıçağı (yetişkin)",
     "arac": true,
@@ -14343,34 +14707,6 @@
     ]
   },
   {
-    "id": "maket-bicagi-havya",
-    "ad": "Maket bıçağı + havya (şekillendirme)",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "arka-fon"
-    ],
-    "satirlar": [
-      "arka-fon-5"
-    ]
-  },
-  {
-    "id": "maket-bicagi-sicak-silikon",
-    "ad": "Maket bıçağı + sıcak silikon",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kukla-tiyatrosu"
-    ],
-    "satirlar": [
-      "oy-kt5"
-    ]
-  },
-  {
     "id": "maket-bicagi-veya-dekupaj",
     "ad": "Maket bıçağı veya dekupaj",
     "arac": true,
@@ -14382,20 +14718,6 @@
     ],
     "satirlar": [
       "mk-th4"
-    ]
-  },
-  {
-    "id": "maket-bicagi-zimpara-seti",
-    "ad": "Maket bıçağı + zımpara seti",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "ahsap-sahte-yem"
-    ],
-    "satirlar": [
-      "sy9"
     ]
   },
   {
@@ -14480,36 +14802,6 @@
     ],
     "satirlar": [
       "mk-ds2"
-    ]
-  },
-  {
-    "id": "maket-yapistiricisi",
-    "ad": "Maket yapıştırıcısı (ince uçlu)",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "plastik-maket"
-    ],
-    "projeler": [
-      "plastik-maket"
-    ],
-    "satirlar": [
-      "pm2"
-    ]
-  },
-  {
-    "id": "maket-yapistiricisi-yan-keski",
-    "ad": "Maket yapıştırıcısı + yan keski",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "tank-maketi"
-    ],
-    "satirlar": [
-      "mk-tk7"
     ]
   },
   {
@@ -14663,7 +14955,7 @@
       "artemia"
     ],
     "satirlar": [
-      "artemia-5"
+      "artemia-6"
     ]
   },
   {
@@ -14809,34 +15101,6 @@
     ]
   },
   {
-    "id": "maskeleme-bandi",
-    "ad": "Maskeleme bandı",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "suluboya-kartpostal"
-    ],
-    "satirlar": [
-      "suluboya-kartpostal-4"
-    ]
-  },
-  {
-    "id": "maskeleme-bandi-naylon-ortu",
-    "ad": "Maskeleme bandı + naylon örtü",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "duvar-boyama"
-    ],
-    "satirlar": [
-      "duvar-boyama-5"
-    ]
-  },
-  {
     "id": "mat-ahsap-vernik",
     "ad": "Mat ahşap vernik",
     "arac": false,
@@ -14865,8 +15129,22 @@
     ]
   },
   {
-    "id": "matkap-10-mm-uc",
-    "ad": "Matkap + Ø10 mm uç",
+    "id": "matkap-ucu-1-5-mm",
+    "ad": "Matkap ucu 1,5 mm",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "epoksi-dugme"
+    ],
+    "satirlar": [
+      "epoksi-dugme-5"
+    ]
+  },
+  {
+    "id": "matkap-ucu-10-mm",
+    "ad": "Matkap ucu Ø10 mm",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -14875,12 +15153,12 @@
       "makrome-duvar-rafi"
     ],
     "satirlar": [
-      "makrome-duvar-rafi-4"
+      "makrome-duvar-rafi-5"
     ]
   },
   {
-    "id": "matkap-18-mm-uc",
-    "ad": "Matkap + Ø18 mm uç",
+    "id": "matkap-ucu-18-mm",
+    "ad": "Matkap ucu Ø18 mm",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -14889,12 +15167,12 @@
       "duvar-askilik"
     ],
     "satirlar": [
-      "duvar-askilik-5"
+      "duvar-askilik-6"
     ]
   },
   {
-    "id": "matkap-4-mm-uc",
-    "ad": "Matkap + Ø4 mm uç",
+    "id": "matkap-ucu-4-mm",
+    "ad": "Matkap ucu Ø4 mm",
     "arac": true,
     "evde": false,
     "altin": true,
@@ -14905,12 +15183,12 @@
       "sunger-filtre"
     ],
     "satirlar": [
-      "sf8"
+      "sf8b"
     ]
   },
   {
-    "id": "matkap-6-mm-uc",
-    "ad": "Matkap + Ø6 mm uç",
+    "id": "matkap-ucu-6-mm",
+    "ad": "Matkap ucu Ø6 mm",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -14919,12 +15197,12 @@
       "solucan-kompost"
     ],
     "satirlar": [
-      "sk-e"
+      "sk-eb"
     ]
   },
   {
-    "id": "matkap-7-mm-ahsap-ucu",
-    "ad": "Matkap + Ø7 mm ahşap ucu",
+    "id": "matkap-ucu-7-mm",
+    "ad": "Matkap ucu Ø7 mm (ahşap)",
     "arac": true,
     "evde": false,
     "altin": true,
@@ -14935,77 +15213,7 @@
       "ahsap-araba"
     ],
     "satirlar": [
-      "aa7"
-    ]
-  },
-  {
-    "id": "matkap-ahsap-uc-seti",
-    "ad": "Matkap + ahşap uç seti",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "yuzer-raf"
-    ],
-    "satirlar": [
-      "yr5"
-    ]
-  },
-  {
-    "id": "matkap-forstner-uc-25-mm",
-    "ad": "Matkap + Forstner uç Ø25 mm",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "havlu-askisi"
-    ],
-    "satirlar": [
-      "havlu-askisi-3"
-    ]
-  },
-  {
-    "id": "matkap-metal-uc-2-mm",
-    "ad": "Matkap + metal uç 2 mm",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kasik-yem"
-    ],
-    "satirlar": [
-      "kasik-yem-6"
-    ]
-  },
-  {
-    "id": "matkap-panc",
-    "ad": "Matkap + panç",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "yagmur-suyu"
-    ],
-    "satirlar": [
-      "yagmur-suyu-6"
-    ]
-  },
-  {
-    "id": "matkap-su-terazisi",
-    "ad": "Matkap + su terazisi",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kedi-raflari"
-    ],
-    "satirlar": [
-      "kedi-raflari-5"
+      "aa7b"
     ]
   },
   {
@@ -15051,6 +15259,20 @@
     ]
   },
   {
+    "id": "mdf-levha",
+    "ad": "MDF levha (arka)",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "resim-cercevesi"
+    ],
+    "satirlar": [
+      "resim-cercevesi-7"
+    ]
+  },
+  {
     "id": "mdf-taban-20-30-cm",
     "ad": "MDF taban 20×30 cm",
     "arac": false,
@@ -15079,8 +15301,8 @@
     ]
   },
   {
-    "id": "melamin-veya-mdf-kalip-koli-bandi",
-    "ad": "Melamin veya MDF kalıp + koli bandı",
+    "id": "melamin-veya-mdf-kalip",
+    "ad": "Melamin veya MDF kalıp",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -15090,20 +15312,6 @@
     ],
     "satirlar": [
       "nt3"
-    ]
-  },
-  {
-    "id": "mentese-emniyet-zinciri",
-    "ad": "Menteşe + emniyet zinciri",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "bitki-merdiveni"
-    ],
-    "satirlar": [
-      "bitki-merdiveni-3"
     ]
   },
   {
@@ -15174,6 +15382,20 @@
     ],
     "satirlar": [
       "makrome-tavuk-2"
+    ]
+  },
+  {
+    "id": "metal-matkap-ucu-2-mm",
+    "ad": "Metal matkap ucu 2 mm",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "kasik-yem"
+    ],
+    "satirlar": [
+      "kasik-yem-8"
     ]
   },
   {
@@ -15251,8 +15473,8 @@
     ]
   },
   {
-    "id": "mini-ahsap-torna-kalem-mandreli",
-    "ad": "Mini ahşap torna + kalem mandreli",
+    "id": "mini-ahsap-torna",
+    "ad": "Mini ahşap torna",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -15320,6 +15542,20 @@
     ],
     "satirlar": [
       "mo3"
+    ]
+  },
+  {
+    "id": "mini-silikon-yem",
+    "ad": "Mini silikon yem",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "lrf-takim"
+    ],
+    "satirlar": [
+      "lrf-takim-6"
     ]
   },
   {
@@ -15597,7 +15833,7 @@
       "kalip-mum"
     ],
     "satirlar": [
-      "kalip-mum-4"
+      "kalip-mum-5"
     ]
   },
   {
@@ -15787,6 +16023,20 @@
     ]
   },
   {
+    "id": "naylon-ortu",
+    "ad": "Naylon örtü",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "duvar-boyama"
+    ],
+    "satirlar": [
+      "duvar-boyama-8"
+    ]
+  },
+  {
     "id": "naylon-ortu-ve-eldiven",
     "ad": "Naylon örtü ve eldiven",
     "arac": false,
@@ -15855,7 +16105,7 @@
       "karides-akvaryumu"
     ],
     "satirlar": [
-      "karides-akvaryumu-5"
+      "karides-akvaryumu-6"
     ]
   },
   {
@@ -15884,36 +16134,6 @@
     ],
     "satirlar": [
       "hk2"
-    ]
-  },
-  {
-    "id": "nitril-eldiven-maske",
-    "ad": "Nitril eldiven + maske",
-    "arac": true,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "epoksi-altlik"
-    ],
-    "projeler": [
-      "epoksi-altlik"
-    ],
-    "satirlar": [
-      "ea6"
-    ]
-  },
-  {
-    "id": "nitril-eldiven-maske-gozluk",
-    "ad": "Nitril eldiven + maske + gözlük",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kuf-temizligi"
-    ],
-    "satirlar": [
-      "kuf-temizligi-2"
     ]
   },
   {
@@ -15999,7 +16219,7 @@
       "epoksi-anahtarlik"
     ],
     "satirlar": [
-      "epoksi-anahtarlik-5"
+      "epoksi-anahtarlik-6"
     ]
   },
   {
@@ -16179,20 +16399,6 @@
     ]
   },
   {
-    "id": "palet-su-kabi",
-    "ad": "Palet + su kabı",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "akrilik-tuval-manzara"
-    ],
-    "satirlar": [
-      "akrilik-tuval-manzara-4"
-    ]
-  },
-  {
     "id": "paletli-robot-sasi-kiti",
     "ad": "Paletli robot şasi kiti (2 motorlu)",
     "arac": false,
@@ -16218,20 +16424,6 @@
     ],
     "satirlar": [
       "amigurumi-ahtapot-1"
-    ]
-  },
-  {
-    "id": "pamuk-fitil-igne",
-    "ad": "Pamuk fitil + iğne",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kalip-mum"
-    ],
-    "satirlar": [
-      "kalip-mum-3"
     ]
   },
   {
@@ -16339,6 +16531,20 @@
     ]
   },
   {
+    "id": "panc",
+    "ad": "Panç (delik açma ucu)",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "yagmur-suyu"
+    ],
+    "satirlar": [
+      "yagmur-suyu-7"
+    ]
+  },
+  {
     "id": "panc-delik-testere-32-mm",
     "ad": "Panç / delik testere Ø32 mm",
     "arac": true,
@@ -16379,7 +16585,7 @@
       "servis-tepsisi"
     ],
     "satirlar": [
-      "servis-tepsisi-4"
+      "servis-tepsisi-5"
     ]
   },
   {
@@ -16637,8 +16843,8 @@
     ]
   },
   {
-    "id": "pergel-iletki",
-    "ad": "Pergel + iletki",
+    "id": "pergel",
+    "ad": "Pergel",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -16648,20 +16854,6 @@
     ],
     "satirlar": [
       "pirografi-mandala-2"
-    ]
-  },
-  {
-    "id": "perlit-torf-karisimi",
-    "ad": "Perlit + torf karışımı",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "celikle-cogaltma"
-    ],
-    "satirlar": [
-      "celikle-cogaltma-3"
     ]
   },
   {
@@ -16983,7 +17175,7 @@
       "pirografi-mandala"
     ],
     "satirlar": [
-      "pirografi-mandala-3"
+      "pirografi-mandala-4"
     ]
   },
   {
@@ -17097,7 +17289,7 @@
       "kil-saksi"
     ],
     "satirlar": [
-      "kil-saksi-4"
+      "kil-saksi-5"
     ]
   },
   {
@@ -17129,20 +17321,6 @@
     ]
   },
   {
-    "id": "plastik-spatula",
-    "ad": "Plastik spatula",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "laminat-cizik-tamiri"
-    ],
-    "satirlar": [
-      "laminat-cizik-tamiri-2"
-    ]
-  },
-  {
     "id": "plastik-tava",
     "ad": "Plastik tava (taban)",
     "arac": false,
@@ -17153,7 +17331,7 @@
       "wardian-kutusu"
     ],
     "satirlar": [
-      "wardian-kutusu-6"
+      "wardian-kutusu-7"
     ]
   },
   {
@@ -17209,7 +17387,7 @@
       "akvaryumdan-terraryum"
     ],
     "satirlar": [
-      "akvaryumdan-terraryum-5"
+      "akvaryumdan-terraryum-6"
     ]
   },
   {
@@ -17467,7 +17645,7 @@
       "raf-montaji"
     ],
     "satirlar": [
-      "raf-montaji-5"
+      "raf-montaji-6"
     ]
   },
   {
@@ -17709,8 +17887,8 @@
     ]
   },
   {
-    "id": "rulo-tava-uzatma-sapi",
-    "ad": "Rulo + tava + uzatma sapı",
+    "id": "rulo-uzatma-sapi",
+    "ad": "Rulo uzatma sapı",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -17719,7 +17897,7 @@
       "duvar-boyama"
     ],
     "satirlar": [
-      "duvar-boyama-3"
+      "duvar-boyama-5"
     ]
   },
   {
@@ -18037,7 +18215,7 @@
       "celikle-cogaltma"
     ],
     "satirlar": [
-      "celikle-cogaltma-5"
+      "celikle-cogaltma-6"
     ]
   },
   {
@@ -18065,7 +18243,7 @@
       "pirografi-saat"
     ],
     "satirlar": [
-      "pirografi-saat-5"
+      "pirografi-saat-6"
     ]
   },
   {
@@ -18108,6 +18286,20 @@
     ],
     "satirlar": [
       "rc-lp4"
+    ]
+  },
+  {
+    "id": "serit-metre",
+    "ad": "Şerit metre",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "kornis-montaji"
+    ],
+    "satirlar": [
+      "kornis-montaji-5"
     ]
   },
   {
@@ -18503,7 +18695,7 @@
       "kapi-kolu-degisimi"
     ],
     "satirlar": [
-      "kapi-kolu-degisimi-3"
+      "kapi-kolu-degisimi-4"
     ]
   },
   {
@@ -18629,7 +18821,7 @@
       "suni-sinek"
     ],
     "satirlar": [
-      "suni-sinek-6"
+      "suni-sinek-7"
     ]
   },
   {
@@ -18829,7 +19021,7 @@
       "epoksi-masa-kaplama"
     ],
     "satirlar": [
-      "epoksi-masa-kaplama-3"
+      "epoksi-masa-kaplama-4"
     ]
   },
   {
@@ -18900,6 +19092,20 @@
     ],
     "satirlar": [
       "dogal-yaprak-biti-1"
+    ]
+  },
+  {
+    "id": "strafor",
+    "ad": "Strafor",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "deniz-feneri"
+    ],
+    "satirlar": [
+      "mk-df4b"
     ]
   },
   {
@@ -19059,6 +19265,20 @@
     ]
   },
   {
+    "id": "su-gecirmez-esc",
+    "ad": "Su geçirmez ESC",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "rc-tekne"
+    ],
+    "satirlar": [
+      "rc-tk2b"
+    ]
+  },
+  {
     "id": "su-gecirmez-led-serit",
     "ad": "Su geçirmez LED şerit (IP65, 12 V)",
     "arac": false,
@@ -19070,20 +19290,6 @@
     ],
     "satirlar": [
       "akvaryum-kapak-2"
-    ]
-  },
-  {
-    "id": "su-gecirmez-parlak-vernik",
-    "ad": "Su geçirmez parlak vernik",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kil-sabunluk"
-    ],
-    "satirlar": [
-      "kil-sabunluk-4"
     ]
   },
   {
@@ -19115,6 +19321,20 @@
     ]
   },
   {
+    "id": "su-kabi",
+    "ad": "Su kabı",
+    "arac": true,
+    "evde": true,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "akrilik-tuval-manzara"
+    ],
+    "satirlar": [
+      "akrilik-tuval-manzara-5"
+    ]
+  },
+  {
     "id": "su-seviye-sensoru-modulu",
     "ad": "Su seviye sensörü modülü",
     "arac": false,
@@ -19126,20 +19346,6 @@
     ],
     "satirlar": [
       "su-seviye-alarmi-2"
-    ]
-  },
-  {
-    "id": "su-terazisi-metre",
-    "ad": "Su terazisi + metre",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kornis-montaji"
-    ],
-    "satirlar": [
-      "kornis-montaji-3"
     ]
   },
   {
@@ -19171,8 +19377,8 @@
     ]
   },
   {
-    "id": "sunger-filtre-hava-pompasi",
-    "ad": "Sünger filtre + hava pompası",
+    "id": "sunger-filtre",
+    "ad": "Sünger filtre",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -19210,20 +19416,6 @@
     ],
     "satirlar": [
       "mk-tk5"
-    ]
-  },
-  {
-    "id": "sunger-su",
-    "ad": "Sünger + su",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "deri-damgalama"
-    ],
-    "satirlar": [
-      "deri-damgalama-5"
     ]
   },
   {
@@ -19609,6 +19801,20 @@
     ]
   },
   {
+    "id": "tel-firca",
+    "ad": "Tel fırça",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "makrome-tuy"
+    ],
+    "satirlar": [
+      "makrome-tuy-5"
+    ]
+  },
+  {
     "id": "tel-kafes-veya-izgara",
     "ad": "Tel kafes veya ızgara",
     "arac": false,
@@ -19679,17 +19885,17 @@
     ]
   },
   {
-    "id": "temizlik-bezi-izopropil-alkol",
-    "ad": "Temizlik bezi + izopropil alkol",
+    "id": "temizleyici-sprey",
+    "ad": "Temizleyici sprey",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "rc-araba-ayar"
+      "kis-depolama"
     ],
     "satirlar": [
-      "rc-ra5"
+      "kis-depolama-3"
     ]
   },
   {
@@ -19747,21 +19953,7 @@
       "baski-hata-cozumu"
     ],
     "satirlar": [
-      "baski-hata-cozumu-4"
-    ]
-  },
-  {
-    "id": "testere-gonye",
-    "ad": "Testere + gönye",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "wardian-kutusu"
-    ],
-    "satirlar": [
-      "wardian-kutusu-5"
+      "baski-hata-cozumu-5"
     ]
   },
   {
@@ -19863,34 +20055,6 @@
     ]
   },
   {
-    "id": "toka",
-    "ad": "Toka",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "deri-saat-kayisi"
-    ],
-    "satirlar": [
-      "deri-saat-kayisi-3"
-    ]
-  },
-  {
-    "id": "toka-d-halka",
-    "ad": "Toka + D-halka",
-    "arac": false,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "deri-tasma"
-    ],
-    "satirlar": [
-      "deri-tasma-2"
-    ]
-  },
-  {
     "id": "tokmak-ve-kesim-altligi",
     "ad": "Tokmak ve kesim altlığı",
     "arac": true,
@@ -19907,8 +20071,8 @@
     ]
   },
   {
-    "id": "toplu-igne-kopuk-uyumlu-yapistirici",
-    "ad": "Toplu iğne + köpük uyumlu yapıştırıcı",
+    "id": "toplu-igne",
+    "ad": "Toplu iğne",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -19993,48 +20157,6 @@
     ]
   },
   {
-    "id": "tornavida-alyan-seti",
-    "ad": "Tornavida + alyan seti",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kapi-kolu-degisimi"
-    ],
-    "satirlar": [
-      "kapi-kolu-degisimi-2"
-    ]
-  },
-  {
-    "id": "tornavida-seti",
-    "ad": "Tornavida seti",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kapi-ayari"
-    ],
-    "satirlar": [
-      "kapi-ayari-1"
-    ]
-  },
-  {
-    "id": "toz-maskesi-eldiven",
-    "ad": "Toz maskesi + eldiven",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "beton-saksi"
-    ],
-    "satirlar": [
-      "beton-saksi-6"
-    ]
-  },
-  {
     "id": "toz-pastel-boya",
     "ad": "Toz pastel boya (kızarma efekti)",
     "arac": false,
@@ -20105,8 +20227,8 @@
     ]
   },
   {
-    "id": "turba-yosunu-perlit",
-    "ad": "Turba yosunu (sphagnum) + perlit",
+    "id": "turba-yosunu",
+    "ad": "Turba yosunu (sphagnum)",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -20119,8 +20241,8 @@
     ]
   },
   {
-    "id": "tutkal-rulosu-plastik-spatula",
-    "ad": "Tutkal rulosu + plastik spatula",
+    "id": "tutkal-rulosu",
+    "ad": "Tutkal rulosu",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -20185,7 +20307,7 @@
       "artemia"
     ],
     "satirlar": [
-      "artemia-4"
+      "artemia-5"
     ]
   },
   {
@@ -20529,7 +20651,7 @@
       "etcil-terraryum"
     ],
     "satirlar": [
-      "etcil-terraryum-3"
+      "etcil-terraryum-4"
     ]
   },
   {
@@ -20575,31 +20697,17 @@
     ]
   },
   {
-    "id": "vida-matkap",
-    "ad": "Vida + matkap",
-    "arac": true,
+    "id": "vida-halkasi",
+    "ad": "Vida halkası",
+    "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "rc-rampa"
+      "epoksi-anahtarlik"
     ],
     "satirlar": [
-      "rc-rp5"
-    ]
-  },
-  {
-    "id": "vida-testere",
-    "ad": "Vida + testere",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "kirpi-evi"
-    ],
-    "satirlar": [
-      "kirpi-evi-4"
+      "epoksi-anahtarlik-5"
     ]
   },
   {
@@ -21121,7 +21229,7 @@
       "bisiklet-yikama"
     ],
     "satirlar": [
-      "bisiklet-yikama-3"
+      "bisiklet-yikama-4"
     ]
   },
   {
@@ -21181,36 +21289,6 @@
     ]
   },
   {
-    "id": "yuvarlak-agizli-pense",
-    "ad": "Yuvarlak ağızlı pense",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "tel-sarma-kolye"
-    ],
-    "satirlar": [
-      "tk4"
-    ]
-  },
-  {
-    "id": "yuvarlak-agizli-pense-keski",
-    "ad": "Yuvarlak ağızlı pense + keski",
-    "arac": true,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "boncuk-kupe"
-    ],
-    "projeler": [
-      "boncuk-kupe"
-    ],
-    "satirlar": [
-      "bk5"
-    ]
-  },
-  {
     "id": "yuvarlak-ayna-25-cm",
     "ad": "Yuvarlak ayna Ø25 cm",
     "arac": false,
@@ -21267,20 +21345,6 @@
     ]
   },
   {
-    "id": "yuvarlak-kesme-pense",
-    "ad": "Yuvarlak + kesme pense",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "taki-dogal-tas-kupe"
-    ],
-    "satirlar": [
-      "taki-dogal-tas-kupe-4"
-    ]
-  },
-  {
     "id": "yuvarlak-neodyum-miknatis-10-mm",
     "ad": "Yuvarlak neodyum mıknatıs 10 mm",
     "arac": false,
@@ -21334,6 +21398,20 @@
     ],
     "satirlar": [
       "taki-kupe-halka-3"
+    ]
+  },
+  {
+    "id": "yuvarlak-zimba",
+    "ad": "Yuvarlak zımba",
+    "arac": true,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "deri-saat-kayisi"
+    ],
+    "satirlar": [
+      "deri-saat-kayisi-5"
     ]
   },
   {
@@ -21423,22 +21501,22 @@
     ]
   },
   {
-    "id": "zimba-seti-yuvarlak-zimba",
-    "ad": "Zımba seti + yuvarlak zımba",
-    "arac": true,
+    "id": "zimpara",
+    "ad": "Zımpara",
+    "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "deri-saat-kayisi"
+      "epoksi-kesme-tahtasi-sap"
     ],
     "satirlar": [
-      "deri-saat-kayisi-4"
+      "epoksi-kesme-tahtasi-sap-5"
     ]
   },
   {
-    "id": "zimpara-120-180-takoz",
-    "ad": "Zımpara 120–180 + takoz",
+    "id": "zimpara-120-180",
+    "ad": "Zımpara 120–180",
     "arac": false,
     "evde": false,
     "altin": true,
@@ -21541,8 +21619,8 @@
     ]
   },
   {
-    "id": "zimpara-240-2000-cila",
-    "ad": "Zımpara 240–2000 + cila",
+    "id": "zimpara-240-2000",
+    "ad": "Zımpara 240–2000",
     "arac": false,
     "evde": false,
     "altin": false,
@@ -21551,7 +21629,7 @@
       "epoksi-kalem"
     ],
     "satirlar": [
-      "epoksi-kalem-5"
+      "epoksi-kalem-6"
     ]
   },
   {
@@ -21601,6 +21679,20 @@
     ]
   },
   {
+    "id": "zimpara-diski-80-180",
+    "ad": "Zımpara diski 80–180",
+    "arac": false,
+    "evde": false,
+    "altin": false,
+    "altinProjeler": [],
+    "projeler": [
+      "epoksi-masa-kaplama"
+    ],
+    "satirlar": [
+      "epoksi-masa-kaplama-3"
+    ]
+  },
+  {
     "id": "zimpara-kagidi-120-240",
     "ad": "Zımpara kağıdı 120/240",
     "arac": false,
@@ -21633,8 +21725,8 @@
     ]
   },
   {
-    "id": "zimpara-makinesi-80-180-kum",
-    "ad": "Zımpara makinesi + 80–180 kum",
+    "id": "zimpara-makinesi",
+    "ad": "Zımpara makinesi",
     "arac": true,
     "evde": false,
     "altin": false,
@@ -21647,17 +21739,33 @@
     ]
   },
   {
-    "id": "zimpara-yag",
-    "ad": "Zımpara + yağ",
+    "id": "zimpara-seti",
+    "ad": "Zımpara seti",
     "arac": false,
     "evde": false,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
-      "epoksi-kesme-tahtasi-sap"
+      "ahsap-sahte-yem"
     ],
     "satirlar": [
-      "epoksi-kesme-tahtasi-sap-5"
+      "sy9b"
+    ]
+  },
+  {
+    "id": "zimpara-takozu",
+    "ad": "Zımpara takozu",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "duvar-tamir"
+    ],
+    "projeler": [
+      "duvar-tamir"
+    ],
+    "satirlar": [
+      "al3b"
     ]
   },
   {

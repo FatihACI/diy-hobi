@@ -29,7 +29,10 @@ describe("Elimdekilerle yap", () => {
     expect(l.find((x) => x.p.id === p.id)?.eksik).toHaveLength(0);
   });
   test("en fazla 2 eksik; sahip olunan kalemi kullanmayan proje gelmez; sıralı", () => {
-    const kid = sikKalemler([])[0].kid; // en çok projede geçen kalem
+    // sık geçen kalemlerden öneri üreten ilki (ör. matkap tek başına hiçbir projeyi 2 eksiğe indirmeyebilir)
+    const kid = sikKalemler([])
+      .map((k) => k.kid)
+      .find((k) => yapabilecekler([k]).length > 0)!;
     const l = yapabilecekler([kid]);
     expect(l.length).toBeGreaterThan(0);
     for (const x of l) {

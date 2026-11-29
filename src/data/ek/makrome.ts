@@ -86,7 +86,8 @@ export const MAKROME_EK: Proje[] = [
       ["Makrome ipi 4–5 mm", "200 m"],
       ["Ahşap çubuk 100 cm", "1 adet"],
       ["Askı kancası", "2 adet", true],
-      ["Makas + mezura", "1 set", true],
+      ["Makas", "1 adet", true],
+      ["Mezura", "1 adet", true],
     ],
     [
       ["Kes", "İpleri perde boyunun 4 katı uzunlukta kes."],
@@ -109,7 +110,8 @@ export const MAKROME_EK: Proje[] = [
       ["Pamuk tek bükümlü ip 3–5 mm", "5 m"],
       ["Kalın orta ip (omurga)", "40 cm"],
       ["Kumaş sertleştirici sprey", "1 adet"],
-      ["Makas + tel fırça", "1 set", true],
+      ["Makas", "1 adet", true],
+      ["Tel fırça", "1 adet", true],
     ],
     [
       ["Omurga", "Kalın ipi omurga olarak katla."],
@@ -267,7 +269,8 @@ export const MAKROME_EK: Proje[] = [
     [
       ["Pamuk makrome ipi 3 mm", "60 m"],
       ["Ahşap kulp halkası", "2 adet"],
-      ["Makas + mezura", "1 set", true],
+      ["Makas", "1 adet", true],
+      ["Mezura", "1 adet", true],
     ],
     [
       ["Kulplar", "Her halkaya 12 ip tak."],
@@ -384,7 +387,8 @@ export const MAKROME_EK: Proje[] = [
       ["Makrome ipi 5 mm", "20 m"],
       ["Ahşap raf tahtası 40×15 cm (4 delikli)", "1 adet"],
       ["Ahşap halka", "1 adet"],
-      ["Matkap + Ø10 mm uç", "1 adet", true],
+      ["Matkap", "1 adet", true],
+      ["Matkap ucu Ø10 mm", "1 adet", true],
     ],
     [
       ["Delikler", "Rafın dört köşesine delik aç."],

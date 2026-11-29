@@ -17,7 +17,8 @@ export const KIL_EK: Proje[] = [
     [
       ["Hava ile kuruyan kil", "500 g"],
       ["Kil şekillendirme aletleri", "1 set", true],
-      ["Akrilik boya + su geçirmez vernik", "1 set"],
+      ["Akrilik boya", "1 set"],
+      ["Su geçirmez parlak vernik", "1 adet"],
       ["Plastik iç saksı", "1 adet"],
     ],
     [
@@ -90,7 +91,8 @@ export const KIL_EK: Proje[] = [
       ["Harf damga seti", "1 set", true],
       ["Merdane", "1 adet", true],
       ["Jüt ip", "50 cm"],
-      ["Akrilik boya + vernik", "1 set"],
+      ["Akrilik boya", "1 set"],
+      ["Vernik", "1 adet"],
     ],
     [
       ["Aç", "Kili 6 mm kalınlıkta aç, oval kes."],
@@ -159,7 +161,8 @@ export const KIL_EK: Proje[] = [
     [
       ["Düz beyaz porselen kupa", "2 adet"],
       ["Porselen boya kalemi", "3 renk"],
-      ["İzopropil alkol + pamuk", "1 set"],
+      ["İzopropil alkol", "1 şişe"],
+      ["Pamuk", "1 paket"],
       ["Ev fırını", "1 adet", true],
     ],
     [
@@ -186,7 +189,8 @@ export const KIL_EK: Proje[] = [
       ["Hava ile kuruyan kil", "300 g"],
       ["Merdane", "1 adet", true],
       ["Mum (ölçü almak için)", "1 adet"],
-      ["Akrilik boya + vernik", "1 set"],
+      ["Akrilik boya", "1 set"],
+      ["Vernik", "1 adet"],
     ],
     [
       ["Taban", "Kili açıp yuvarlak taban kes."],
@@ -258,7 +262,8 @@ export const KIL_EK: Proje[] = [
     [
       ["Polimer kil", "1 paket"],
       ["Harf kesici kalıp", "1 set"],
-      ["Kolye halkası + zincir", "1 set"],
+      ["Kolye zinciri", "1 adet"],
+      ["Ara halka (jump ring)", "1 paket"],
       ["İğne", "1 adet"],
     ],
     [
@@ -283,7 +288,8 @@ export const KIL_EK: Proje[] = [
       ["Taze yaprak (belirgin damarlı)", "3 adet"],
       ["Merdane", "1 adet", true],
       ["Kase (kalıp)", "1 adet"],
-      ["Boya + vernik", "1 set"],
+      ["Akrilik boya", "1 set"],
+      ["Vernik", "1 adet"],
     ],
     [
       ["Aç", "Kili 5 mm aç."],
@@ -330,7 +336,8 @@ export const KIL_EK: Proje[] = [
       ["Hava ile kuruyan kil", "500 g"],
       ["Kil aletleri", "1 set", true],
       ["Su (birleştirme)", "1 kap"],
-      ["Boya + vernik", "1 set"],
+      ["Akrilik boya", "1 set"],
+      ["Vernik", "1 adet"],
     ],
     [
       ["Taban", "Yuvarlak taban kes."],
@@ -378,7 +385,8 @@ export const KIL_EK: Proje[] = [
       ["Saat mekanizması + ibreler", "1 set"],
       ["Merdane", "1 adet", true],
       ["Pipet (merkez delik)", "1 adet"],
-      ["Boya + vernik", "1 set"],
+      ["Akrilik boya", "1 set"],
+      ["Vernik", "1 adet"],
     ],
     [
       ["Aç", "Kili 8 mm kalınlıkta açıp Ø25 cm daire kes."],

@@ -44,7 +44,8 @@ export const MUM_SABUN_EK: Proje[] = [
       ["Petek desenli bal mumu levhası", "4 adet"],
       ["Pamuk fitil (kalın)", "1 m"],
       ["Saç kurutma makinesi", "1 adet", true],
-      ["Maket bıçağı + cetvel", "1 set", true],
+      ["Maket bıçağı", "1 adet", true],
+      ["Çelik cetvel", "1 adet", true],
     ],
     [
       ["Isıt", "Levhayı saç kurutma makinesiyle hafifçe ısıtıp yumuşat."],
@@ -66,7 +67,8 @@ export const MUM_SABUN_EK: Proje[] = [
     [
       ["Parafin veya soya mumu (sütun tipi)", "500 g"],
       ["Silikon mum kalıbı", "1 adet"],
-      ["Pamuk fitil + iğne", "1 set"],
+      ["Pamuk fitil", "1 set"],
+      ["Dikiş iğnesi", "1 paket"],
       ["Mum boyası", "1 adet"],
       ["Lastik bant / çubuk", "1 set"],
     ],
@@ -318,7 +320,8 @@ export const MUM_SABUN_EK: Proje[] = [
       ["Saf su", "330 g"],
       ["Hassas terazi", "1 adet", true],
       ["El blenderı", "1 adet", true],
-      ["Gözlük + eldiven", "1 set", true],
+      ["Koruyucu gözlük", "1 adet", true],
+      ["Nitril eldiven", "1 paket", true],
     ],
     [
       ["Korun ve tart", "Koruyucu ekipmanı giy; tüm malzemeyi gram hassasiyetinde tart."],
@@ -343,7 +346,10 @@ export const MUM_SABUN_EK: Proje[] = [
       ["Defne yağı", "200 g"],
       ["Kostik soda (saf NaOH)", "129 g"],
       ["Saf su", "330 g"],
-      ["Hassas terazi + blender + koruyucu ekipman", "1 set", true],
+      ["Hassas terazi", "1 adet", true],
+      ["El blenderı", "1 adet", true],
+      ["Koruyucu gözlük", "1 adet", true],
+      ["Nitril eldiven", "1 paket", true],
     ],
     [
       ["Korun ve tart", "Tüm malzemeyi gram hassasiyetinde tart, korunma ekipmanını giy."],

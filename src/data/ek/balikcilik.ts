@@ -73,8 +73,10 @@ export const BALIKCILIK_EK: Proje[] = [
       ["Üçlü iğne no. 6", "1 adet"],
       ["Halka (split ring)", "2 adet"],
       ["Fırdöndü", "1 adet"],
-      ["Demir testeresi + eğe", "1 set", true],
-      ["Matkap + metal uç 2 mm", "1 adet", true],
+      ["Demir testeresi", "1 adet", true],
+      ["Eğe", "1 adet", true],
+      ["Matkap", "1 adet", true],
+      ["Metal matkap ucu 2 mm", "1 adet", true],
     ],
     [
       ["Sapı kes", "Kaşığın sapını hazne dibinden testereyle kes, kesik yeri eğeyle düzelt."],
@@ -119,7 +121,8 @@ export const BALIKCILIK_EK: Proje[] = [
     [
       ["Sinek iğnesi no. 12–14", "10 adet"],
       ["Bağlama mengenesi", "1 adet", true],
-      ["Bobin tutucu + bağlama ipliği", "1 set", true],
+      ["Bobin tutucu", "1 adet", true],
+      ["Bağlama ipliği", "1 makara"],
       ["Horoz boynu tüyü (hackle)", "1 paket"],
       ["Dubbing (gövde lifi)", "1 paket"],
       ["Sinek cilası", "1 adet"],
@@ -371,7 +374,8 @@ export const BALIKCILIK_EK: Proje[] = [
       ["1000–2000 boy makara", "1 adet", true],
       ["PE örgü misina 0,04–0,06", "150 m"],
       ["Florokarbon lider 0,14–0,18 mm", "1 makara"],
-      ["Jig başlığı 0,5–2 g + mini silikon", "1 set"],
+      ["Jig başlığı 0,5–2 g", "1 paket"],
+      ["Mini silikon yem", "1 paket"],
     ],
     [
       ["Misina", "Örgü misinayı makaraya sar, ucuna 1–1,5 m florokarbon lideri FG veya çift uni ile bağla."],
@@ -393,7 +397,8 @@ export const BALIKCILIK_EK: Proje[] = [
     [
       ["Kapaklı plastik kova", "1 adet"],
       ["Pilli hava pompası", "1 adet"],
-      ["Hava taşı + hortum", "1 set"],
+      ["Hava taşı", "1 adet"],
+      ["Hava hortumu", "1 m"],
       ["Matkap", "1 adet", true],
     ],
     [

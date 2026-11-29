@@ -40,7 +40,8 @@ export const BAHCE_EK: Proje[] = [
     "Delikli bidonda mutfak ve bahçe atıklarından kompost.",
     [
       ["Kapaklı plastik bidon 60–100 L", "1 adet"],
-      ["Matkap + Ø8 mm uç", "1 adet", true],
+      ["Matkap", "1 adet", true],
+      ["Matkap ucu Ø8 mm", "1 adet", true],
       ["Kuru yaprak / karton (kahverengi malzeme)", "1 torba"],
       ["Bahçe toprağı", "1 kova"],
     ],
@@ -70,8 +71,10 @@ export const BAHCE_EK: Proje[] = [
       ["Köşe dikmesi 5×5 cm", "4 adet"],
       ["Paslanmaz vida", "40 adet"],
       ["Yabani ot örtüsü (jeotekstil)", "2 m²"],
-      ["Bahçe toprağı + kompost", "400 L"],
-      ["Testere + matkap", "1 set", true],
+      ["Bahçe toprağı", "300 L"],
+      ["Kompost", "100 L"],
+      ["Testere", "1 adet", true],
+      ["Matkap", "1 adet", true],
     ],
     [
       ["Çerçeve", "120×80 cm çerçeveyi iki sıra tahtayla köşe dikmelerine vidala."],
@@ -148,7 +151,8 @@ export const BAHCE_EK: Proje[] = [
       ["Oluk yönlendirici (saptırıcı)", "1 adet"],
       ["Taşma hortumu", "2 m"],
       ["Beton blok (yükseltme)", "2 adet"],
-      ["Matkap + panç", "1 set", true],
+      ["Matkap", "1 adet", true],
+      ["Panç (delik açma ucu)", "1 adet", true],
     ],
     [
       ["Yükselt", "Varili beton blokların üstüne koy; musluğa kova sığsın ve basınç artsın."],
@@ -243,7 +247,8 @@ export const BAHCE_EK: Proje[] = [
     [
       ["Keskin budama makası", "1 adet", true],
       ["Küçük saksılar", "5 adet"],
-      ["Perlit + torf karışımı", "2 L"],
+      ["Perlit", "1 L"],
+      ["Torf", "1 L"],
       ["Köklendirme hormonu (isteğe bağlı)", "1 adet"],
       ["Şeffaf poşet", "5 adet"],
     ],
@@ -368,7 +373,8 @@ export const BAHCE_EK: Proje[] = [
       ["Sıvı yağ (kalıp ayırıcı)", "az"],
       ["Ağırlık (taş)", "1 adet"],
       ["Plastik boru parçası (drenaj deliği)", "1 adet"],
-      ["Toz maskesi + eldiven", "1 set", true],
+      ["Toz maskesi", "1 adet", true],
+      ["Nitril eldiven", "1 paket", true],
     ],
     [
       ["Yağla", "Büyük kabın içini, küçük kabın dışını yağla."],

@@ -14,7 +14,8 @@ export const OYUNCAK_EK: Proje[] = [
     ozet: "Kontrplaktan kesilmiş, kalın parçalı hayvan şekilli yapboz.",
     malzemeler: [
       m("oy-ay1", "Kontrplak 9 mm (kavak veya huş)", "30×20 cm"),
-      m("oy-ay2", "Dekupaj testere + ince ahşap bıçağı", "1 adet", true),
+      m("oy-ay2", "Dekupaj testere", "1 adet", true),
+      m("oy-ay2b", "Dekupaj bıçağı (ince ahşap)", "1 paket", true),
       m("oy-ay3", "Zımpara 120/240", "2 adet"),
       m("oy-ay4", "Su bazlı oyuncak boyası (EN 71-3)", "1 set"),
       m("oy-ay5", "Karbon kağıdı", "1 yaprak"),
@@ -47,7 +48,8 @@ export const OYUNCAK_EK: Proje[] = [
     malzemeler: [
       m("oy-kk1", "Büyük koli kutusu", "1 adet"),
       m("oy-kk2", "Karton rulo", "4 adet"),
-      m("oy-kk3", "Sıcak silikon tabancası + çubuk", "1 set", true),
+      m("oy-kk3", "Sıcak silikon tabancası", "1 adet", true),
+      m("oy-kk3b", "Silikon çubuk", "1 paket"),
       m("oy-kk4", "Maket bıçağı", "1 adet", true),
       m("oy-kk5", "Akrilik boya (gri, kahverengi)", "2 adet"),
       m("oy-kk6", "Kalın ip", "1 m"),
@@ -300,7 +302,8 @@ export const OYUNCAK_EK: Proje[] = [
       m("oy-co3", "Dübel Ø6 mm", "15 cm"),
       m("oy-co4", "Pamuklu ip (kalın)", "30 cm"),
       m("oy-co5", "Ahşap boncuk (tutma ucu) Ø4 cm", "1 adet"),
-      m("oy-co6", "Dekupaj testere + matkap", "1 set", true),
+      m("oy-co6", "Dekupaj testere", "1 adet", true),
+      m("oy-co6b", "Matkap", "1 adet", true),
       m("oy-co7", "Su bazlı oyuncak boyası", "1 set"),
     ],
     adimlar: [
@@ -333,7 +336,8 @@ export const OYUNCAK_EK: Proje[] = [
       m("oy-kt2", "Kumaş parçası (perde)", "50×40 cm"),
       m("oy-kt3", "Tahta şiş veya pipet (perde çubuğu)", "1 adet"),
       m("oy-kt4", "Akrilik boya", "1 set"),
-      m("oy-kt5", "Maket bıçağı + sıcak silikon", "1 set", true),
+      m("oy-kt5", "Maket bıçağı", "1 adet", true),
+      m("oy-kt5b", "Sıcak silikon tabancası", "1 adet", true),
     ],
     adimlar: [
       a("Sahneyi aç", "Kutunun ön yüzüne üstten 10 cm aşağıda 40×25 cm pencere kes."),

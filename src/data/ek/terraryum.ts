@@ -89,7 +89,8 @@ export const TERRARYUM_EK: Proje[] = [
     "Venüs sinekkapanı ve ibrik bitkisi için nemli bataklık ortamı.",
     [
       ["Cam kap (yarı açık)", "1 adet"],
-      ["Turba yosunu (sphagnum) + perlit", "2 L"],
+      ["Turba yosunu (sphagnum)", "1 L"],
+      ["Perlit", "1 L"],
       ["Venüs sinekkapanı / drosera", "2 adet"],
       ["Damıtık su veya yağmur suyu", "2 L"],
     ],
@@ -186,7 +187,8 @@ export const TERRARYUM_EK: Proje[] = [
       ["Pleksi 2 mm", "2 levha"],
       ["Ahşap tutkalı ve küçük çivi", "1 set"],
       ["Su geçirmez vernik", "1 adet"],
-      ["Testere + gönye", "1 set", true],
+      ["Testere", "1 adet", true],
+      ["Gönye", "1 adet", true],
       ["Plastik tava (taban)", "1 adet"],
     ],
     [
@@ -208,7 +210,8 @@ export const TERRARYUM_EK: Proje[] = [
     "Sızdıran eski bir akvaryumu kara bahçesine çevirme.",
     [
       ["Eski akvaryum", "1 adet"],
-      ["Drenaj taşı + file", "1 set"],
+      ["Drenaj taşı", "1 set"],
+      ["Drenaj filesi", "1 adet"],
       ["Terraryum toprağı", "10 L"],
       ["Kök/dal ve bitkiler", "1 set"],
       ["Pleksi kapak", "1 adet"],
@@ -231,7 +234,8 @@ export const TERRARYUM_EK: Proje[] = [
     "1 saat",
     "Japon tarzı, saksısız yosun topu içinde asılı bitki.",
     [
-      ["Bonsai toprağı (akadama) + turba", "1 L"],
+      ["Bonsai toprağı (akadama)", "500 ml"],
+      ["Torf", "500 ml"],
       ["Kuru veya canlı yosun", "1 paket"],
       ["Jüt veya naylon ip", "3 m"],
       ["Küçük bitki (sarmaşık, eğrelti)", "1 adet"],
@@ -256,7 +260,8 @@ export const TERRARYUM_EK: Proje[] = [
     "Temizlikçi canlılarla kendi kendini temizleyen kapalı ekosistem.",
     [
       ["Kapaklı cam tank", "1 adet"],
-      ["Drenaj katmanı + file", "1 set"],
+      ["Drenaj taşı", "1 set"],
+      ["Drenaj filesi", "1 adet"],
       ["Biyoaktif toprak karışımı", "4 L"],
       ["Kuru yaprak ve ağaç kabuğu", "1 avuç"],
       ["İzopod ve springtail kültürü", "1 set"],

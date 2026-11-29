@@ -19,7 +19,8 @@ export const MAKET_EK: Proje[] = [
       m("mk-tk4", "Panel line wash (koyu kahve)", "1 adet"),
       m("mk-tk5", "Sünger parçası (yontma efekti)", "1 adet"),
       m("mk-tk6", "Mat vernik sprey", "1 adet"),
-      m("mk-tk7", "Maket yapıştırıcısı + yan keski", "1 set", true),
+      m("mk-tk7", "Maket yapıştırıcısı", "1 adet"),
+      m("mk-tk7b", "Yan keski", "1 adet", true),
     ],
     adimlar: [
       a("Montaj", "Gövde, kule ve paletleri talimata göre birleştir; paletleri ayrı boya."),
@@ -79,7 +80,8 @@ export const MAKET_EK: Proje[] = [
       m("mk-ke1", "Başsız maket kibrit çöpü", "1000 adet"),
       m("mk-ke2", "Beyaz tutkal (PVA)", "1 adet"),
       m("mk-ke3", "Kalın mukavva (taban ve şablon)", "1 adet"),
-      m("mk-ke4", "Maket bıçağı + cetvel", "1 set", true),
+      m("mk-ke4", "Maket bıçağı", "1 adet", true),
+      m("mk-ke4b", "Çelik cetvel", "1 adet", true),
       m("mk-ke5", "Ahşap verniği (mat)", "1 adet"),
     ],
     adimlar: [
@@ -105,7 +107,8 @@ export const MAKET_EK: Proje[] = [
       m("mk-pc1", "Kalın kağıt 160–200 g/m²", "5 yaprak"),
       m("mk-pc2", "Yazıcı", "1 adet", true),
       m("mk-pc3", "Kağıt yapıştırıcısı (sıvı, ince uçlu)", "1 adet"),
-      m("mk-pc4", "Kesim altlığı + maket bıçağı", "1 set", true),
+      m("mk-pc4", "Kesim altlığı", "1 adet", true),
+      m("mk-pc4b", "Maket bıçağı", "1 adet", true),
       m("mk-pc5", "Kuru tükenmez kalem (katlama izi için)", "1 adet"),
     ],
     adimlar: [
@@ -158,7 +161,8 @@ export const MAKET_EK: Proje[] = [
       m("mk-mm1", "Köpük karton (fotoblok) 5 mm, beyaz", "3 levha"),
       m("mk-mm2", "Çelik cetvel", "1 adet", true),
       m("mk-mm3", "Yeni uçlu maket bıçağı", "1 adet", true),
-      m("mk-mm4", "Toplu iğne + köpük uyumlu yapıştırıcı", "1 set"),
+      m("mk-mm4", "Toplu iğne", "1 paket"),
+      m("mk-mm4b", "Köpük uyumlu yapıştırıcı", "1 adet"),
       m("mk-mm5", "Asetat (pencere camı)", "1 yaprak"),
     ],
     adimlar: [
@@ -286,11 +290,13 @@ export const MAKET_EK: Proje[] = [
     yas: "12+ yaş (gözetimle)",
     ozet: "Pencereleri ve sokak lambası yanan küçük kış köyü sahnesi.",
     malzemeler: [
-      m("mk-id1", "Diorama tabanı + küçük evler (kağıt/maket)", "1 set"),
+      m("mk-id1", "Diorama tabanı", "1 adet"),
+      m("mk-id1b", "Küçük maket evler", "1 set"),
       m("mk-id2", "Mikro LED (sıcak beyaz, pilli veya USB)", "5 adet"),
       m("mk-id3", "3 V pil yuvası anahtarlı (2×AA)", "1 adet"),
       m("mk-id4", "Yapay kar tozu", "1 paket"),
-      m("mk-id5", "Havya + lehim (isteğe bağlı)", "1 set", true),
+      m("mk-id5", "Havya (isteğe bağlı)", "1 adet", true),
+      m("mk-id5b", "Lehim teli (isteğe bağlı)", "1 makara"),
     ],
     adimlar: [
       a("Kablo kanalı", "Tabanın altından her evin ortasına bir delik aç."),
@@ -342,7 +348,8 @@ export const MAKET_EK: Proje[] = [
       m("mk-df1", "Konik karton veya kalın rulo", "1 adet"),
       m("mk-df2", "Şeffaf plastik kapak (fener odası)", "1 adet"),
       m("mk-df3", "Pilli mini LED (titreşimli)", "1 adet"),
-      m("mk-df4", "Hazır alçı + strafor (kayalık)", "1 set"),
+      m("mk-df4", "Hazır alçı", "1 paket"),
+      m("mk-df4b", "Strafor", "1 levha"),
       m("mk-df5", "Akrilik boya (beyaz, kırmızı, gri)", "3 adet"),
     ],
     adimlar: [

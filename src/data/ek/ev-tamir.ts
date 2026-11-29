@@ -6,7 +6,8 @@ const DELME =
   "Duvarı delmeden önce kablo-boru dedektörüyle tara; prizlerin ve anahtarların dikey-yatay hattında delme.";
 const GOZ = "Delme ve kazıma işlerinde koruyucu gözlük ve toz maskesi tak.";
 const MERDIVEN = "Sağlam ve kilitli merdiven kullan; en üst basamakta durma.";
-const MATKAP = ["Darbeli matkap + matkap uçları", "1 set", true] as [string, string, true];
+const MATKAP = ["Darbeli matkap", "1 adet", true] as [string, string, true];
+const MATKAP_UC = ["Matkap ucu seti", "1 set", true] as [string, string, true];
 
 // Ev Tamiratı: 17 ek proje (toplam 20)
 export const EV_TAMIR_EK: Proje[] = [
@@ -91,7 +92,8 @@ export const EV_TAMIR_EK: Proje[] = [
     [
       ["Rezervuar iç takım seti (doldurma + boşaltma)", "1 set"],
       ["Ayarlı pense", "1 adet", true],
-      ["Sünger + kova", "1 set"],
+      ["Sünger", "1 adet"],
+      ["Kova", "1 adet", true],
     ],
     [
       [
@@ -138,6 +140,7 @@ export const EV_TAMIR_EK: Proje[] = [
     "Duvar tipine göre doğru dübel seçerek raf asma.",
     [
       MATKAP,
+      MATKAP_UC,
       ["Duvar tipine uygun dübel + vida", "1 set"],
       ["Su terazisi", "1 adet", true],
       ["Kablo-boru dedektörü", "1 adet", true],
@@ -164,9 +167,12 @@ export const EV_TAMIR_EK: Proje[] = [
     [
       ["İç cephe boyası", "7,5 L"],
       ["Astar", "2,5 L"],
-      ["Rulo + tava + uzatma sapı", "1 set", true],
+      ["Boya rulosu", "1 adet", true],
+      ["Boya tavası", "1 adet", true],
+      ["Rulo uzatma sapı", "1 adet", true],
       ["Kestirme fırçası", "1 adet", true],
-      ["Maskeleme bandı + naylon örtü", "1 set"],
+      ["Maskeleme bandı", "1 rulo"],
+      ["Naylon örtü", "1 adet"],
     ],
     [
       ["Hazırlık", "Eşyaları ortaya topla, örtüyle kapat, priz kapaklarını sök."],
@@ -190,7 +196,8 @@ export const EV_TAMIR_EK: Proje[] = [
       ["Derz kazıyıcı", "1 adet", true],
       ["Hazır derz dolgusu", "2 kg"],
       ["Lastik mala", "1 adet", true],
-      ["Sünger + kova", "1 set"],
+      ["Sünger", "1 adet"],
+      ["Kova", "1 adet", true],
     ],
     [
       ["Kazı", "Eski derzi 2–3 mm derinliğe kadar kazı, tozunu al."],
@@ -213,7 +220,8 @@ export const EV_TAMIR_EK: Proje[] = [
     [
       ["Kendinden yapışkanlı köpük/kauçuk fitil (D veya P profil)", "10 m"],
       ["Makas", "1 adet", true],
-      ["İzopropil alkol + bez", "1 set"],
+      ["İzopropil alkol", "1 şişe"],
+      ["Bez", "1 adet"],
     ],
     [
       ["Kontrol", "Pencereye kağıt sıkıştırıp kapat; kağıt kolayca çıkıyorsa fitil yetersiz."],
@@ -234,7 +242,8 @@ export const EV_TAMIR_EK: Proje[] = [
     "Sarkan veya kırılan iç kapı kolunu değiştirme.",
     [
       ["Yeni kapı kolu seti (aynı aks ölçüsü)", "1 set"],
-      ["Tornavida + alyan seti", "1 set", true],
+      ["Tornavida seti", "1 set", true],
+      ["Alyan anahtar seti", "1 set", true],
       ["Silikon sprey (yay yağlama)", "1 adet"],
     ],
     [
@@ -302,6 +311,7 @@ export const EV_TAMIR_EK: Proje[] = [
     [
       ["TV'nin ağırlığına ve VESA ölçüsüne uygun askı aparatı", "1 adet"],
       MATKAP,
+      MATKAP_UC,
       ["Su terazisi", "1 adet", true],
       ["Kablo-boru dedektörü", "1 adet", true],
     ],
@@ -325,7 +335,9 @@ export const EV_TAMIR_EK: Proje[] = [
     [
       ["Korniş veya perde rayı seti", "1 set"],
       MATKAP,
-      ["Su terazisi + metre", "1 set", true],
+      MATKAP_UC,
+      ["Su terazisi", "1 adet", true],
+      ["Şerit metre", "1 adet", true],
       ["Dübel + vida", "1 set"],
     ],
     [
@@ -348,7 +360,8 @@ export const EV_TAMIR_EK: Proje[] = [
     [
       ["Duvar kağıdı", "rulo sayısı duvara göre"],
       ["Duvar kağıdı tutkalı", "1 paket"],
-      ["Tutkal rulosu + plastik spatula", "1 set", true],
+      ["Tutkal rulosu", "1 adet", true],
+      ["Plastik spatula", "1 adet", true],
       ["Maket bıçağı (bol yedek uçlu)", "1 adet", true],
       ["Çekül veya lazer terazi", "1 adet", true],
     ],
@@ -372,8 +385,11 @@ export const EV_TAMIR_EK: Proje[] = [
     "Yüzey küfünü temizleyip tekrar oluşmasını önleme.",
     [
       ["Küf temizleyici sprey veya seyreltilmiş çamaşır suyu", "1 adet"],
-      ["Nitril eldiven + maske + gözlük", "1 set", true],
-      ["Fırça + bez", "1 set"],
+      ["Nitril eldiven", "1 paket", true],
+      ["Toz maskesi", "1 adet", true],
+      ["Koruyucu gözlük", "1 adet", true],
+      ["Fırça", "1 adet"],
+      ["Bez", "1 adet"],
       ["Küf önleyici boya (isteğe bağlı)", "1 adet"],
     ],
     [
@@ -399,7 +415,8 @@ export const EV_TAMIR_EK: Proje[] = [
     [
       ["Radyatör hava alma anahtarı veya düz tornavida", "1 adet", true],
       ["Kova veya kap", "1 adet"],
-      ["Bez + küçük kap", "1 set"],
+      ["Bez", "1 adet"],
+      ["Küçük kap", "1 adet"],
     ],
     [
       ["Kontrol", "Kalorifer çalışırken radyatörün üstü soğuk, altı sıcaksa hava vardır."],

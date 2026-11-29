@@ -1,5 +1,6 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { createContext, ReactNode, useContext, useEffect, useState } from "react";
+import { BOLUNEN } from "./data/katalog";
 import { KALEMLER, MALZEME_KID } from "./data/katalog-dizin";
 import { PROJELER } from "./data/projeler";
 
@@ -58,16 +59,20 @@ export function temizle(x: Partial<Durum>): Durum {
     if (p && Array.isArray(adimlar)) bitenAdimlar[pid] = adimlar.filter((i) => i >= 0 && i < p.adimlar.length);
   }
   const liste: Durum["liste"] = {};
-  for (const [kid, v] of Object.entries(x.liste ?? {}))
-    if (KALEMLER.has(kid) && v)
-      liste[kid] = { projeler: (v.projeler ?? []).filter((p) => projeler.has(p)), alindi: !!v.alindi };
+  for (const [eski, v] of Object.entries(x.liste ?? {}))
+    for (const kid of BOLUNEN[eski] ?? [eski])
+      // ayrılan birleşik kalem → parçaları
+      if (KALEMLER.has(kid) && v && !liste[kid])
+        liste[kid] = { projeler: (v.projeler ?? []).filter((p) => projeler.has(p)), alindi: !!v.alindi };
   const tamamlanan: Durum["tamamlanan"] = {};
   for (const [pid, t] of Object.entries(x.tamamlanan ?? {}))
     if (projeler.has(pid) && typeof t === "string") tamamlanan[pid] = t;
   return {
     favoriler: (Array.isArray(x.favoriler) ? x.favoriler : []).filter((id) => projeler.has(id)),
     liste,
-    bende: (Array.isArray(x.bende) ? x.bende : []).filter((kid) => KALEMLER.has(kid)),
+    bende: [...new Set((Array.isArray(x.bende) ? x.bende : []).flatMap((kid) => BOLUNEN[kid] ?? [kid]))].filter((kid) =>
+      KALEMLER.has(kid),
+    ),
     bitenAdimlar,
     tamamlanan,
   };

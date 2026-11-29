@@ -40,7 +40,8 @@ export const TAKI_EK: Proje[] = [
     [
       ["Tatlı su incisi", "1 dizi"],
       ["İpek ipi (iğneli)", "2 m"],
-      ["Kilit + ip ucu (bead tip)", "1 set"],
+      ["Kolye kilidi", "1 adet"],
+      ["İp ucu (bead tip)", "1 paket"],
       ["Düğüm aleti veya tığ", "1 adet", true],
     ],
     [
@@ -136,7 +137,8 @@ export const TAKI_EK: Proje[] = [
       ["Doğal taş boncuk", "2 adet"],
       ["İğneli çivi (head pin)", "2 adet"],
       ["Küpe kancası (nikelsiz)", "2 adet"],
-      ["Yuvarlak + kesme pense", "1 set", true],
+      ["Yuvarlak ağızlı pense", "1 adet", true],
+      ["Yan keski", "1 adet", true],
     ],
     [
       ["Diz", "Boncuğu iğneli çiviye geçir."],
@@ -275,7 +277,8 @@ export const TAKI_EK: Proje[] = [
       ["Keçe", "2 parça"],
       ["Boncuk ve pul", "1 paket"],
       ["Broş iğnesi", "1 adet"],
-      ["Dikiş iğnesi + ip", "1 set"],
+      ["Dikiş ipi", "1 makara"],
+      ["Dikiş iğnesi", "1 paket"],
     ],
     [
       ["Desen", "Keçeye desenini çiz."],
@@ -371,7 +374,8 @@ export const TAKI_EK: Proje[] = [
       ["Renkli kalem", "1 set"],
       ["Delgeç", "1 adet", true],
       ["Fırın", "1 adet", true],
-      ["Kolye zinciri + halka", "1 set"],
+      ["Kolye zinciri", "1 adet"],
+      ["Ara halka (jump ring)", "1 paket"],
     ],
     [
       ["Çiz", "Deseni olması gerekenin 2,5–3 katı büyüklükte çiz."],

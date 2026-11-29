@@ -104,9 +104,11 @@ export const COCUK_DOGA: Proje[] = [
       m("mo2", "Balsa çıta seti", "1 paket"),
       m("mo3", "Mini LED (pilli, sıcak beyaz)", "1 adet"),
       m("mo4", "Maket duvar kağıdı / desenli kağıt", "2 yaprak"),
-      m("mo5", "Sıcak silikon tabancası + çubuk", "1 set", true),
+      m("mo5", "Sıcak silikon tabancası", "1 adet", true),
+      m("mo5b", "Silikon çubuk", "1 paket"),
       m("mo6", "Akrilik boya seti", "1 set"),
-      m("mo7", "Maket bıçağı + cetvel", "1 set", true),
+      m("mo7", "Maket bıçağı", "1 adet", true),
+      m("mo7b", "Çelik cetvel", "1 adet", true),
     ],
     adimlar: [
       a(
@@ -147,7 +149,8 @@ export const COCUK_DOGA: Proje[] = [
       m("ba3", "L298N motor sürücü kartı", "1 adet"),
       m("ba4", "HC-05 Bluetooth modülü", "1 adet"),
       m("ba5", "Direnç 1 kΩ ve 2 kΩ", "1'er adet"),
-      m("ba6", "AA pil yuvası (4'lü) + pil", "1 set"),
+      m("ba6", "4×AA pil yuvası", "1 adet"),
+      m("ba6b", "AA pil", "4 adet"),
       m("ba7", "Jumper kablo seti", "1 paket"),
     ],
     adimlar: [
@@ -218,7 +221,8 @@ void loop() {
       m("dp2", "Karbon veya ahşap çubuk 4 mm (gövde)", "50 cm"),
       m("dp3", "Köpük uyumlu yapıştırıcı (UHU Por vb.)", "1 adet"),
       m("dp4", "Oyun hamuru veya kurşun macun (ağırlık)", "20 g"),
-      m("dp5", "Maket bıçağı + cetvel", "1 set", true),
+      m("dp5", "Maket bıçağı", "1 adet", true),
+      m("dp5b", "Çelik cetvel", "1 adet", true),
       m("dp6", "Zımpara kağıdı 240", "1 adet"),
     ],
     adimlar: [
@@ -261,7 +265,8 @@ void loop() {
       m("md5", "1S LiPo pil 300–450 mAh", "2 adet"),
       m("md6", "1S LiPo şarj cihazı (dengeli)", "1 adet", true),
       m("md7", "Uyumlu kumanda (radyo)", "1 adet", true),
-      m("md8", "Havya + lehim teli", "1 set", true),
+      m("md8", "Havya", "1 adet", true),
+      m("md8b", "Lehim teli", "1 makara"),
     ],
     adimlar: [
       a("Motorları tak", "Motorları gövdeye vidala; dönüş yönlerine dikkat et (çaprazlar aynı yönde)."),
@@ -555,7 +560,8 @@ void loop() {
       m("sk-b", "Kırmızı kaliforniya solucanı", "500 g"),
       m("sk-c", "Karton / gazete (yatak malzemesi)", "1 deste"),
       m("sk-d", "Hindistan cevizi lifi bloğu", "1 adet"),
-      m("sk-e", "Matkap + Ø6 mm uç", "1 adet", true),
+      m("sk-e", "Matkap", "1 adet", true),
+      m("sk-eb", "Matkap ucu Ø6 mm", "1 adet", true),
     ],
     adimlar: [
       a(

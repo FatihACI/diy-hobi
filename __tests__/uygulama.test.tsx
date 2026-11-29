@@ -57,8 +57,14 @@ test("tüm projeler hatasız açılır", async () => {
 test("alışveriş listesi aynı malzemeyi birleştirir; 'bende var' listeden düşürür", async () => {
   // Aynı katalog kalemini (ör. Arduino Uno) içeren iki proje
   const ortak = PROJELER.flatMap((p) => p.malzemeler.map((m) => ({ p, m })));
-  const a = ortak.find((x) => x.m.arac && ortak.filter((y) => y.m.kid === x.m.kid).length >= 2)!;
-  const b = ortak.find((y) => y.m.kid === a.m.kid && y.p.id !== a.p.id)!;
+  // Listede sanal kaydırma dışına düşmesin diye malzemesi en az olan proje çifti seçilir
+  const ciftler = ortak.flatMap((x) =>
+    x.m.arac ? ortak.filter((y) => y.m.kid === x.m.kid && y.p.id !== x.p.id).map((y) => [x, y] as const) : [],
+  );
+  const [a, b] = ciftler.sort(
+    ([x1, y1], [x2, y2]) =>
+      x1.p.malzemeler.length + y1.p.malzemeler.length - (x2.p.malzemeler.length + y2.p.malzemeler.length),
+  )[0];
 
   await render(<App />);
   await screen.findByText("Protyp");

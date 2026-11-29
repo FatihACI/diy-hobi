@@ -50,7 +50,7 @@ void loop() {
     "Kolay",
     "30 dk",
     "Her basışta LED'in durumunu değiştiren buton devresi.",
-    [UNO, BB, ["Push buton", "1 adet"], ["LED + 220 Ω direnç", "1 set"]],
+    [UNO, BB, ["Push buton", "1 adet"], ["5 mm LED", "1 adet"], ["220 Ω direnç", "1 adet"]],
     [
       ["Buton", "Butonun bir ucunu pin 2'ye, diğer ucunu GND'ye bağla (dahili pull-up kullanılacak)."],
       ["LED", "LED'i direnç üzerinden pin 9'a bağla."],
@@ -88,7 +88,7 @@ void loop() {
     "Kolay",
     "30 dk",
     "Döner potansiyometreyle LED parlaklığını PWM ile ayarlama.",
-    [UNO, BB, ["10 kΩ potansiyometre", "1 adet"], ["LED + 220 Ω direnç", "1 set"]],
+    [UNO, BB, ["10 kΩ potansiyometre", "1 adet"], ["5 mm LED", "1 adet"], ["220 Ω direnç", "1 adet"]],
     [
       ["Pot", "Potun kenar bacaklarını 5V ve GND'ye, orta bacağını A0'a bağla."],
       ["LED", "LED'i direnç üzerinden PWM pini 9'a bağla."],
@@ -120,7 +120,14 @@ void loop() {
     "Kolay",
     "45 dk",
     "Ortam karardığında kendiliğinden yanan LED.",
-    [UNO, BB, ["LDR (foto direnç)", "1 adet"], ["10 kΩ direnç", "1 adet"], ["Beyaz LED + 220 Ω direnç", "2 set"]],
+    [
+      UNO,
+      BB,
+      ["LDR (foto direnç)", "1 adet"],
+      ["10 kΩ direnç", "1 adet"],
+      ["5 mm LED (beyaz)", "2 adet"],
+      ["220 Ω direnç", "2 adet"],
+    ],
     [
       ["Gerilim bölücü", "LDR'nin bir ucunu 5V'a, diğer ucunu A0'a; A0'ı da 10 kΩ üzerinden GND'ye bağla."],
       ["LED'ler", "LED'leri pin 9'a bağla."],
@@ -260,7 +267,14 @@ void loop() {
     "Orta",
     "1 saat",
     "LED yanınca butona basma süreni milisaniye olarak ölçen oyun.",
-    [UNO, BB, ["LED + 220 Ω direnç", "1 set"], ["Push buton", "1 adet"], ["Buzzer (isteğe bağlı)", "1 adet"]],
+    [
+      UNO,
+      BB,
+      ["5 mm LED", "1 adet"],
+      ["220 Ω direnç", "1 adet"],
+      ["Push buton", "1 adet"],
+      ["Buzzer (isteğe bağlı)", "1 adet"],
+    ],
     [
       ["Bağla", "LED'i pin 9'a, butonu pin 2 ile GND arasına bağla."],
       ["Yükle", "Kodu yükleyip Seri Monitörü 9600 baud'da aç."],
@@ -308,7 +322,14 @@ void loop() {
     "Kolay",
     "45 dk",
     "Odaya biri girince öten ve LED yakan alarm.",
-    [UNO, BB, ["HC-SR501 PIR sensör", "1 adet"], ["Aktif buzzer", "1 adet"], ["Kırmızı LED + 220 Ω direnç", "1 set"]],
+    [
+      UNO,
+      BB,
+      ["HC-SR501 PIR sensör", "1 adet"],
+      ["Aktif buzzer", "1 adet"],
+      ["5 mm LED (kırmızı)", "1 adet"],
+      ["220 Ω direnç", "1 adet"],
+    ],
     [
       ["PIR", "VCC'yi 5V'a, GND'yi GND'ye, OUT'u pin 2'ye bağla."],
       ["Uyarı", "Buzzer'ı pin 8'e, LED'i pin 9'a bağla."],
@@ -390,7 +411,13 @@ void loop() {
     "Kolay",
     "45 dk",
     "Çamaşır makinesi veya lavabo altında su algılayınca öten alarm.",
-    [UNO, ["Su seviye sensörü modülü", "1 adet"], ["Aktif buzzer", "1 adet"], ["9 V pil + klipsli jak", "1 set"]],
+    [
+      UNO,
+      ["Su seviye sensörü modülü", "1 adet"],
+      ["Aktif buzzer", "1 adet"],
+      ["9 V pil", "1 adet"],
+      ["9 V pil klipsi (jaklı)", "1 adet"],
+    ],
     [
       ["Sensör", "Sensörün + ucunu pin 7'ye (sadece ölçerken beslenecek), - ucunu GND'ye, S ucunu A0'a bağla."],
       ["Buzzer", "Buzzer'ı pin 8'e bağla."],

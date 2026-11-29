@@ -38,7 +38,8 @@ export const AKVARYUM_EK: Proje[] = [
     "Renkli tatlı su karidesleri için 20 litrelik bitkili tank.",
     [
       ["Akvaryum 20–30 L", "1 adet", true],
-      ["Sünger filtre + hava pompası", "1 set"],
+      ["Sünger filtre", "1 adet"],
+      ["Akvaryum hava pompası", "1 adet", true],
       ["Aquasoil veya inert kum", "4 L"],
       ["Java yosunu, anubias", "1 set"],
       ["Neocaridina karides", "10 adet"],
@@ -233,7 +234,8 @@ export const AKVARYUM_EK: Proje[] = [
     [
       ["Artemia yumurtası", "1 paket"],
       ["Pet şişe 1,5 L", "1 adet"],
-      ["Hava pompası + hortum", "1 set"],
+      ["Akvaryum hava pompası", "1 adet", true],
+      ["Hava hortumu", "1 m"],
       ["Tuz (iyotsuz)", "2 yemek kaşığı"],
       ["Masa lambası", "1 adet", true],
     ],
@@ -307,7 +309,8 @@ export const AKVARYUM_EK: Proje[] = [
       ["Kontrplak 18 mm (üst tabla)", "1 levha"],
       ["Vida 6×80 mm", "40 adet"],
       ["Su terazisi", "1 adet", true],
-      ["Dekupaj/daire testere + matkap", "1 set", true],
+      ["Dekupaj testere", "1 adet", true],
+      ["Matkap", "1 adet", true],
       ["Su geçirmez vernik", "1 adet"],
     ],
     [
@@ -409,7 +412,8 @@ export const AKVARYUM_EK: Proje[] = [
       ["Çimento (beyaz, katkısız)", "2 kg"],
       ["Akvaryuma uygun pigment", "1 set"],
       ["Akvaryum silikonu", "1 tüp"],
-      ["Maket bıçağı + havya (şekillendirme)", "1 set", true],
+      ["Maket bıçağı", "1 adet", true],
+      ["Havya", "1 adet", true],
     ],
     [
       ["Şekillendir", "Straforu kesip oyarak kaya çatlakları ve raflar oluştur."],

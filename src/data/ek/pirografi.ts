@@ -89,7 +89,8 @@ export const PIROGRAFI_EK: Proje[] = [
       ["Kurumuş kütük dilimi Ø30 cm", "1 adet"],
       ["Pirografi kalemi", "1 adet", true],
       ["Saat mekanizması", "1 set"],
-      ["Matkap + 8 mm uç", "1 adet", true],
+      ["Matkap", "1 adet", true],
+      ["Matkap ucu Ø8 mm", "1 adet", true],
       ["Şeffaf vernik", "1 adet"],
     ],
     [
@@ -111,7 +112,8 @@ export const PIROGRAFI_EK: Proje[] = [
     "Pergel ve iletki ile çizilen simetrik mandala.",
     [
       ["Ihlamur pano 30×30 cm (masif, işlenmemiş)", "1 adet"],
-      ["Pergel + iletki", "1 set", true],
+      ["Pergel", "1 adet", true],
+      ["İletki", "1 adet", true],
       ["Pirografi kalemi + bilye uç", "1 set", true],
       ["Kurşun kalem", "1 adet"],
     ],
@@ -204,7 +206,8 @@ export const PIROGRAFI_EK: Proje[] = [
       ["Tuval 30×40 cm", "1 adet"],
       ["Akrilik boya seti", "1 set"],
       ["Fırça seti (düz ve yuvarlak)", "1 set", true],
-      ["Palet + su kabı", "1 set", true],
+      ["Boya paleti", "1 adet", true],
+      ["Su kabı", "1 adet", true],
     ],
     [
       ["Gökyüzü", "Turuncudan mora geçişli gökyüzünü geniş fırçayla yatay sür."],
@@ -295,8 +298,10 @@ export const PIROGRAFI_EK: Proje[] = [
     "Cam boyasıyla vitray görünümlü kavanoz.",
     [
       ["Cam kavanoz", "2 adet"],
-      ["Cam boyası + kontür", "1 set"],
-      ["Alkol + pamuk", "1 set"],
+      ["Cam boyası", "1 set"],
+      ["Kontür boyası", "1 adet"],
+      ["İzopropil alkol", "1 şişe"],
+      ["Pamuk", "1 paket"],
       ["İnce fırça", "1 adet", true],
     ],
     [

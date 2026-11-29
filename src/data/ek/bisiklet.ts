@@ -328,7 +328,8 @@ export const BISIKLET_EK: Proje[] = [
     "30 dk",
     "Rulmanlara su kaçırmadan bisikleti temizleme.",
     [
-      ["Kova + ılık su", "1 adet"],
+      ["Kova", "1 adet", true],
+      ["Ilık su", "1 adet"],
       ["Bisiklet şampuanı", "1 şişe"],
       ["Yumuşak fırça ve sünger seti", "1 set", true],
       ["Mikrofiber bez", "2 adet"],
@@ -352,7 +353,8 @@ export const BISIKLET_EK: Proje[] = [
     "Uzun süre kullanılmayacak bisikleti hazırlama.",
     [
       ["Bisiklet askısı veya stand", "1 adet"],
-      ["Bez + temizleyici", "1 set"],
+      ["Bez", "1 adet"],
+      ["Temizleyici sprey", "1 adet"],
       ["Zincir yağı", "1 adet"],
       ["Bisiklet örtüsü", "1 adet"],
     ],

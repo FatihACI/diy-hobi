@@ -113,7 +113,8 @@ export const KUS_EVI_EK: Proje[] = [
       ["Paslanmaz vida", "100 adet"],
       ["Çatı kaplaması (shingle) veya oluklu levha", "1 set"],
       ["Su bazlı dış cephe boyası", "2 L"],
-      ["Daire testere + matkap", "1 set", true],
+      ["Daire testere", "1 adet", true],
+      ["Matkap", "1 adet", true],
     ],
     [
       ["Ölç", "Köpeğin burun-kuyruk boyu ve omuz yüksekliğine göre iç ölçü belirle; dönebileceği kadar geniş olmalı."],
@@ -234,7 +235,8 @@ export const KUS_EVI_EK: Proje[] = [
     [
       ["Ahşap tahta 18 mm", "1 m"],
       ["Paslanmaz çelik mama kabı", "2 adet"],
-      ["Ahşap vidası + tutkal", "1 set"],
+      ["Ahşap vidası", "1 paket"],
+      ["Ahşap tutkalı", "1 adet"],
       ["Delik testere / dekupaj", "1 adet", true],
       ["Gıdaya uygun yağ", "1 adet"],
     ],
@@ -260,7 +262,8 @@ export const KUS_EVI_EK: Proje[] = [
       ["L konsol (ağır yük)", "8 adet"],
       ["Halı veya kaymaz keçe", "4 parça"],
       ["Dübel ve vida (duvara uygun)", "1 set"],
-      ["Matkap + su terazisi", "1 set", true],
+      ["Matkap", "1 adet", true],
+      ["Su terazisi", "1 adet", true],
     ],
     [
       ["Planla", "Rafları 30–40 cm yükseklik ve yatay aralıklarla basamak düzeninde işaretle."],
@@ -375,7 +378,8 @@ export const KUS_EVI_EK: Proje[] = [
       ["İşlenmemiş ahşap tahta", "2 m"],
       ["Kuru yaprak ve saman", "1 torba"],
       ["Su geçirmez çatı keçesi", "1 parça"],
-      ["Vida + testere", "1 set", true],
+      ["Vida", "1 paket"],
+      ["Testere", "1 adet", true],
     ],
     [
       ["Kutu", "40×30×30 cm kutu yap; ön tarafa 13×13 cm giriş aç."],

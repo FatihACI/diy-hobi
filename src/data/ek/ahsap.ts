@@ -44,7 +44,8 @@ export const AHSAP_EK: Proje[] = [
       ["Paslanmaz vida 4×40", "20 adet"],
       ["Dış cephe ahşap boyası", "1 adet"],
       ["Naylon astar (delikli)", "1 adet"],
-      ["Testere + matkap", "1 set", true],
+      ["Testere", "1 adet", true],
+      ["Matkap", "1 adet", true],
     ],
     [
       ["Kes", "İki uzun yan (70 cm), taban (70 cm), iki uç (15 cm) kes."],
@@ -66,7 +67,8 @@ export const AHSAP_EK: Proje[] = [
     [
       ["Kontrplak 6 mm (taban)", "45×30 cm"],
       ["Masif çıta 1,5×6 cm", "2 m"],
-      ["Ahşap tutkalı + küçük çivi", "1 set"],
+      ["Ahşap tutkalı", "1 adet"],
+      ["Küçük çivi", "1 paket"],
       ["Panç / Forstner uç Ø25 mm", "1 adet", true],
       ["Gıdaya uygun yağ", "1 adet"],
     ],
@@ -115,7 +117,8 @@ export const AHSAP_EK: Proje[] = [
       ["Çıta 2×4 cm", "3 m"],
       ["Vida 4×50", "40 adet"],
       ["Ahşap vernik", "1 adet"],
-      ["Daire/dekupaj testere + matkap", "1 set", true],
+      ["Dekupaj testere", "1 adet", true],
+      ["Matkap", "1 adet", true],
     ],
     [
       ["Yanlar", "İki yan paneli 80×30 cm kes."],
@@ -139,7 +142,8 @@ export const AHSAP_EK: Proje[] = [
       ["Ahşap dübel çubuk Ø18 mm veya metal kanca", "5 adet"],
       ["Ahşap tutkalı", "1 adet"],
       ["Duvar dübeli + vida", "3 set"],
-      ["Matkap + Ø18 mm uç", "1 set", true],
+      ["Matkap", "1 adet", true],
+      ["Matkap ucu Ø18 mm", "1 adet", true],
     ],
     [
       ["İşaretle", "Kanca yerlerini eşit aralıkla işaretle."],
@@ -162,7 +166,8 @@ export const AHSAP_EK: Proje[] = [
       ["Kütük dilimi veya kontrplak daire Ø30 cm", "1 adet"],
       ["Akrep yelkovan + saat mekanizması seti", "1 set"],
       ["AA pil", "1 adet"],
-      ["Matkap + Ø8 mm uç", "1 adet", true],
+      ["Matkap", "1 adet", true],
+      ["Matkap ucu Ø8 mm", "1 adet", true],
       ["Mat vernik", "1 adet"],
     ],
     [
@@ -185,7 +190,8 @@ export const AHSAP_EK: Proje[] = [
     [
       ["HT damgalı palet", "1 adet"],
       ["Frenli tekerlek", "4 adet"],
-      ["Eksantrik zımpara + 60–180 kum", "1 set", true],
+      ["Eksantrik zımpara makinesi", "1 adet", true],
+      ["Eksantrik zımpara diski 60–180", "1 set"],
       ["Ahşap vernik veya yağ", "1 adet"],
       ["Cam (isteğe bağlı üst tabla)", "1 adet"],
     ],
@@ -212,7 +218,8 @@ export const AHSAP_EK: Proje[] = [
       ["Masif tahta 3×30×30 cm (oturak)", "1 adet"],
       ["Ahşap tutkalı (D3)", "1 adet"],
       ["Kavelalar Ø8 mm", "16 adet"],
-      ["Kavela seti + matkap", "1 set", true],
+      ["Kavela seti", "1 set"],
+      ["Matkap", "1 adet", true],
     ],
     [
       ["Ayaklar", "Dört ayağı 42 cm kes."],
@@ -257,7 +264,8 @@ export const AHSAP_EK: Proje[] = [
     [
       ["Çam tahta 1,5×8 cm", "2 m"],
       ["Ahşap çıta (korkuluk) 1×1 cm", "1 m"],
-      ["Küçük vida + tutkal", "1 set"],
+      ["Küçük vida", "1 paket"],
+      ["Ahşap tutkalı", "1 adet"],
       ["Duvar askı aparatı", "2 adet"],
     ],
     [
@@ -303,10 +311,12 @@ export const AHSAP_EK: Proje[] = [
     "45° gönye birleşimli, camlı ahşap çerçeve.",
     [
       ["Çerçeve çıtası (kanallı) 2×4 cm", "2 m"],
-      ["Gönye kutusu + testere", "1 set", true],
+      ["Gönye kutusu", "1 adet", true],
+      ["Testere", "1 adet", true],
       ["Köşe işkencesi", "1 adet", true],
       ["Ahşap tutkalı", "1 adet"],
-      ["Cam veya pleksi + arka MDF", "1 set"],
+      ["Cam veya pleksi", "1 adet"],
+      ["MDF levha (arka)", "1 adet"],
     ],
     [
       ["Ölç", "Resmin ölçüsüne her kenarda kanal derinliği kadar ekle."],
@@ -328,9 +338,11 @@ export const AHSAP_EK: Proje[] = [
     [
       ["Çam lata 2×4 cm", "6 m"],
       ["Raf tahtası 2×15 cm", "2 m"],
-      ["Menteşe + emniyet zinciri", "1 set"],
+      ["Menteşe", "1 set"],
+      ["Emniyet zinciri", "1 adet"],
       ["Dış mekan verniği", "1 adet"],
-      ["Testere + matkap", "1 set", true],
+      ["Testere", "1 adet", true],
+      ["Matkap", "1 adet", true],
     ],
     [
       ["Ayaklar", "Dört ayağı 100 cm kes, üst uçları açılı kes."],
@@ -403,7 +415,8 @@ export const AHSAP_EK: Proje[] = [
     [
       ["Masif tahta 2×12×15 cm (taban)", "1 adet"],
       ["Ahşap dübel çubuk Ø25 mm", "30 cm"],
-      ["Matkap + Forstner uç Ø25 mm", "1 set", true],
+      ["Matkap", "1 adet", true],
+      ["Forstner uç Ø25 mm", "1 adet", true],
       ["Ahşap tutkalı", "1 adet"],
     ],
     [
