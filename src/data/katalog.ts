@@ -87,6 +87,17 @@ export const EVDE = new Set([
   "ilik-su",
   "kucuk-kap",
   "su-kabi",
+  // doğadan toplanan / evde olan (29 Kasım)
+  "cubuk",
+  "igne",
+  "kuru-yaprak-karton",
+  "eski-metal-cay-kasigi",
+  "taze-yaprak",
+  "meyve-agaci-dali",
+  "kuru-dal-parcasi-8-10-cm-12-cm-boy",
+  "kase",
+  "kumas-parcasi",
+  "duz-yuvarlak-tas",
 ]);
 
 export function katalogKimligi(ad: string): string {

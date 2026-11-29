@@ -8056,7 +8056,7 @@
     "id": "cubuk",
     "ad": "Çubuk (sabitleme)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9358,7 +9358,7 @@
     "id": "duz-yuvarlak-tas",
     "ad": "Düz yuvarlak taş",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9686,7 +9686,7 @@
     "id": "eski-metal-cay-kasigi",
     "ad": "Eski metal çay kaşığı",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -10978,7 +10978,7 @@
     "id": "igne",
     "ad": "İğne",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -12594,7 +12594,7 @@
     "id": "kase",
     "ad": "Kase (kalıp)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -13958,7 +13958,7 @@
     "id": "kumas-parcasi",
     "ad": "Kumaş parçası (perde)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14214,7 +14214,7 @@
     "id": "kuru-dal-parcasi-8-10-cm-12-cm-boy",
     "ad": "Kuru dal parçası Ø8–10 cm, 12 cm boy",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14298,7 +14298,7 @@
     "id": "kuru-yaprak-karton",
     "ad": "Kuru yaprak / karton (kahverengi malzeme)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -15436,7 +15436,7 @@
     "id": "meyve-agaci-dali",
     "ad": "Meyve ağacı dalı (ilaçsız, elma/armut)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -19680,7 +19680,7 @@
     "id": "taze-yaprak",
     "ad": "Taze yaprak (belirgin damarlı)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
