@@ -99,6 +99,10 @@ export const EVDE = new Set([
   "kumas-parcasi",
   "duz-yuvarlak-tas",
   "eski-pamuklu-tisort",
+  "eski-cd-dvd",
+  "el-feneri",
+  "kova-veya-kap",
+  "drone-simulatoru",
   "eski-komodin-veya-mdf-18-mm",
 ]);
 

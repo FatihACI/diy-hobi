@@ -9060,7 +9060,7 @@
     "id": "drone-simulatoru",
     "ad": "Drone simülatörü (ücretsiz veya ücretli)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9414,7 +9414,7 @@
     "id": "el-feneri",
     "ad": "El feneri",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9630,7 +9630,7 @@
     "id": "eski-cd-dvd",
     "ad": "Eski CD/DVD",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -13486,7 +13486,7 @@
     "id": "kova-veya-kap",
     "ad": "Kova veya kap",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
