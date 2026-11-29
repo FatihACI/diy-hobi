@@ -98,6 +98,8 @@ export const EVDE = new Set([
   "kase",
   "kumas-parcasi",
   "duz-yuvarlak-tas",
+  "eski-pamuklu-tisort",
+  "eski-komodin-veya-mdf-18-mm",
 ]);
 
 export function katalogKimligi(ad: string): string {

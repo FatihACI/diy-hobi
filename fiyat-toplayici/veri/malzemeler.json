@@ -9658,7 +9658,7 @@
     "id": "eski-komodin-veya-mdf-18-mm",
     "ad": "Eski komodin veya MDF 18 mm",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9700,7 +9700,7 @@
     "id": "eski-pamuklu-tisort",
     "ad": "Eski pamuklu tişört",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
