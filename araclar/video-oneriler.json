@@ -889,12 +889,31 @@
     "ilgisiz": false
   },
   "asili-terraryum": {
-    "tarih": "2026-11-27T13:40:10.210Z",
-    "sorgu": "hava bitkisi tillandsia cam küre",
+    "tarih": "2026-11-29T04:27:40.265Z",
+    "sorgu": "asma cam teraryum yapımı",
     "secim": 0,
-    "adaylar": [],
-    "ilgisiz": false,
-    "tur": 2
+    "adaylar": [
+      {
+        "id": "_ExBR_R2vlc",
+        "baslik": "TERARYUM YAPIMI. 🌵🦔 evde uygun fiyatlı ekosistem yaratalım. 🌿",
+        "kanal": "Venüs'ün gözünden",
+        "sure": "4:40",
+        "saniye": 280,
+        "izlenme": 32528,
+        "puan": 11.8
+      },
+      {
+        "id": "Z3uPcVZ-irg",
+        "baslik": "Ahşap teraryum yapımı/Az maliyetle kendi teraryumlarınızı yapın #teraryum #ahşapteraryum #bahçesüsü",
+        "kanal": "HOBİ SANDIĞIM🎊",
+        "sure": "9:02",
+        "saniye": 542,
+        "izlenme": 1820,
+        "puan": 7.9
+      }
+    ],
+    "ilgisiz": true,
+    "tur": 3
   },
   "kus-yuvasi": {
     "tarih": "2026-11-17T18:38:41.242Z",
@@ -3834,49 +3853,58 @@
     "ilgisiz": false
   },
   "aski-sepet": {
-    "tarih": "2026-11-27T13:40:17.440Z",
-    "sorgu": "asma saksı çiçek sepeti dikimi",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:40.630Z",
+    "sorgu": "asma saksı dikimi petunya",
+    "secim": 4,
     "adaylar": [
       {
-        "id": "HH_gAmtQkuw",
-        "baslik": "İple asma saksılık yapımı. Pratik, kolay, saksı askılığı yapımı. Balkondaki çiçeklere.",
-        "kanal": "EVDEKİ ÇİÇEKLERİM",
-        "sure": "3:00",
-        "saniye": 180,
-        "izlenme": 368189,
-        "puan": 16.8
+        "id": "9V4DFYedp_U",
+        "baslik": "Petunya çiçeklerinin bakımı, sulanması, toprak değişimi ve çoğaltılması. Petunia Hybrida folwers",
+        "kanal": "Gül Çiçek Sarayı",
+        "sure": "3:35",
+        "saniye": 215,
+        "izlenme": 65161,
+        "puan": 15.2
       },
       {
-        "id": "QA11zyxLXTw",
-        "baslik": "Çok kolay Kağıt İpten Sepet Yapımı | The Secret to Shiny and Firm Paper Yarn Baskets ✨",
-        "kanal": "@my.handmadebags",
-        "sure": "45:40",
-        "saniye": 2740,
-        "izlenme": 61481,
-        "puan": 12.7
+        "id": "vZc9NPGlW1E",
+        "baslik": "Petunya Çiçeği Nasıl Bakılır? | Petunya Bol Bol Çiçek Açtırma 🌱",
+        "kanal": "Bitkilerin Dili",
+        "sure": "8:11",
+        "saniye": 491,
+        "izlenme": 25780,
+        "puan": 13.6
       },
       {
-        "id": "A3CaOqKik9A",
-        "baslik": "Makrome Asma Saksılık Yapımı",
-        "kanal": "Gülcan Volkan Duran",
-        "sure": "5:10",
-        "saniye": 310,
-        "izlenme": 204603,
-        "puan": 12
+        "id": "eO-aW1DA87U",
+        "baslik": "Petunya Tohumu Çimlendirme / Petunya Çiçeği Bakımı",
+        "kanal": "Elif Oyyetmenim",
+        "sure": "1:55",
+        "saniye": 115,
+        "izlenme": 25428,
+        "puan": 11.1
       },
       {
-        "id": "6dQRi-nd3ec",
-        "baslik": "İple pratik saksı askılığı yapımı",
-        "kanal": "EVDEKİ ÇİÇEKLERİM",
-        "sure": "2:13",
-        "saniye": 133,
-        "izlenme": 1160,
-        "puan": 7.6
+        "id": "Uof_2pQ0J-8",
+        "baslik": "PETUNYA ÇİÇEĞİ EKİM DİKİM / BAKIMI",
+        "kanal": "Gamze'nin Balkonu",
+        "sure": "8:33",
+        "saniye": 513,
+        "izlenme": 4094,
+        "puan": 10.9
+      },
+      {
+        "id": "suvfjAuWsK4",
+        "baslik": "Daldan nasıl petunya Çoğaltırız",
+        "kanal": "Ziraatci Kızı Nusya",
+        "sure": "4:17",
+        "saniye": 257,
+        "izlenme": 11638,
+        "puan": 9.1
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "toprak-ph": {
     "tarih": "2026-11-24T15:26:12.655Z",
@@ -4572,22 +4600,31 @@
     "ilgisiz": false
   },
   "birak-yakala": {
-    "tarih": "2026-11-27T13:40:19.119Z",
-    "sorgu": "balık tut bırak nasıl yapılır",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:40.982Z",
+    "sorgu": "balığı zarar vermeden suya bırakma",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "_lWCdbWDxSY",
-        "baslik": "Sazan balığı suya nasıl salınır Tut bırak yöntemi",
-        "kanal": "Balık avı peşinde",
-        "sure": "1:32",
-        "saniye": 92,
-        "izlenme": 34,
-        "puan": 7.8
+        "id": "_amgRZ_J10E",
+        "baslik": "HEPSİNİ GERİ SALDIM 💪🎣 // “catch and release” (alabalık)#fishing #alabalıkavı #lrf #catchandrelease ",
+        "kanal": "Sportif Balıkçı",
+        "sure": "5:35",
+        "saniye": 335,
+        "izlenme": 363,
+        "puan": 14.3
+      },
+      {
+        "id": "v1Nxb4EVwFc",
+        "baslik": "Kanoyla 7 Levrek! Çanıllı Yakala Bırak",
+        "kanal": "Olta ve Balık",
+        "sure": "8:20",
+        "saniye": 500,
+        "izlenme": 414,
+        "puan": 11.4
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "kalibrasyon-kupu": {
     "tarih": "2026-11-27T13:40:19.589Z",
@@ -5017,12 +5054,22 @@
     "tur": 2
   },
   "tpu-telefon-kilifi": {
-    "tarih": "2026-11-27T13:40:22.444Z",
-    "sorgu": "tpu telefon kılıfı baskı",
-    "secim": 0,
-    "adaylar": [],
+    "tarih": "2026-11-29T04:27:41.410Z",
+    "sorgu": "3d yazıcı ile telefon kılıfı",
+    "secim": 1,
+    "adaylar": [
+      {
+        "id": "16WVJzgfY2w",
+        "baslik": "3D Printing a Phone Case for iPhone 17 Pro!",
+        "kanal": "Ready Set 3D",
+        "sure": "3:47",
+        "saniye": 227,
+        "izlenme": 16260,
+        "puan": 8.3
+      }
+    ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "nozul-degisimi": {
     "tarih": "2026-11-24T15:26:29.950Z",
@@ -5750,12 +5797,58 @@
     "ilgisiz": false
   },
   "kis-depolama": {
-    "tarih": "2026-11-27T13:40:26.443Z",
-    "sorgu": "bisiklet kış bakımı saklama",
-    "secim": 0,
-    "adaylar": [],
+    "tarih": "2026-11-29T04:27:41.798Z",
+    "sorgu": "bisiklet kışın nasıl saklanır",
+    "secim": 5,
+    "adaylar": [
+      {
+        "id": "SSeBo2PBMjU",
+        "baslik": "Kışın Batarya nasıl saklanır? Yağmurda Elektrikli Bisiklet nasıl kullanılmalı? Volta Arora, Rks xs25",
+        "kanal": "Elektrikli Bisiklet - E Bike Power",
+        "sure": "15:12",
+        "saniye": 912,
+        "izlenme": 27543,
+        "puan": 14.7
+      },
+      {
+        "id": "0ghbEuBsnHw",
+        "baslik": "\"Kış Aylarında Elektrikli Motosiklet Bakımı: Soğuk Havada Performansınızı Arttırın!",
+        "kanal": "E-MOTOR ",
+        "sure": "3:01",
+        "saniye": 181,
+        "izlenme": 2054,
+        "puan": 13.5
+      },
+      {
+        "id": "d-JDJ1Cl6OM",
+        "baslik": "Kış Geldi Elektrikli Bisikletinizin Bataryası Nasıl Kullanılmalı #elektriklibisiklet #lityumbatarya",
+        "kanal": "Bilgi Bankası ",
+        "sure": "13:48",
+        "saniye": 828,
+        "izlenme": 9256,
+        "puan": 13.4
+      },
+      {
+        "id": "l2NUMHaALgQ",
+        "baslik": "Kışın bisiklet giyimi, soğukta bisiklete binerken nasıl giyinmeliyiz | Vlog159",
+        "kanal": "Asla Durma",
+        "sure": "8:18",
+        "saniye": 498,
+        "izlenme": 18985,
+        "puan": 13.4
+      },
+      {
+        "id": "gomPD4oYZ0c",
+        "baslik": "KIŞIN BİSİKLETİ RAFA KALDIRACAKLAR İÇİN - VİRAJLI YOLLARDA ANLATIM",
+        "kanal": "Şimdi Başla",
+        "sure": "6:12",
+        "saniye": 372,
+        "izlenme": 5410,
+        "puan": 11.6
+      }
+    ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "dis-lastik-degisimi": {
     "tarih": "2026-11-24T15:26:41.162Z",
@@ -7378,31 +7471,22 @@
     "ilgisiz": false
   },
   "epoksi-dugme": {
-    "tarih": "2026-11-27T13:40:31.625Z",
-    "sorgu": "epoksi düğme yapımı",
+    "tarih": "2026-11-29T04:27:42.188Z",
+    "sorgu": "reçine düğme yapımı",
     "secim": 0,
     "adaylar": [
       {
-        "id": "x9lQAYH3J1o",
-        "baslik": "Yüksek hızlı ve verimli akıllı Epoksi button Metal renk düğme makine",
-        "kanal": "Supply Machine Material and Training",
-        "sure": "1:42",
-        "saniye": 102,
-        "izlenme": 3742,
-        "puan": 13.9
-      },
-      {
-        "id": "3UX91bjI0Sk",
-        "baslik": "Epoksi düğme! bebek saçından kolye epoksi takı  kurutulmuş çiçekten epoksi takı yapımı",
-        "kanal": "İpucu TV",
-        "sure": "2:45",
-        "saniye": 165,
-        "izlenme": 625,
-        "puan": 10.7
+        "id": "sTl1Ac6U-bo",
+        "baslik": "Producing Plastic and Resin Buttons | Inside a Large-Scale Button Factory",
+        "kanal": "Abhishek Ashra",
+        "sure": "11:35",
+        "saniye": 695,
+        "izlenme": 253631,
+        "puan": 9.1
       }
     ],
-    "ilgisiz": false,
-    "tur": 2
+    "ilgisiz": true,
+    "tur": 3
   },
   "epoksi-tamir": {
     "tarih": "2026-11-25T17:04:05.924Z",
@@ -7422,22 +7506,31 @@
     "ilgisiz": false
   },
   "epoksi-mum-tutucu": {
-    "tarih": "2026-11-27T13:40:32.060Z",
-    "sorgu": "epoksi mumluk yapımı",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:42.604Z",
+    "sorgu": "epoksi reçine mumluk",
+    "secim": 2,
     "adaylar": [
       {
-        "id": "YszUmit_Oj0",
-        "baslik": "1. Ders : EPOKSİ MALZEMELERİ NELERDİR⁉️✨ Hangi Malzeme ne için kullanılır?",
-        "kanal": "Papatyamepoksi",
-        "sure": "22:18",
-        "saniye": 1338,
-        "izlenme": 145016,
-        "puan": 14.7
+        "id": "xSwJ6D0424s",
+        "baslik": "Çakıl Taşlı Harika Dekoratif Epoksi Lamba",
+        "kanal": "Atasoy",
+        "sure": "10:04",
+        "saniye": 604,
+        "izlenme": 1383748,
+        "puan": 13.2
+      },
+      {
+        "id": "f0BaKbHxg5Q",
+        "baslik": "epoksi ile mumluk yapımı #epoksi #epoksireçine #epoxy #epoksitasarım",
+        "kanal": "Gökhan Güngör",
+        "sure": "2:53",
+        "saniye": 173,
+        "izlenme": 1786,
+        "puan": 10.4
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "epoksi-kalem": {
     "tarih": "2026-11-27T13:40:32.638Z",
@@ -8239,66 +8332,48 @@
     "tur": 2
   },
   "kil-yuzuk-tabagi": {
-    "tarih": "2026-11-27T13:40:33.946Z",
-    "sorgu": "polimer kil yüzüklük el",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:43.032Z",
+    "sorgu": "polimer kil takı tabağı",
+    "secim": 2,
     "adaylar": [
       {
-        "id": "nKSuWeWUfLo",
-        "baslik": "KİLDEN HARİKA YÜZÜK YAPIMI💍//RING FROM CLAY",
-        "kanal": "Makas Eller",
-        "sure": "11:56",
-        "saniye": 716,
-        "izlenme": 7333,
-        "puan": 16.8
+        "id": "6-2WqVb33R4",
+        "baslik": "Havayla Kuruyan Kilden Tabak Yapımı! | DIY - Kendin Yap",
+        "kanal": "Meritb Art ",
+        "sure": "11:15",
+        "saniye": 675,
+        "izlenme": 318555,
+        "puan": 15.3
       },
       {
-        "id": "wz6m85yVBck",
-        "baslik": "POLİMER KİLDEN YAPABİLECEĞİNİZ ŞİRİN VE RENGARENK EL İŞLERİ",
-        "kanal": "5 Dakikada Hallet OYUN",
-        "sure": "16:01",
-        "saniye": 961,
-        "izlenme": 49966,
-        "puan": 16.5
+        "id": "W6z-q-e0Gl4",
+        "baslik": "Kil Takı Tabağı Yapımı | Birlikte Renklendirelim | How To Do Jewelry Plate With Clay",
+        "kanal": "İlayda'nın Blogu",
+        "sure": "5:48",
+        "saniye": 348,
+        "izlenme": 569,
+        "puan": 8.6
       },
       {
-        "id": "z22FTi-2tV8",
-        "baslik": "Polimer Kil Hakkında Genel Bilgiler, Bölüm 2 🎨 | Yeni Başlayanlar İçin Pişirme ve Püf Noktaları",
-        "kanal": "kagitvs",
-        "sure": "10:53",
-        "saniye": 653,
-        "izlenme": 116609,
-        "puan": 15.6
-      },
-      {
-        "id": "axO7QZzAoV0",
-        "baslik": "EL NAKIŞI ÇİÇEK VE POLİMER KİL SAKSI /HAND EMBROIDERY  & POLYMER CLAY",
-        "kanal": "Emine Seremet Embroidery",
-        "sure": "10:12",
-        "saniye": 612,
-        "izlenme": 97,
-        "puan": 12
-      },
-      {
-        "id": "SWWJcNnHhPc",
-        "baslik": "DIY Takı Yapımı Seramik Hamurundan Kolye",
-        "kanal": "Özgülle Tasarla Boya Özgül ",
-        "sure": "2:06",
-        "saniye": 126,
-        "izlenme": 4535,
-        "puan": 7.5
+        "id": "C7292Rbn5Q0",
+        "baslik": "Seramik Hamuru ile Takı Tabağı Yapalım",
+        "kanal": "Mimesis Art",
+        "sure": "8:51",
+        "saniye": 531,
+        "izlenme": 59,
+        "puan": 4.7
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "kil-miknatis-meyve": {
-    "tarih": "2026-11-27T13:40:34.269Z",
-    "sorgu": "polimer kil meyve kanyon",
+    "tarih": "2026-11-29T04:27:43.345Z",
+    "sorgu": "polimer kil meyve dilimi yapımı",
     "secim": 0,
     "adaylar": [],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "seramik-kupa-boyama": {
     "tarih": "2026-11-25T17:04:18.419Z",
@@ -8646,9 +8721,9 @@
     "tur": 2
   },
   "kil-saat": {
-    "tarih": "2026-11-27T13:40:36.233Z",
-    "sorgu": "seramik kil duvar saati",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:43.716Z",
+    "sorgu": "kil ile saat yapımı",
+    "secim": 1,
     "adaylar": [
       {
         "id": "1QJ4sQsVHuY",
@@ -8656,12 +8731,21 @@
         "kanal": "Mimesis Art",
         "sure": "14:22",
         "saniye": 862,
-        "izlenme": 993,
-        "puan": 12.5
+        "izlenme": 1003,
+        "puan": 11.5
+      },
+      {
+        "id": "fgKHrUwOebw",
+        "baslik": "“KIL TESTERE İLE MUHTEŞEM SAAT KULESİ” Scroll saw clock #scrollsaw #creativeart #woodworking #diy",
+        "kanal": "Wooden Wonders",
+        "sure": "2:51",
+        "saniye": 171,
+        "izlenme": 242,
+        "puan": 5.6
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "kil-hediye-etiketi": {
     "tarih": "2026-11-27T13:40:36.636Z",
@@ -8700,85 +8784,48 @@
     "tur": 2
   },
   "kus-banyosu": {
-    "tarih": "2026-11-27T13:40:37.065Z",
-    "sorgu": "kuş banyosu yapımı",
+    "tarih": "2026-11-29T04:27:44.048Z",
+    "sorgu": "beton kuş banyosu yapımı",
     "secim": 0,
-    "adaylar": [
-      {
-        "id": "Xu22S4jkySg",
-        "baslik": "Su Şişesi Kuş Banyosu Yapımı Muhabbet Kuşu Papağan",
-        "kanal": "ÜNAL VLOG",
-        "sure": "3:58",
-        "saniye": 238,
-        "izlenme": 4029377,
-        "puan": 19.4
-      },
-      {
-        "id": "pEDPOKsFgtg",
-        "baslik": "Kuş Banyosu Yapımı, Ahşap Tabaktan Duş Banyoluk Kuş havuzu Yapımı  Muhabbet kuşu Papağan",
-        "kanal": "EV KUŞLARI",
-        "sure": "8:56",
-        "saniye": 536,
-        "izlenme": 124871,
-        "puan": 18.1
-      },
-      {
-        "id": "MZPIweG1Qyc",
-        "baslik": "Muhabbet Kuşu Nasıl Yıkanır?| Muhabbet Kuşu Banyo Yaptırma",
-        "kanal": "EV KUŞLARI",
-        "sure": "5:18",
-        "saniye": 318,
-        "izlenme": 4689428,
-        "puan": 18
-      },
-      {
-        "id": "UfWgVzAsAbY",
-        "baslik": "Evcil Kuşlarımız İçin Pet Şişeden Banyoluk Yapımı!",
-        "kanal": "Maskeli Papağan",
-        "sure": "4:28",
-        "saniye": 268,
-        "izlenme": 9505,
-        "puan": 13.5
-      }
-    ],
+    "adaylar": [],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "kus-keki": {
-    "tarih": "2026-11-27T13:40:37.520Z",
-    "sorgu": "kuşlar için yağlı yem yapımı",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:44.535Z",
+    "sorgu": "kuş yemi topu yapımı",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "NN4zD7ENknc",
-        "baslik": "Muhabbet Kuşu Mama Tarifi Bu Mamayı Yemeyecek Kuş Yok - 2022",
-        "kanal": "Sefa Erdoğan",
-        "sure": "19:59",
-        "saniye": 1199,
-        "izlenme": 88701,
-        "puan": 16.4
+        "id": "OmyqcmB8WN0",
+        "baslik": "Rulodan Ballı Kuş Yemi Yapımı",
+        "kanal": "İzmir Özel Türk Koleji",
+        "sure": "3:57",
+        "saniye": 237,
+        "izlenme": 12491,
+        "puan": 17.1
       },
       {
-        "id": "_ZPOzG2Nq6o",
-        "baslik": "Yavrusu Olan Muhabbet Kuşuna Hangi Besinler Verilmeli",
+        "id": "PQ4qt6SdO1g",
+        "baslik": "Muhabbet Kuşu İçin Petshoptan Almanız Gereken Malzemeler",
         "kanal": "ÜNAL VLOG",
-        "sure": "8:31",
-        "saniye": 511,
-        "izlenme": 455516,
+        "sure": "7:23",
+        "saniye": 443,
+        "izlenme": 2161541,
         "puan": 15
       },
       {
-        "id": "-DBk0Zn5TAU",
-        "baslik": "KUŞLAR İÇİN MAMA YAPIMI (KANARYALAR  MUHABBET KUŞLARI İÇİN YUMURTA MAMASI) MAKING EGGFOOD FOR BIRDS",
-        "kanal": "Kanarya Evi",
-        "sure": "3:30",
-        "saniye": 210,
-        "izlenme": 35501,
-        "puan": 14.8
+        "id": "xZL2avoGMKs",
+        "baslik": "Sıradışı Fikir | Pet Şişeden Pratik Kuş Besleyici Yapımı",
+        "kanal": "Creative ideas",
+        "sure": "5:23",
+        "saniye": 323,
+        "izlenme": 37663,
+        "puan": 13.4
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "kedi-yatagi": {
     "tarih": "2026-11-25T17:04:24.131Z",
@@ -9081,12 +9128,12 @@
     "ilgisiz": false
   },
   "kedi-raflari": {
-    "tarih": "2026-11-27T13:40:38.899Z",
-    "sorgu": "kedi rafı yapımı duvar",
+    "tarih": "2026-11-29T04:27:44.958Z",
+    "sorgu": "kedi duvar rafı DIY",
     "secim": 0,
     "adaylar": [],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "kus-tunegi": {
     "tarih": "2026-11-25T17:04:28.638Z",
@@ -9230,22 +9277,58 @@
     "tur": 2
   },
   "kirpi-evi": {
-    "tarih": "2026-11-27T13:40:39.744Z",
-    "sorgu": "kirpi evi yapımı",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:45.328Z",
+    "sorgu": "hedgehog house DIY",
+    "secim": 2,
     "adaylar": [
       {
-        "id": "UJHsSieNHEs",
-        "baslik": "Dekoratif Kirpi Nasıl Yapılır",
-        "kanal": "İŞSİZLİKTEN",
-        "sure": "1:55",
-        "saniye": 115,
-        "izlenme": 752,
-        "puan": 8.3
+        "id": "cSJjDdW05io",
+        "baslik": "Looking after wildlife - How to make a Hedgehog House - David Domoney",
+        "kanal": "David Domoney",
+        "sure": "3:38",
+        "saniye": 218,
+        "izlenme": 79977,
+        "puan": 8.9
+      },
+      {
+        "id": "mNnbvPdVYRU",
+        "baslik": "How to make a hedgehog house",
+        "kanal": "Silverline Tools",
+        "sure": "4:59",
+        "saniye": 299,
+        "izlenme": 152178,
+        "puan": 8.8
+      },
+      {
+        "id": "5OfCyS21L84",
+        "baslik": "How to Build a HEDGEHOG HOUSE 🦔 | Wild at Home with KWT 🦋",
+        "kanal": "Kent Wildlife Trust",
+        "sure": "3:34",
+        "saniye": 214,
+        "izlenme": 10349,
+        "puan": 6.5
+      },
+      {
+        "id": "6_KfssfV1y0",
+        "baslik": "A simple guide to making your own hedgehog house #hedgehog #garden",
+        "kanal": "Today in the Garden",
+        "sure": "2:15",
+        "saniye": 135,
+        "izlenme": 8127,
+        "puan": 5.9
+      },
+      {
+        "id": "Zmhcr-eemr0",
+        "baslik": "How to build a hedgehog house | RSPB Nature on Your Doorstep",
+        "kanal": "RSPB",
+        "sure": "1:50",
+        "saniye": 110,
+        "izlenme": 59967,
+        "puan": 5.2
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "yemlik-kamerasi": {
     "tarih": "2026-11-27T13:40:40.174Z",
@@ -9620,12 +9703,40 @@
     "ilgisiz": false
   },
   "diorama-su": {
-    "tarih": "2026-11-27T13:40:42.094Z",
-    "sorgu": "maket su efekti reçine diorama",
-    "secim": 0,
-    "adaylar": [],
+    "tarih": "2026-11-29T04:27:45.745Z",
+    "sorgu": "diorama su yapımı",
+    "secim": 1,
+    "adaylar": [
+      {
+        "id": "3rqgGM3qx1U",
+        "baslik": "How I made this amazing blue mountain river diorama...and nearly messed it up completely!",
+        "kanal": "High Eye Workshop",
+        "sure": "28:00",
+        "saniye": 1680,
+        "izlenme": 985805,
+        "puan": 10.5
+      },
+      {
+        "id": "szUhuRfaNfI",
+        "baslik": "Alligator in Epoxy Resin | Diorama",
+        "kanal": "Boylei Hobby Time",
+        "sure": "12:07",
+        "saniye": 727,
+        "izlenme": 580357,
+        "puan": 10.1
+      },
+      {
+        "id": "I_E0ptrXg3I",
+        "baslik": "Diorama Kaya yapımı. Basit silikon kalıp yapımı.",
+        "kanal": "Bişeyler Yapalım",
+        "sure": "6:41",
+        "saniye": 401,
+        "izlenme": 4753,
+        "puan": 9
+      }
+    ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "isikli-diorama": {
     "tarih": "2026-11-25T17:04:38.104Z",
@@ -9839,12 +9950,49 @@
     "ilgisiz": false
   },
   "strafor-kale": {
-    "tarih": "2026-11-27T13:40:42.943Z",
-    "sorgu": "straforda taş duvar efekti",
+    "tarih": "2026-11-29T04:27:46.115Z",
+    "sorgu": "strafor kale yapımı",
     "secim": 0,
-    "adaylar": [],
-    "ilgisiz": false,
-    "tur": 2
+    "adaylar": [
+      {
+        "id": "6xl3C7suw2w",
+        "baslik": "Kale Plus Dekoratif Duvar Panelleri İnce Kesme Taş Serisi KT07-305 Nasıl Uygulanır ?",
+        "kanal": "KAREPLUS DEKORATİF DUVAR PANELLERİ",
+        "sure": "2:31",
+        "saniye": 151,
+        "izlenme": 250160,
+        "puan": 19.6
+      },
+      {
+        "id": "3ms6LMjbHgY",
+        "baslik": "Kale Şeklinde Saksı Yapımı & Plastik Şişe ve Strafor ile",
+        "kanal": "Hüseyin Güler",
+        "sure": "11:01",
+        "saniye": 661,
+        "izlenme": 804684,
+        "puan": 14.4
+      },
+      {
+        "id": "r-iT75rl3fE",
+        "baslik": "Strafor duvar kaplama  nasıl uygulanır",
+        "kanal": "Woodipol",
+        "sure": "1:57",
+        "saniye": 117,
+        "izlenme": 74772,
+        "puan": 9.8
+      },
+      {
+        "id": "V_PMqvEgTp0",
+        "baslik": "Strafor dan ortaçağ kalkanı yaptık!",
+        "kanal": "Atomik Kedi",
+        "sure": "10:40",
+        "saniye": 640,
+        "izlenme": 43,
+        "puan": 3
+      }
+    ],
+    "ilgisiz": true,
+    "tur": 3
   },
   "makrome-anahtarlik": {
     "tarih": "2026-11-25T17:04:41.232Z",
@@ -10372,9 +10520,9 @@
     "ilgisiz": false
   },
   "tel-tava-orgu": {
-    "tarih": "2026-11-27T13:40:43.349Z",
-    "sorgu": "tığ işi saksı askısı",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:46.464Z",
+    "sorgu": "makrome saksı askısı yapımı",
+    "secim": 3,
     "adaylar": [
       {
         "id": "scjidKE0d54",
@@ -10382,7 +10530,7 @@
         "kanal": "BuCu's Handmade",
         "sure": "11:01",
         "saniye": 661,
-        "izlenme": 1571,
+        "izlenme": 1574,
         "puan": 18.8
       },
       {
@@ -10391,39 +10539,39 @@
         "kanal": "EVDEKİ ÇİÇEKLERİM",
         "sure": "3:00",
         "saniye": 180,
-        "izlenme": 368189,
-        "puan": 18.8
-      },
-      {
-        "id": "TC2ZJPKNAIk",
-        "baslik": "Subtitled Tutorial❤ EASY CROCHET❤ MUHTEŞEM OLDU🎁Tığ işi Saksıda Çiçek Salkımları Yapımı❤Örgü Saksı",
-        "kanal": "birsepetyumakkcrochet",
-        "sure": "50:26",
-        "saniye": 3026,
-        "izlenme": 32145,
+        "izlenme": 368251,
         "puan": 18.3
       },
       {
-        "id": "lejSZSD7Z1o",
-        "baslik": "Making a gorgeous crocheted daisy motif✅️Tığ işi kolay örgü papatya çiçek yapılışı",
-        "kanal": "Cute Knitting",
-        "sure": "11:04",
-        "saniye": 664,
-        "izlenme": 630165,
-        "puan": 18.2
+        "id": "A3CaOqKik9A",
+        "baslik": "Makrome Asma Saksılık Yapımı",
+        "kanal": "Gülcan Volkan Duran",
+        "sure": "5:10",
+        "saniye": 310,
+        "izlenme": 204679,
+        "puan": 15
       },
       {
-        "id": "DJeFjn2Tsis",
-        "baslik": "Tığ İşi Örgü Ayçiçeği Bardak Altlığı Yapımı ~ amigurumi easy  crochet sunflower coasters örgü modeli",
-        "kanal": "Hobisever",
-        "sure": "21:49",
-        "saniye": 1309,
-        "izlenme": 133020,
-        "puan": 16.7
+        "id": "_qSgDHkP7fo",
+        "baslik": "BAHAR GELDİ 🪴EN KOLAY MAKROME SAKSILIK TARİFİ",
+        "kanal": "Gülcan Volkan Duran",
+        "sure": "9:10",
+        "saniye": 550,
+        "izlenme": 88807,
+        "puan": 14.9
+      },
+      {
+        "id": "UD2DOncR3X4",
+        "baslik": "Makrome Saksılık (Sarkıt) | Basit Kendin Yap Projeler",
+        "kanal": "Kreatif Atölye",
+        "sure": "3:17",
+        "saniye": 197,
+        "izlenme": 105494,
+        "puan": 13.5
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "makrome-duvar-rafi": {
     "tarih": "2026-11-26T09:08:32.376Z",
@@ -11007,12 +11155,40 @@
     "ilgisiz": false
   },
   "mum-vazosu": {
-    "tarih": "2026-11-27T13:40:45.639Z",
-    "sorgu": "kuru çiçekli mumluk",
-    "secim": 0,
-    "adaylar": [],
+    "tarih": "2026-11-29T04:27:46.856Z",
+    "sorgu": "kuru çiçekli mum yapımı",
+    "secim": 3,
+    "adaylar": [
+      {
+        "id": "Zl5K8pP2LY0",
+        "baslik": "Evde Kullanmadığınız Mumlar İle Yapılabilecek 4 Şahane Kendin Yap Fikri",
+        "kanal": "SULTANIN OYUNCAK ATÖLYESİ",
+        "sure": "10:19",
+        "saniye": 619,
+        "izlenme": 7586988,
+        "puan": 14.8
+      },
+      {
+        "id": "l_ZqXXxLoGM",
+        "baslik": "Soya Wax ve Jel İle Mum Yapımı | Dekoratif Mum Yapımı | İki Farklı Madde İle Mum Yapımı | #DIY #MUM",
+        "kanal": "Nutra Candle Hobi Atölyem",
+        "sure": "10:16",
+        "saniye": 616,
+        "izlenme": 14269,
+        "puan": 14.2
+      },
+      {
+        "id": "qTGDMfKHnbM",
+        "baslik": "Kurutulmuş Çiçeklerle Mum Süsleme / Candle Decoration With Dried Flowers",
+        "kanal": "ATÖLYE MUMYAP",
+        "sure": "2:09",
+        "saniye": 129,
+        "izlenme": 1637,
+        "puan": 9.8
+      }
+    ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "ahsap-yapboz": {
     "tarih": "2026-11-26T09:08:40.360Z",
@@ -11358,49 +11534,22 @@
     "ilgisiz": false
   },
   "cekme-ordek": {
-    "tarih": "2026-11-27T13:40:46.946Z",
-    "sorgu": "ahşap çekme oyuncak yapımı",
+    "tarih": "2026-11-29T04:27:47.233Z",
+    "sorgu": "ahşap çekme ördek oyuncak",
     "secim": 0,
     "adaylar": [
       {
-        "id": "ZfOyj_aFYCE",
-        "baslik": "hobi amaçlı başladım asıl işim oldu. Ahşap oyuncak atölyesi.",
-        "kanal": "Merih Caba",
-        "sure": "3:43",
-        "saniye": 223,
-        "izlenme": 29911,
-        "puan": 14.7
-      },
-      {
-        "id": "3sS9baotCIM",
-        "baslik": "Ahşap Oyuncak Sallanan At Nasıl Yapılır? How to make Wooden Rocking Horse",
-        "kanal": "Metin Menteşe",
-        "sure": "21:36",
-        "saniye": 1296,
-        "izlenme": 6301,
-        "puan": 13.2
-      },
-      {
-        "id": "n6SHhTqYu9o",
-        "baslik": "Ahşap oyuncakçı olmak | \"Herkes oyuncakta kendini bulur, kendi hayaliyle oynar\"",
-        "kanal": "+90",
-        "sure": "6:00",
-        "saniye": 360,
-        "izlenme": 35456,
-        "puan": 12.8
-      },
-      {
-        "id": "DACrDTzEoFY",
-        "baslik": "Emekli Tornacı ahşap oyuncak yapmaya başladı",
-        "kanal": "iskenderunorg TV",
-        "sure": "3:05",
-        "saniye": 185,
-        "izlenme": 4551,
-        "puan": 10.5
+        "id": "OuvY8Ov9BIk",
+        "baslik": "Ekolojik Oyuncaklar Yaparak Para Kazanıyor",
+        "kanal": "Aksu Haber",
+        "sure": "1:53",
+        "saniye": 113,
+        "izlenme": 97,
+        "puan": 1.5
       }
     ],
-    "ilgisiz": false,
-    "tur": 2
+    "ilgisiz": true,
+    "tur": 3
   },
   "kukla-tiyatrosu": {
     "tarih": "2026-11-26T09:08:45.420Z",
@@ -11508,8 +11657,8 @@
     "ilgisiz": false
   },
   "yapi-bloklari": {
-    "tarih": "2026-11-27T13:40:47.437Z",
-    "sorgu": "ahşap blok oyuncak yapımı",
+    "tarih": "2026-11-29T04:27:47.566Z",
+    "sorgu": "ahşap yapı blokları yapımı",
     "secim": 0,
     "adaylar": [
       {
@@ -11518,48 +11667,48 @@
         "kanal": "KAYHANCA",
         "sure": "15:57",
         "saniye": 957,
-        "izlenme": 8712,
+        "izlenme": 8728,
         "puan": 15.9
       },
       {
-        "id": "barE-S0BlUk",
-        "baslik": "AHŞAP BLOK | KURBAĞA YAPIMI #eğlenceliçocukvideosu #game #oyun #hashtag",
-        "kanal": "eymenediz kardesler",
-        "sure": "8:10",
-        "saniye": 490,
-        "izlenme": 628,
-        "puan": 14.7
+        "id": "YnhNafNOhMQ",
+        "baslik": "AHŞAP EV YAPIMI - DİY MİNİ LOG CABİN Ahşap ev yapımı serisi(3)",
+        "kanal": "Ramazan İşcen",
+        "sure": "9:39",
+        "saniye": 579,
+        "izlenme": 19641,
+        "puan": 15.9
       },
       {
-        "id": "9p9PVSKx1rM",
-        "baslik": "Ahşap bloklar ile oynadım ahşap oyuncak #2",
-        "kanal": "Usta oyuncu",
-        "sure": "6:47",
-        "saniye": 407,
-        "izlenme": 664,
+        "id": "eimu6hnHHS4",
+        "baslik": "Kapla Blokları  ile Ev Yapımı | Building a House with Kapla Blocks",
+        "kanal": "İndi Oyuncak",
+        "sure": "4:59",
+        "saniye": 299,
+        "izlenme": 43139,
+        "puan": 15.5
+      },
+      {
+        "id": "8lb21ptxRxw",
+        "baslik": "RENKLİ AHŞAP BLOKLARI AÇTIM | SALYANGOZ, KAPLUMBAĞA ÇİCEK YAPTIM",
+        "kanal": "Kağıtların Dünyası (Radicatus Arbour)",
+        "sure": "6:23",
+        "saniye": 383,
+        "izlenme": 63,
         "puan": 13.2
       },
       {
-        "id": "RH97eAxVrsI",
-        "baslik": "100 parça Renkli Ahşap Blok Kutusunu açtık. Şekillerine göre ayırdık. Eğitici zeka çocuk oyunu.",
-        "kanal": "Atlas'ın Günlüğü",
-        "sure": "5:14",
-        "saniye": 314,
-        "izlenme": 3073,
-        "puan": 11.7
-      },
-      {
-        "id": "kkzfpKQJD3c",
-        "baslik": "Hape - 101 Parça Ahşap Blok Seti - Oyuncaksitesi.com",
-        "kanal": "Oyuncak Sitesi",
-        "sure": "1:31",
-        "saniye": 91,
-        "izlenme": 184,
-        "puan": 9.9
+        "id": "XxFxPuA1xhU",
+        "baslik": "Ahşap oyuncaklar - tutitu oyuncaklar | tahta oyuncaklar / ahşap oyuncaklar",
+        "kanal": "Bıcık Tv",
+        "sure": "2:20",
+        "saniye": 140,
+        "izlenme": 20598,
+        "puan": 8
       }
     ],
-    "ilgisiz": false,
-    "tur": 2
+    "ilgisiz": true,
+    "tur": 3
   },
   "bez-bebek": {
     "tarih": "2026-11-27T13:40:47.906Z",
@@ -11651,40 +11800,58 @@
     "ilgisiz": false
   },
   "pirografi-kasik": {
-    "tarih": "2026-11-27T13:40:48.333Z",
-    "sorgu": "ahşap kaşık yakma",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:47.963Z",
+    "sorgu": "pyrography wooden spoon",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "uKi_2PnJASY",
-        "baslik": "İki Taraflı Ahşap Tatlı Kaşığı Yapımı / Making Wooden Dessert Spoon (Yakma Kalemi Olmadan Yakma)",
-        "kanal": "Aile Atölyesi",
-        "sure": "10:43",
-        "saniye": 643,
-        "izlenme": 326,
-        "puan": 14.3
+        "id": "rLLl-04NPA4",
+        "baslik": "Woodburning Spoon Project with Tips and Tricks from HumblyCreative",
+        "kanal": "HumblyCreative",
+        "sure": "4:08",
+        "saniye": 248,
+        "izlenme": 14909,
+        "puan": 7.8
       },
       {
-        "id": "czXqYTVMGGU",
-        "baslik": "Kamp Ortamında Geleneksel Yöntemlerle Kaşık Yapımı / Spoon Carving  / Cemil Akdoğan",
-        "kanal": "Sercan Samancı",
-        "sure": "10:29",
-        "saniye": 629,
-        "izlenme": 832,
-        "puan": 8.9
+        "id": "zzHIstAo9cE",
+        "baslik": "DIY Wood Burned Spoons - Easy Kitchen Spoons Craft Tutorial",
+        "kanal": "Lisa Faye Today",
+        "sure": "8:04",
+        "saniye": 484,
+        "izlenme": 6184,
+        "puan": 6.7
       },
       {
-        "id": "EMcTAY0FQwM",
-        "baslik": "TAHTA KAŞIK 08 08 2015",
-        "kanal": "Altaş Tv",
-        "sure": "37:21",
-        "saniye": 2241,
-        "izlenme": 133,
-        "puan": 5.2
+        "id": "-h4cnHqg-fA",
+        "baslik": "Pyrography project 20",
+        "kanal": "Richy Coelho",
+        "sure": "3:26",
+        "saniye": 206,
+        "izlenme": 3561,
+        "puan": 4.8
+      },
+      {
+        "id": "d8DCeXxyUcg",
+        "baslik": "Tree of Life burned on a spoon",
+        "kanal": "Rhinestone_Susanne 💎",
+        "sure": "1:30",
+        "saniye": 90,
+        "izlenme": 1187,
+        "puan": 4.6
+      },
+      {
+        "id": "0xBDfdHKee0",
+        "baslik": "DIY Wood Burned Spoons",
+        "kanal": "Factory Direct Craft",
+        "sure": "5:11",
+        "saniye": 311,
+        "izlenme": 6007,
+        "puan": 4.2
       }
     ],
     "ilgisiz": false,
-    "tur": 2
+    "tur": 3
   },
   "pirografi-kesme-tahtasi": {
     "tarih": "2026-11-27T13:40:48.988Z",
@@ -11909,49 +12076,31 @@
     "ilgisiz": false
   },
   "pirografi-kalemlik": {
-    "tarih": "2026-11-27T13:40:50.348Z",
-    "sorgu": "ahşap yakma kalemlik",
+    "tarih": "2026-11-29T04:27:48.308Z",
+    "sorgu": "pirografi kalemlik",
     "secim": 0,
     "adaylar": [
-      {
-        "id": "WA0nmAp2HkI",
-        "baslik": "Ahşap Kalemlik // wooden pen Holder",
-        "kanal": "Yakup Kılınçarslan",
-        "sure": "9:47",
-        "saniye": 587,
-        "izlenme": 2206,
-        "puan": 12.5
-      },
-      {
-        "id": "EdXmRyW_m8w",
-        "baslik": "How to make pencil holder from wooden sticks. Ahşap karıştırıcıdan kalemlik yapımı.",
-        "kanal": "Kılınç Tasarım  Atölyesi",
-        "sure": "3:07",
-        "saniye": 187,
-        "izlenme": 7942,
-        "puan": 10.8
-      },
       {
         "id": "zRdO5FKOPEA",
         "baslik": "Sıfır (0) Tl'ye Ahşap Yakma Kalemi Yapımı (el yapımı)",
         "kanal": "Bilgi inc.",
         "sure": "5:18",
         "saniye": 318,
-        "izlenme": 4483,
-        "puan": 10.5
+        "izlenme": 4484,
+        "puan": 9
       },
       {
-        "id": "P9QJqeLTE1g",
-        "baslik": "Ahşap Kalemlik Yapımı Wood Pencil Holder",
-        "kanal": "Bilal SÜRÜCÜ",
-        "sure": "33:03",
-        "saniye": 1983,
-        "izlenme": 1022,
-        "puan": 6
+        "id": "qQdybl7wWGY",
+        "baslik": "KALEMLİK AHŞAP MAKET YAPIMI",
+        "kanal": "joyoyuncak",
+        "sure": "2:19",
+        "saniye": 139,
+        "izlenme": 150,
+        "puan": 6.8
       }
     ],
-    "ilgisiz": false,
-    "tur": 2
+    "ilgisiz": true,
+    "tur": 3
   },
   "akrilik-tuval-manzara": {
     "tarih": "2026-11-26T09:08:51.555Z",
@@ -12207,39 +12356,49 @@
     "ilgisiz": false
   },
   "pirografi-isimlik": {
-    "tarih": "2026-11-26T09:08:55.406Z",
-    "sorgu": "Pirografi Masa İsimliği nasıl yapılır",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:48.654Z",
+    "sorgu": "ahşap yakma isimlik",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "jp87a3SfuSY",
-        "baslik": "Kaligrafi ve Yakma  Çalışması - Abdurrahman Cesaret - Brandmalerei Kalligraphie - wood burning",
-        "kanal": "Abdurrahman Cesaret",
-        "sure": "12:29",
-        "saniye": 749,
-        "izlenme": 13654,
-        "puan": 9.2
+        "id": "8wMf_lBQ7PY",
+        "baslik": "Ahşap Masaüstü İsimlik Yapımı | Handmade Desktop Name Plate by Wooden | DIY | #evdekal #stayathome",
+        "kanal": "Ahşap Sanatı",
+        "sure": "12:15",
+        "saniye": 735,
+        "izlenme": 3339,
+        "puan": 15.3
       },
       {
-        "id": "XxwFdcgAb8k",
-        "baslik": "Wood burning pen / Ahşap yakma kalemi nasıl yapılır - Compact Tasarım",
-        "kanal": "Design&Restoration Workshop",
-        "sure": "3:34",
-        "saniye": 214,
-        "izlenme": 91174,
-        "puan": 8.9
+        "id": "GhvBnylwxfo",
+        "baslik": "Masa Üstü İsimlik",
+        "kanal": "Ömer Türkel",
+        "sure": "8:14",
+        "saniye": 494,
+        "izlenme": 1490,
+        "puan": 11.3
       },
       {
-        "id": "7WQnlbGQqJI",
-        "baslik": "AHŞAP YAKMA | İnstagram sayfamdaki ahşap yakma ürünlerim | Pyrography | Wood burning",
-        "kanal": "Ahşap uğraşlar",
-        "sure": "1:31",
-        "saniye": 91,
-        "izlenme": 1290,
-        "puan": 6.2
+        "id": "uG_HCCMcrtA",
+        "baslik": "ATV KANALI MÜGE ANLI İLE TATLI SERT PROGRAMI AHŞAP GEÇMELİ İSİMLİK YAZISI HAZIRLIKLARI BAŞLADI",
+        "kanal": "Ahmet Halis ULUSAL",
+        "sure": "4:56",
+        "saniye": 296,
+        "izlenme": 503,
+        "puan": 9.6
+      },
+      {
+        "id": "U10VRwCFwEk",
+        "baslik": "Ahşap isimlik (wooden name tag)",
+        "kanal": "Tekin Ahşap",
+        "sure": "9:37",
+        "saniye": 577,
+        "izlenme": 688,
+        "puan": 8.8
       }
     ],
-    "ilgisiz": true
+    "ilgisiz": false,
+    "tur": 3
   },
   "rc-tekne": {
     "tarih": "2026-11-26T09:08:55.852Z",
@@ -12443,74 +12602,112 @@
     "ilgisiz": false
   },
   "pervane-dengeleme": {
-    "tarih": "2026-11-26T09:08:58.525Z",
-    "sorgu": "Pervane Dengeleme nasıl yapılır",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:49.002Z",
+    "sorgu": "drone pervane balans",
+    "secim": 3,
     "adaylar": [
       {
-        "id": "DBSmjhA2b6U",
-        "baslik": "Rotoru dengeleme işlemi. Fan, öğütücü ve millerin dengelemesi. kırıcının titreşimi nasıl giderilir.",
-        "kanal": "Vibromera OU",
-        "sure": "5:02",
-        "saniye": 302,
-        "izlenme": 39702,
-        "puan": 14.9
+        "id": "YWpG2mfwA04",
+        "baslik": "#Part-4 HexaCopter Dji F550 Yapımı - Pervane Balans Ayarı",
+        "kanal": "Kerem Başaran",
+        "sure": "5:14",
+        "saniye": 314,
+        "izlenme": 1419,
+        "puan": 12.7
       },
       {
-        "id": "uZB0Hv2cJGc",
-        "baslik": "TAVAN VANTİLATÖRÜ MONTAJI VE  BALANS AYARI NASIL YAPILIR. HOW TO INSTALL AND BALANCE A CEILING FAN ✅",
-        "kanal": "KIZ BABASI",
-        "sure": "21:27",
-        "saniye": 1287,
-        "izlenme": 89543,
-        "puan": 9.9
+        "id": "erRmIPodwEI",
+        "baslik": "Yerli Pervane Balans Aleti (fiyat / performans) ve bir küçük düzeltme (İnceleme / Geliştirme)",
+        "kanal": "Drone Hava Sahası",
+        "sure": "6:51",
+        "saniye": 411,
+        "izlenme": 1811,
+        "puan": 11.9
       },
       {
-        "id": "XV-tgc82klk",
-        "baslik": "✈ Aerodinamik Dengeleme #02: Inset Hinge, Horn Balance, Internal Balance, CG Ayarlaması Yöntemleri",
-        "kanal": "Uçmak İstiyorum",
-        "sure": "11:04",
-        "saniye": 664,
-        "izlenme": 368,
-        "puan": 7.4
+        "id": "0Y386KIcV-Q",
+        "baslik": "(Temel Bilgiler)Pervane Balansı Nedir & Nasıl Yapılır?",
+        "kanal": "Drone Hava Sahası",
+        "sure": "8:23",
+        "saniye": 503,
+        "izlenme": 4726,
+        "puan": 11.5
+      },
+      {
+        "id": "5Jwc5OTNd0c",
+        "baslik": "Dron Pervane - Drone Propeller - Propeller Balancing  - Pervane Balanslama - Propeller Guide",
+        "kanal": "Havas Robotic",
+        "sure": "30:13",
+        "saniye": 1813,
+        "izlenme": 7660,
+        "puan": 8.3
+      },
+      {
+        "id": "K0wV-rZMwL4",
+        "baslik": "DRON KALİBRASYONU NASIL YAPILIR UFO COPTER DRONE CALİBRATİON",
+        "kanal": "Böyleken Böyle",
+        "sure": "2:40",
+        "saniye": 160,
+        "izlenme": 13763,
+        "puan": 7.7
       }
     ],
-    "ilgisiz": false
+    "ilgisiz": false,
+    "tur": 3
   },
   "paletli-robot": {
-    "tarih": "2026-11-26T09:08:58.988Z",
-    "sorgu": "Paletli Keşif Robotu nasıl yapılır",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:49.284Z",
+    "sorgu": "arduino paletli robot",
+    "secim": 2,
     "adaylar": [
       {
-        "id": "Zdl2uccWde4",
-        "baslik": "YTU Olasılıksal Robotik Grubu - Paletli Robot Mobility ve Haritalama",
-        "kanal": "YTU BM Robotics",
-        "sure": "8:36",
-        "saniye": 516,
-        "izlenme": 619,
+        "id": "Q5XSEqFxHNU",
+        "baslik": "Paletli Robot Araç Projesi. Uzaktan kumandalı.Lipo Pilli",
+        "kanal": "Emre Coşkun",
+        "sure": "9:26",
+        "saniye": 566,
+        "izlenme": 1057,
+        "puan": 15.5
+      },
+      {
+        "id": "P6ZVa3NUBVQ",
+        "baslik": "BilimKomedi - arduino Robot Tank Palet Montaj Tanıtım 3",
+        "kanal": "bilimkomedi",
+        "sure": "7:17",
+        "saniye": 437,
+        "izlenme": 14263,
         "puan": 14.7
       },
       {
-        "id": "100yiJL6AK8",
-        "baslik": "TAM OTONOM YER ARACI İÇİN DEV PALETLİ PLATFORM YAPIMI",
-        "kanal": "Teknik Atölye",
-        "sure": "10:17",
-        "saniye": 617,
-        "izlenme": 7644,
-        "puan": 13.8
+        "id": "ajCvhi9bQEI",
+        "baslik": "Genç Tesla İle Robot Yaptık! (Arduino Bluetooth Kontrollü Araba)",
+        "kanal": "Robotistan",
+        "sure": "19:04",
+        "saniye": 1144,
+        "izlenme": 211290,
+        "puan": 14.5
       },
       {
-        "id": "jeFl4y_LZn4",
-        "baslik": "SES KONTROLLÜ KEŞİF ROBOTU ROSİE",
-        "kanal": "Teknik Atölye",
-        "sure": "11:14",
-        "saniye": 674,
-        "izlenme": 18694,
-        "puan": 12.9
+        "id": "Ec6qhPEgXKg",
+        "baslik": "Arduino Robot Nasıl Yapılır",
+        "kanal": "YKM Teknoloji",
+        "sure": "20:05",
+        "saniye": 1205,
+        "izlenme": 417,
+        "puan": 11.4
+      },
+      {
+        "id": "Sk7_k7-kXII",
+        "baslik": "arduino TANK ı arazide test ettim",
+        "kanal": "ibrahim şeker",
+        "sure": "1:45",
+        "saniye": 105,
+        "izlenme": 1403,
+        "puan": 3.2
       }
     ],
-    "ilgisiz": false
+    "ilgisiz": false,
+    "tur": 3
   },
   "cizgi-izleyen": {
     "tarih": "2026-11-26T09:08:59.400Z",
@@ -12722,11 +12919,58 @@
     "ilgisiz": false
   },
   "rc-rampa": {
-    "tarih": "2026-11-26T09:09:02.656Z",
-    "sorgu": "RC Araba Atlama Rampası nasıl yapılır",
-    "secim": 0,
-    "adaylar": [],
-    "ilgisiz": false
+    "tarih": "2026-11-29T04:27:49.656Z",
+    "sorgu": "rc car ramp DIY",
+    "secim": 3,
+    "adaylar": [
+      {
+        "id": "SnyqYnSc84o",
+        "baslik": "How to BUILD RC CAR RAMPS - We put them to the test!! Ultimate launch platforms!",
+        "kanal": "Derby City RC",
+        "sure": "6:26",
+        "saniye": 386,
+        "izlenme": 80915,
+        "puan": 9.4
+      },
+      {
+        "id": "3PCSujtLQSM",
+        "baslik": "HOW TO BUILD a Homemade JUMP RAMP w/ Perfect Launch!!! // Building DIY RC Car JUMPS Tutorial",
+        "kanal": "EXOcontralto",
+        "sure": "15:57",
+        "saniye": 957,
+        "izlenme": 134275,
+        "puan": 9.2
+      },
+      {
+        "id": "piFoMZMXbSo",
+        "baslik": "DIY RC Car Ramp anyone can build!",
+        "kanal": "Maker Break",
+        "sure": "3:28",
+        "saniye": 208,
+        "izlenme": 40508,
+        "puan": 7.4
+      },
+      {
+        "id": "mNrLZ2joMhA",
+        "baslik": "The STRONGEST RC Cardboard Ramp! In Depth How To Build",
+        "kanal": "Man with RC",
+        "sure": "22:16",
+        "saniye": 1336,
+        "izlenme": 1125,
+        "puan": 5.6
+      },
+      {
+        "id": "KSQdvS1M0AI",
+        "baslik": "RC Jump Ramp under $45 step by step build",
+        "kanal": "MileHighSpeedRC",
+        "sure": "11:38",
+        "saniye": 698,
+        "izlenme": 83587,
+        "puan": 4.9
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
   },
   "servo-test": {
     "tarih": "2026-11-26T09:09:03.085Z",
@@ -13236,11 +13480,58 @@
     "ilgisiz": false
   },
   "taki-sandigi": {
-    "tarih": "2026-11-27T07:21:11.983Z",
-    "sorgu": "Takı Düzenleyici Pano nasıl yapılır",
-    "secim": 0,
-    "adaylar": [],
-    "ilgisiz": false
+    "tarih": "2026-11-29T04:27:50.119Z",
+    "sorgu": "ahşap takı kutusu yapımı",
+    "secim": 2,
+    "adaylar": [
+      {
+        "id": "v56wsrKOLFg",
+        "baslik": "AHŞAP BOYAMA TAKI KUTUSU(DIY)",
+        "kanal": "ZEYNEP İN TASARIMLARI DEKORASYON",
+        "sure": "4:23",
+        "saniye": 263,
+        "izlenme": 1264,
+        "puan": 12.2
+      },
+      {
+        "id": "--X7ortV8oE",
+        "baslik": "Ahşap Kutu yapımı — jewelry Box",
+        "kanal": "Tr Woodworker",
+        "sure": "5:06",
+        "saniye": 306,
+        "izlenme": 35041,
+        "puan": 11.8
+      },
+      {
+        "id": "uPjTuo8hzCM",
+        "baslik": "Wooden Jewelry Box diy // Takı Kutusu Yapımı // Hand Cut Dovetail joints // DIY Woodworking Projects",
+        "kanal": "Ufuk Kablan",
+        "sure": "15:41",
+        "saniye": 941,
+        "izlenme": 1199,
+        "puan": 11.6
+      },
+      {
+        "id": "qmcHhNd98e8",
+        "baslik": "AHŞAP TAKI KUTUSU YAPIMI",
+        "kanal": "Ezrik Atölye",
+        "sure": "11:47",
+        "saniye": 707,
+        "izlenme": 1075,
+        "puan": 11
+      },
+      {
+        "id": "Oxk1Gr6_DwM",
+        "baslik": "AHŞAP TAKI KUTUSU",
+        "kanal": "Ahşap Dünyası Mustafa Bağcı",
+        "sure": "7:43",
+        "saniye": 463,
+        "izlenme": 3359,
+        "puan": 9.8
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
   },
   "taki-dijital-boyama": {
     "tarih": "2026-11-27T07:21:12.400Z",
@@ -13278,53 +13569,121 @@
     "ilgisiz": false
   },
   "taki-kristal-sarma": {
-    "tarih": "2026-11-27T07:21:13.162Z",
-    "sorgu": "Kristal Uçlu Makrome Kolye nasıl yapılır",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:50.511Z",
+    "sorgu": "makrome kristal kolye",
+    "secim": 2,
     "adaylar": [
       {
-        "id": "mC0jh2rh6lw",
-        "baslik": "Yeni başlayanlar için bit ve bit kapama nasıl kullanılır ve kolye nasıl yapılır ?",
-        "kanal": "Ceren Yakupoğlu",
-        "sure": "7:16",
-        "saniye": 436,
-        "izlenme": 66718,
-        "puan": 15.2
-      },
-      {
-        "id": "BC-9GUG4gWw",
-        "baslik": "Kristal kelebek küpe ve kolye yapımı. Crystal butterfly earrings and necklace pendant making. 🦋",
-        "kanal": "Aurora Takı Tasarım",
-        "sure": "13:57",
-        "saniye": 837,
-        "izlenme": 1099,
-        "puan": 14.1
-      },
-      {
-        "id": "cpra4I-YC00",
-        "baslik": "Kristal Boncuklu Kolye Yapımı 2 | KENDİN YAP | Easy and Elegant Necklace Making diy",
+        "id": "q2HEi3i5Qro",
+        "baslik": "Yaprak Görünümlü Kristal Kolye + Bileklik Yapımı | KENDİN YAP | Crystal Bracelet | Takı Tasarım DIY",
         "kanal": "Feyza’yla Kendin Yap",
-        "sure": "11:06",
-        "saniye": 666,
-        "izlenme": 69148,
-        "puan": 13.8
+        "sure": "14:50",
+        "saniye": 890,
+        "izlenme": 55727,
+        "puan": 17.1
+      },
+      {
+        "id": "UKf9b37KKaw",
+        "baslik": "Interchangeable Macrame Crystal Necklace (DIY Tutorial)",
+        "kanal": "Marching North",
+        "sure": "10:10",
+        "saniye": 610,
+        "izlenme": 480783,
+        "puan": 10.5
+      },
+      {
+        "id": "tHMEkfdnvgM",
+        "baslik": "Cabochon macrame wrap | Tutorial",
+        "kanal": "SmeRuci",
+        "sure": "5:37",
+        "saniye": 337,
+        "izlenme": 276301,
+        "puan": 9.7
+      },
+      {
+        "id": "mt_aDFGBzJo",
+        "baslik": "【Macrame Necklace Tutorial】 Let’s Wrap Your Favorite Stone | How To Make A Macrame Necklace",
+        "kanal": "DIY Macrame Jewelry",
+        "sure": "18:32",
+        "saniye": 1112,
+        "izlenme": 445514,
+        "puan": 8.5
+      },
+      {
+        "id": "mWGwVBcAG_Q",
+        "baslik": "Aesthetic macrame crystal pendant with hole | macrame necklace tutorial",
+        "kanal": "Crystals Macrame",
+        "sure": "23:43",
+        "saniye": 1423,
+        "izlenme": 3289,
+        "puan": 5.8
       }
     ],
-    "ilgisiz": false
+    "ilgisiz": false,
+    "tur": 3
   },
   "sise-bahcesi": {
-    "tarih": "2026-11-27T07:21:13.617Z",
-    "sorgu": "Dar Ağızlı Şişe Bahçesi nasıl yapılır",
-    "secim": 0,
-    "adaylar": [],
-    "ilgisiz": false
+    "tarih": "2026-11-29T04:27:50.927Z",
+    "sorgu": "bottle garden terrarium",
+    "secim": 1,
+    "adaylar": [
+      {
+        "id": "7Lg4tzkHgVo",
+        "baslik": "Making a Bottle Terrarium + Closed Terrarium Basics",
+        "kanal": "SerpaDesign",
+        "sure": "9:01",
+        "saniye": 541,
+        "izlenme": 3620702,
+        "puan": 11.3
+      },
+      {
+        "id": "olUdYiQOAnM",
+        "baslik": "Giant Terrarium 2,105 Days Later - An Amazing Story",
+        "kanal": "SerpaDesign",
+        "sure": "10:18",
+        "saniye": 618,
+        "izlenme": 1092253,
+        "puan": 8.6
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
   },
   "cam-fanus": {
-    "tarih": "2026-11-27T07:21:13.981Z",
-    "sorgu": "Cam Fanus Altında Yosun Bahçesi nasıl yapılır",
-    "secim": 0,
-    "adaylar": [],
-    "ilgisiz": false
+    "tarih": "2026-11-29T04:27:51.241Z",
+    "sorgu": "fanus yosun teraryum",
+    "secim": 1,
+    "adaylar": [
+      {
+        "id": "mmcWBLkEIVE",
+        "baslik": "Fanus'ta Teraryum Yapımı - Düşük Maliyetli ve Basit",
+        "kanal": "Sürüngen Dostları",
+        "sure": "8:08",
+        "saniye": 488,
+        "izlenme": 12484,
+        "puan": 12.1
+      },
+      {
+        "id": "rI5AvqwJbto",
+        "baslik": "10$ vs 1.000$ Teraryum Ekosistemi!",
+        "kanal": "TerraYeşil Türkçe",
+        "sure": "14:00",
+        "saniye": 840,
+        "izlenme": 169052,
+        "puan": 9.3
+      },
+      {
+        "id": "3_V58I9lVkw",
+        "baslik": "evde sıfır maliyetli mini kapalı sistem teraryum kurulumu 👍",
+        "kanal": "EVCİL DOST",
+        "sure": "10:45",
+        "saniye": 645,
+        "izlenme": 344,
+        "puan": 5.8
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
   },
   "geometrik-terraryum": {
     "tarih": "2026-11-27T07:21:14.403Z",
@@ -13362,9 +13721,9 @@
     "ilgisiz": false
   },
   "etcil-terraryum": {
-    "tarih": "2026-11-27T07:21:14.862Z",
-    "sorgu": "Etçil Bitki Terraryumu nasıl yapılır",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:51.688Z",
+    "sorgu": "etobur bitki teraryum",
+    "secim": 3,
     "adaylar": [
       {
         "id": "EcW0SOU7EME",
@@ -13373,7 +13732,7 @@
         "sure": "6:29",
         "saniye": 389,
         "izlenme": 1536,
-        "puan": 11.8
+        "puan": 11.3
       },
       {
         "id": "0L3gamzvkCI",
@@ -13381,8 +13740,17 @@
         "kanal": "Sürüngen Dostları",
         "sure": "8:52",
         "saniye": 532,
-        "izlenme": 2383,
-        "puan": 11.6
+        "izlenme": 2384,
+        "puan": 11.1
+      },
+      {
+        "id": "jurDRQ97a7E",
+        "baslik": "Etobur Bitkiler ile Iwagumi Stili Teraryum Kurulumu",
+        "kanal": "Sürüngen Dostları",
+        "sure": "12:51",
+        "saniye": 771,
+        "izlenme": 4561,
+        "puan": 10.5
       },
       {
         "id": "F8lnOF83qNc",
@@ -13391,110 +13759,254 @@
         "sure": "4:59",
         "saniye": 299,
         "izlenme": 4250,
-        "puan": 10.9
+        "puan": 10.4
       }
     ],
-    "ilgisiz": false
+    "ilgisiz": false,
+    "tur": 3
   },
   "col-terraryum": {
-    "tarih": "2026-11-27T07:21:15.402Z",
-    "sorgu": "Katmanlı Çöl Terraryumu nasıl yapılır",
-    "secim": 0,
+    "tarih": "2026-11-29T04:27:52.017Z",
+    "sorgu": "kaktüs teraryum renkli kum",
+    "secim": 1,
     "adaylar": [
+      {
+        "id": "TyiQ2_iMoak",
+        "baslik": "Layered Cactus Planter| Layered Sand Planter |Terrarium |DIY|",
+        "kanal": "Craft Lead",
+        "sure": "4:01",
+        "saniye": 241,
+        "izlenme": 857,
+        "puan": 4.9
+      },
+      {
+        "id": "QyozPa-LtOs",
+        "baslik": "Layered Cactus Planter| Layered Sand Planter |Terrarium |DIY|",
+        "kanal": "Craft Lead",
+        "sure": "5:01",
+        "saniye": 301,
+        "izlenme": 921,
+        "puan": 2.4
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
+  },
+  "led-terraryum": {
+    "tarih": "2026-11-29T04:27:52.379Z",
+    "sorgu": "ışıklı teraryum yapımı",
+    "secim": 1,
+    "adaylar": [
+      {
+        "id": "rIEpQSdyvx8",
+        "baslik": "TERARYUM Nasıl Yapılır? - Kendin Yap Minyatür Bahçe - DIY Terrarium",
+        "kanal": "Marifetli İşler",
+        "sure": "10:04",
+        "saniye": 604,
+        "izlenme": 379638,
+        "puan": 11.9
+      },
+      {
+        "id": "OhUC66RnEt4",
+        "baslik": "Teraryum Nasıl Yapılır | Canlı Teraryum",
+        "kanal": "Bitki Mühendisi",
+        "sure": "8:21",
+        "saniye": 501,
+        "izlenme": 32524,
+        "puan": 11.8
+      },
+      {
+        "id": "psZ37E25-qM",
+        "baslik": "Ucuz mu ucuz Teraryum! Tarantulaların Yeni Evleri.",
+        "kanal": "Karınca Çiftliğim",
+        "sure": "20:52",
+        "saniye": 1252,
+        "izlenme": 502609,
+        "puan": 11.6
+      },
+      {
+        "id": "dZJcHzBK-5I",
+        "baslik": "Evde teraryum nasıl yapılır, minyatür bahçe yapımı | DIY terrarium",
+        "kanal": "Simay Asu Aksu",
+        "sure": "11:25",
+        "saniye": 685,
+        "izlenme": 47529,
+        "puan": 8.5
+      },
+      {
+        "id": "QyflNSunAIo",
+        "baslik": "Teraryum Nasıl yapılır? Teraryum yapılışı",
+        "kanal": "Hüseyin ERGİN",
+        "sure": "5:50",
+        "saniye": 350,
+        "izlenme": 1184,
+        "puan": 6.6
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
+  },
+  "duvar-terraryumu": {
+    "tarih": "2026-11-29T04:27:52.817Z",
+    "sorgu": "vertical wall terrarium DIY",
+    "secim": 2,
+    "adaylar": [
+      {
+        "id": "uv-LmNPrQYs",
+        "baslik": "How to make a moss wall ecosystem (In depth closed terrarium tutorial)",
+        "kanal": "The Urban Nemophilist",
+        "sure": "6:33",
+        "saniye": 393,
+        "izlenme": 136089,
+        "puan": 9.7
+      },
+      {
+        "id": "DJuPRFNz30Q",
+        "baslik": "DIY Living Wall Moss Terrarium",
+        "kanal": "SerpaDesign",
+        "sure": "10:38",
+        "saniye": 638,
+        "izlenme": 475641,
+        "puan": 9.5
+      },
+      {
+        "id": "vt72Yho1nyQ",
+        "baslik": "Easy DIY Self-Watering Micro Living Plant Wall",
+        "kanal": "SerpaDesign",
+        "sure": "8:15",
+        "saniye": 495,
+        "izlenme": 192956,
+        "puan": 9.4
+      },
+      {
+        "id": "tLyAkciDi90",
+        "baslik": "Easy IKEA Jungle Box (DIY Greenhouse)",
+        "kanal": "SerpaDesign",
+        "sure": "8:13",
+        "saniye": 493,
+        "izlenme": 1864504,
+        "puan": 8.9
+      },
+      {
+        "id": "xgR9jGlJbdo",
+        "baslik": "Moss Wall Terrarium: A Simple Beginner’s Guide",
+        "kanal": "Terrarium Designs",
+        "sure": "5:04",
+        "saniye": 304,
+        "izlenme": 51803,
+        "puan": 7.6
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
+  },
+  "wardian-kutusu": {
+    "tarih": "2026-11-29T04:27:53.129Z",
+    "sorgu": "wardian case DIY",
+    "secim": 2,
+    "adaylar": [
+      {
+        "id": "OtiMpQIASIQ",
+        "baslik": "The Wardian Case: Unboxing the history of plant transportation | Dig Deeper Episode 9 | Kew",
+        "kanal": "Royal Botanic Gardens, Kew",
+        "sure": "10:03",
+        "saniye": 603,
+        "izlenme": 3700,
+        "puan": 10.4
+      },
+      {
+        "id": "QlqiqqC3swo",
+        "baslik": "Planting in a Wardian Case",
+        "kanal": "Knot Dude",
+        "sure": "6:52",
+        "saniye": 412,
+        "izlenme": 9269,
+        "puan": 9.5
+      },
+      {
+        "id": "tLyAkciDi90",
+        "baslik": "Easy IKEA Jungle Box (DIY Greenhouse)",
+        "kanal": "SerpaDesign",
+        "sure": "8:13",
+        "saniye": 493,
+        "izlenme": 1864504,
+        "puan": 9.4
+      },
+      {
+        "id": "aYIJzRxk1Yk",
+        "baslik": "Restoring My Grandma's Wardian Case 🌿👵🌼// Northlawn Flower Farm",
+        "kanal": "Northlawn Flower Farm and Gardens",
+        "sure": "13:15",
+        "saniye": 795,
+        "izlenme": 11038,
+        "puan": 8.1
+      },
+      {
+        "id": "nQmwnYXx2VM",
+        "baslik": "Easy DIY Aquarium to Mini Greenhouse Conversion",
+        "kanal": "SerpaDesign",
+        "sure": "11:09",
+        "saniye": 669,
+        "izlenme": 94112,
+        "puan": 7
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
+  },
+  "akvaryumdan-terraryum": {
+    "tarih": "2026-11-29T04:27:53.574Z",
+    "sorgu": "eski akvaryumdan teraryum",
+    "secim": 2,
+    "adaylar": [
+      {
+        "id": "ya6HP2lIMr0",
+        "baslik": "Terk Edilmiş Bir Akvaryumu Dönüştürmek (balıklar dahil)",
+        "kanal": "TerraYeşil Türkçe",
+        "sure": "10:15",
+        "saniye": 615,
+        "izlenme": 127944,
+        "puan": 18.7
+      },
       {
         "id": "VnHNQ64TbiM",
         "baslik": "Ev & El İşi - Eski Akvaryumdan Yeni Teraryum",
         "kanal": "Turuncu TV",
         "sure": "16:09",
         "saniye": 969,
-        "izlenme": 3028,
-        "puan": 10.2
+        "izlenme": 3033,
+        "puan": 15.2
       },
       {
-        "id": "5jOyStD1rxU",
-        "baslik": "MİNİ BETA AKVARYUMU - (diy) - Pimaş Boru ile Beta Akvaryum Nasıl Yapılır",
-        "kanal": "İlhami Kul",
-        "sure": "12:28",
-        "saniye": 748,
-        "izlenme": 5211,
-        "puan": 9.6
+        "id": "8mu9oBOFgTs",
+        "baslik": "Akvaryumumuzu Baştan Yaptık! 🌿 Teraryum Gibi Doğal Akvaryum Kurulumu (ŞOK SONUÇ)",
+        "kanal": "Emre Erdogan",
+        "sure": "10:10",
+        "saniye": 610,
+        "izlenme": 1329,
+        "puan": 10.7
       },
       {
-        "id": "EPuLRfd69IA",
-        "baslik": "Teraryum Nasıl Yapılır",
-        "kanal": "Balıkesir Buse Çiçekçilik & Hediyem Kapıda",
-        "sure": "17:23",
-        "saniye": 1043,
-        "izlenme": 691,
-        "puan": 8.8
-      }
-    ],
-    "ilgisiz": true
-  },
-  "led-terraryum": {
-    "tarih": "2026-11-27T07:21:16.026Z",
-    "sorgu": "LED Işıklı Gece Terraryumu nasıl yapılır",
-    "secim": 0,
-    "adaylar": [
-      {
-        "id": "MRMJN4SClN8",
-        "baslik": "Özel Ledli ve Prizli Gece Lambası",
-        "kanal": "Dreamland Teraryum & Flowers",
-        "sure": "1:45",
-        "saniye": 105,
-        "izlenme": 209,
-        "puan": 12
-      },
-      {
-        "id": "c9GcB7GNl28",
-        "baslik": "Teraryum nasıl yapılır? Hangi hastalıklara iyi gelir?",
-        "kanal": "Hayatta Her Şey Var",
-        "sure": "20:04",
-        "saniye": 1204,
-        "izlenme": 2484,
-        "puan": 8.1
-      },
-      {
-        "id": "uEDdY92w3Kc",
-        "baslik": "EPOKSİ TERARYUM!Deniz Feneri Epoksi Teraryum! HANDMADE EPOXY DIY! Lighthouse Epoxy Terrarium!",
-        "kanal": "MFC resin art",
-        "sure": "9:44",
-        "saniye": 584,
-        "izlenme": 4999,
-        "puan": 7.5
-      }
-    ],
-    "ilgisiz": false
-  },
-  "duvar-terraryumu": {
-    "tarih": "2026-11-27T08:11:39.810Z",
-    "sorgu": "Duvara Asılı Yarım Küre Terraryum nasıl yapılır",
-    "secim": 0,
-    "adaylar": [],
-    "ilgisiz": false
-  },
-  "wardian-kutusu": {
-    "tarih": "2026-11-27T08:11:40.007Z",
-    "sorgu": "Ahşap ve Camdan Wardian Kutusu nasıl yapılır",
-    "secim": 0,
-    "adaylar": []
-  },
-  "akvaryumdan-terraryum": {
-    "tarih": "2026-11-27T08:11:40.340Z",
-    "sorgu": "Eski Akvaryumu Terraryuma Dönüştürme nasıl yapılır",
-    "secim": 0,
-    "adaylar": [
-      {
-        "id": "jzev9nVGqWs",
-        "baslik": "1.000 Sinek Çıkardım... Ve Kanla Besledim",
+        "id": "rI5AvqwJbto",
+        "baslik": "10$ vs 1.000$ Teraryum Ekosistemi!",
         "kanal": "TerraYeşil Türkçe",
-        "sure": "15:48",
-        "saniye": 948,
-        "izlenme": 767240,
-        "puan": 13.8
+        "sure": "14:00",
+        "saniye": 840,
+        "izlenme": 169052,
+        "puan": 9.3
+      },
+      {
+        "id": "uIyrR69iYqc",
+        "baslik": "Mini Kapalı Sistem Teraryum Kurulumu - Isopodlar İçin Yaşam Alanı - Düşük Maliyetli 😅 -",
+        "kanal": "Sürüngen Dostları",
+        "sure": "10:18",
+        "saniye": 618,
+        "izlenme": 21608,
+        "puan": 9
       }
     ],
-    "ilgisiz": true
+    "ilgisiz": false,
+    "tur": 3
   },
   "kokedama": {
     "tarih": "2026-11-27T08:11:40.859Z",
@@ -13532,10 +14044,58 @@
     "ilgisiz": false
   },
   "biyoaktif-terraryum": {
-    "tarih": "2026-11-27T08:11:41.039Z",
-    "sorgu": "Biyoaktif Terraryum (İzopodlu) nasıl yapılır",
-    "secim": 0,
-    "adaylar": []
+    "tarih": "2026-11-29T04:27:53.927Z",
+    "sorgu": "biyoaktif teraryum",
+    "secim": 2,
+    "adaylar": [
+      {
+        "id": "-NfRBferv18",
+        "baslik": "Tarık’a Yeni Biyoaktif Teraryum | African Fat Tail Gecko",
+        "kanal": "Karınca Sanatı",
+        "sure": "28:45",
+        "saniye": 1725,
+        "izlenme": 5613,
+        "puan": 11.1
+      },
+      {
+        "id": "GIK8evYhKuk",
+        "baslik": "Ormanı Eve Taşıyoruz | Sohbetli Biyoaktif Teraryum Kurulumu",
+        "kanal": "TerrAnt",
+        "sure": "17:19",
+        "saniye": 1039,
+        "izlenme": 791,
+        "puan": 10.8
+      },
+      {
+        "id": "dN18lw6pAn4",
+        "baslik": "Crested Gecko İçin Biyoaktif Teraryum Kurulumu",
+        "kanal": "Egzotik Karıncam",
+        "sure": "15:12",
+        "saniye": 912,
+        "izlenme": 603,
+        "puan": 10.2
+      },
+      {
+        "id": "psZ37E25-qM",
+        "baslik": "Ucuz mu ucuz Teraryum! Tarantulaların Yeni Evleri.",
+        "kanal": "Karınca Çiftliğim",
+        "sure": "20:52",
+        "saniye": 1252,
+        "izlenme": 502609,
+        "puan": 10.1
+      },
+      {
+        "id": "WCxtR7-TQKQ",
+        "baslik": "Biyoaktif Teraryum Kuruyoruz",
+        "kanal": "Yağız Baysal",
+        "sure": "6:11",
+        "saniye": 371,
+        "izlenme": 1794,
+        "puan": 9.9
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
   },
   "zen-bahcesi": {
     "tarih": "2026-11-27T08:11:41.520Z",
@@ -13573,45 +14133,94 @@
     "ilgisiz": false
   },
   "minyatur-sahne": {
-    "tarih": "2026-11-27T08:11:41.761Z",
-    "sorgu": "Terraryuma Minyatür Sahne Kurma nasıl yapılır",
-    "secim": 0,
-    "adaylar": []
-  },
-  "terraryum-bakimi": {
-    "tarih": "2026-11-27T08:11:42.155Z",
-    "sorgu": "Terraryum Bakımı: Budama ve Küf nasıl yapılır",
+    "tarih": "2026-11-29T04:27:54.307Z",
+    "sorgu": "minyatür teraryum sahnesi",
     "secim": 0,
     "adaylar": [
       {
-        "id": "IQ3bp7VDPxM",
-        "baslik": "✨ Düğme Sukulent Bakımı | Budama, Sulama, Işık ve Çoğaltma Rehberi ✨",
-        "kanal": "Bir Demet Tecrübelerim",
-        "sure": "3:01",
-        "saniye": 181,
-        "izlenme": 152,
-        "puan": 12.8
+        "id": "T3wKLK5Jgfk",
+        "baslik": "Part2(Küçük İnsanlar)Fantastik Filmler Türkçe Dublaj 2023 - Diziler/oats studios god seregenti izle",
+        "kanal": "GeNeL FiLmLeR",
+        "sure": "1:33",
+        "saniye": 93,
+        "izlenme": 52646,
+        "puan": 8.1
       },
       {
-        "id": "nk1vsuuBqYA",
-        "baslik": "Fittonya ( Fittonia hypoestes ) bakımı ve çoğaltılması",
-        "kanal": "Kübra Demiralay",
-        "sure": "3:39",
-        "saniye": 219,
-        "izlenme": 25761,
-        "puan": 10.1
+        "id": "nrqbwaNHpFU",
+        "baslik": "1000 Termit vs. Ev",
+        "kanal": "TerraYeşil Türkçe",
+        "sure": "11:36",
+        "saniye": 696,
+        "izlenme": 299687,
+        "puan": 6.2
       },
       {
-        "id": "gudhixLAzuA",
-        "baslik": "Aylarca Temizlemediğim Akvaryumun Sırrı!",
-        "kanal": "Siphonist",
-        "sure": "5:22",
-        "saniye": 322,
-        "izlenme": 7567,
-        "puan": 8.8
+        "id": "dyOei-M0GyE",
+        "baslik": "Açık Sistem Teraryum Bakımı 🌿 | Doğal Düzenleme ve Yenileme",
+        "kanal": "aquapolia",
+        "sure": "6:26",
+        "saniye": 386,
+        "izlenme": 125,
+        "puan": 5.2
+      },
+      {
+        "id": "HN0OFgUKbaI",
+        "baslik": "Özgecan’da Teraryum Atölyesi Gerçekleştirildi",
+        "kanal": "Samsun İlk Haber",
+        "sure": "1:57",
+        "saniye": 117,
+        "izlenme": 4,
+        "puan": 2.5
       }
     ],
-    "ilgisiz": false
+    "ilgisiz": true,
+    "tur": 3
+  },
+  "terraryum-bakimi": {
+    "tarih": "2026-11-29T04:27:54.580Z",
+    "sorgu": "teraryum bakımı küf",
+    "secim": 2,
+    "adaylar": [
+      {
+        "id": "9RwKUbwu23M",
+        "baslik": "10 Gün Dokunmadım… Teraryumda Olanlara İnanamadım",
+        "kanal": "TerrAnt",
+        "sure": "10:57",
+        "saniye": 657,
+        "izlenme": 468,
+        "puan": 8.5
+      },
+      {
+        "id": "gbQOyI2TV5g",
+        "baslik": "Küfü Yok Eden Minik Canlılar | Nem, Beslenme ve Üretim Rehberi #springtail #ekosistem #bioactive",
+        "kanal": "TerrAnt",
+        "sure": "9:18",
+        "saniye": 558,
+        "izlenme": 205,
+        "puan": 8
+      },
+      {
+        "id": "gqTciakfWPc",
+        "baslik": "Ayvalı serada en özel kaktüsler sukulentler ve teraryum objeleri saksılar",
+        "kanal": "Çiçek Şehri",
+        "sure": "21:37",
+        "saniye": 1297,
+        "izlenme": 781,
+        "puan": 5.3
+      },
+      {
+        "id": "G1pqbiWQDc8",
+        "baslik": "AKVARYUM STÜDYOM'DA MİSAFİRLERİM VAR !!! VLOG #3 !!! #akvaryum #bitkiliakvaryum #aquarium",
+        "kanal": "Dekorot",
+        "sure": "48:08",
+        "saniye": 2888,
+        "izlenme": 2066,
+        "puan": 3.5
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
   },
   "sukulent-cogaltma": {
     "tarih": "2026-11-27T08:11:42.625Z",
@@ -13649,11 +14258,58 @@
     "ilgisiz": false
   },
   "hava-bitkisi-duvari": {
-    "tarih": "2026-11-27T08:11:42.989Z",
-    "sorgu": "Hava Bitkisi Duvar Izgarası nasıl yapılır",
-    "secim": 0,
-    "adaylar": [],
-    "ilgisiz": false
+    "tarih": "2026-11-29T04:27:55.063Z",
+    "sorgu": "hava bitkisi bakımı tillandsia",
+    "secim": 4,
+    "adaylar": [
+      {
+        "id": "Jqs72lJru6c",
+        "baslik": "TİLLANDSİA BAKIMI🌷 // HAVA BİTKİSİ🍃",
+        "kanal": "Mevsimlik Çiçek Bakımı",
+        "sure": "9:33",
+        "saniye": 573,
+        "izlenme": 22649,
+        "puan": 17.5
+      },
+      {
+        "id": "dlTm1QIaYdE",
+        "baslik": "Tillandsia Cyanea, Hava Bitkisi Bakımı Nasıl Yapılır? (Airplants)",
+        "kanal": "Sihirli Bahcem by Şükran Karabulut",
+        "sure": "8:16",
+        "saniye": 496,
+        "izlenme": 46809,
+        "puan": 17
+      },
+      {
+        "id": "eTWydVQvAjk",
+        "baslik": "Tillandsia çiçeğinin bakımı, sulanması ve çoğaltılması nasıl yapılmalı ? Hava çiçeğinin bakımı",
+        "kanal": "Gül Çiçek Sarayı",
+        "sure": "4:46",
+        "saniye": 286,
+        "izlenme": 70561,
+        "puan": 14.8
+      },
+      {
+        "id": "p31dXejxyIE",
+        "baslik": "Tillandsia Airplant ( Hava Bitkisi ) Bakımı",
+        "kanal": "Deniz Kıyısı Tasarım",
+        "sure": "14:02",
+        "saniye": 842,
+        "izlenme": 6032,
+        "puan": 14.7
+      },
+      {
+        "id": "WZQ9yxJiMXY",
+        "baslik": "Pembe Tüy- Hava çiçeği ( Tillandsia cyanea)bakımı çoğaltılması sulaması vitamin desteği hastaliklari",
+        "kanal": "Evimin Renkleri",
+        "sure": "8:59",
+        "saniye": 539,
+        "izlenme": 18695,
+        "puan": 12.9
+      }
+    ],
+    "ilgisiz": false,
+    "tur": 3
   },
   "teraryum-hediye": {
     "tarih": "2026-11-27T08:11:43.345Z",

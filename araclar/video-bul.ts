@@ -6,7 +6,7 @@
  *   npm run video:sec -- <projeId> <n>  → o projede n. alternatifi seç (1 = ilk öneri)
  *   npm run video:sec -- <projeId> 0    → o projeyi reddet (video eklenmez)
  *   npm run video:yaz               → onaylanan önerileri src/data/videolar.json'a yazar
- *   npm run video:bul -- --yeniden  → videosuz projeleri araclar/video-sorgular.json'daki özel sorguyla
+ *   npm run video:bul -- --yeniden [tur]  → videosuz projeleri araclar/video-sorgular.json'daki özel sorguyla
  *                                     yeniden arar (2. tur); hiçbir aday otomatik seçilmez, elle incelenir
  *
  * Anahtar: proje klasöründeki .env dosyasında YOUTUBE_API_KEY=... (GitHub'a gitmez).
@@ -223,13 +223,14 @@ async function main() {
   if (arg[0] === "--yeniden") {
     const sorgular = oku<Record<string, string>>(SORGULAR, {});
     const key = anahtar();
-    const bekleyen = PROJELER.filter((p) => !videolar[p.id] && sorgular[p.id] && oneriler[p.id]?.tur !== 2);
-    console.log(`2. tur bekleyen: ${bekleyen.length}`);
+    const tur = Number(arg[1]) || 2; // npm run video:bul -- --yeniden 3 → 3. tur (sorguyu değiştirdikten sonra)
+    const bekleyen = PROJELER.filter((p) => !videolar[p.id] && sorgular[p.id] && (oneriler[p.id]?.tur ?? 1) < tur);
+    console.log(`${tur}. tur bekleyen: ${bekleyen.length}`);
     let yapilan = 0;
     for (const p of bekleyen) {
       try {
         const o = await bul(p, key, sorgular[p.id]);
-        oneriler[p.id] = { ...o, secim: 0, ilgisiz: o.adaylar.length > 0, tur: 2 };
+        oneriler[p.id] = { ...o, secim: 0, ilgisiz: o.adaylar.length > 0, tur };
         yapilan++;
         console.log(`✓ ${p.id}: ${o.adaylar.length} aday`);
         yaz(ONERI_JSON, oneriler);
