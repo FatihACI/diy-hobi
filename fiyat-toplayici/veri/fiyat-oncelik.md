@@ -2,9 +2,9 @@
 
 Otomatik üretildi: `npm run oncelik` · 2026-11-29
 
-- Katalog kalemi: **1371** · fiyatlı: **532**
-- Malzeme satırı kapsamı: **1039 / 1910** (%54.4)
-- Tüm malzemelerinin fiyatı bilinen proje: **158 / 400**
+- Katalog kalemi: **1296** · fiyatlı: **1118**
+- Malzeme satırı kapsamı: **1650 / 1834** (%90.0)
+- Tüm malzemelerinin fiyatı bilinen proje: **272 / 398**
 
 Nasıl girilir: `veri/manuel.csv` → `katalogId;mağaza;fiyat;ürün-linki;tarih`. Link **ürün sayfası** olmalı (kategori/arama sayfası değil).
 Alet olan kalemlerde (⚒) en uygun fiyatlı güvenilir ürünü seç; sarf malzemede en küçük uygun paketi seç.
@@ -20,103 +20,103 @@ Hedef: seçkin projelerin tamamında fiyat. Önce bunları gir.
 
 | # | katalogId | Ad | Proje | Tür |
 |---|---|---|---|---|
-| 1 | `ahsap-pano-30-30-cm` | Ahşap pano 30×30 cm | 2 | sarf |
+| 1 | `drenaj-filesi` | Drenaj filesi | 2 | sarf |
 | 2 | `gonye-testere` | Gönye testere | 2 | ⚒ alet |
-| 3 | `kontrplak-9-mm` | Kontrplak 9 mm (kavak veya huş) | 2 | sarf |
-| 4 | `2-kanalli-kumanda-alici` | 2 kanallı kumanda + alıcı | 2 | ⚒ alet |
-| 5 | `citcit-seti` | Çıtçıt seti | 2 | sarf |
-| 6 | `drenaj-filesi` | Drenaj filesi | 2 | sarf |
-| 7 | `duz-taslar` | Düz taşlar | 2 | sarf |
-| 8 | `kalin-mukavva` | Kalın mukavva (taban ve şablon) | 2 | sarf |
-| 9 | `kece` | Keçe (kırmızı, beyaz, siyah) | 2 | sarf |
-| 10 | `kesilmeye-dayanikli-eldiven` | Kesilmeye dayanıklı eldiven | 2 | ⚒ alet |
-| 11 | `kilit` | Kilit | 2 | sarf |
-| 12 | `led-ampul` | LED ampul (düşük ısı) | 2 | sarf |
-| 13 | `mikro-servo` | Mikro servo (dümen) | 2 | sarf |
-| 14 | `nakis-ipi` | Nakış ipi (göz) | 2 | sarf |
-| 15 | `nakis-ipligi` | Nakış ipliği | 2 | sarf |
-| 16 | `pamuklu-ip` | Pamuklu ip (4 kalınlık) | 2 | sarf |
-| 17 | `paslanmaz-vida` | Paslanmaz vida | 2 | sarf |
-| 18 | `pense` | Pense | 2 | ⚒ alet |
-| 19 | `ponpon-yapici` | Ponpon yapıcı | 2 | ⚒ alet |
-| 20 | `saglam-ip` | Sağlam ip | 2 | sarf |
-| 21 | `shea-yagi` | Shea yağı | 2 | sarf |
-| 22 | `silikon-yagi` | Silikon yağı (hücre için, isteğe bağlı) | 2 | sarf |
-| 23 | `sivi-yag` | Sıvı yağ (kalıp ayırıcı) | 2 | sarf |
-| 24 | `su-gecirmez-vernik` | Su geçirmez vernik | 2 | sarf |
-| 25 | `taki-yapistiricisi` | Takı yapıştırıcısı | 2 | sarf |
-| 26 | `tealight-mum` | Tealight mum (metal kaplı) | 2 | sarf |
-| 27 | `tillandsia` | Tillandsia (hava bitkisi) | 2 | sarf |
-| 28 | `yagli-kagit` | Yağlı kağıt | 2 | sarf |
-| 29 | `yun-ip` | Yün ip (saç için) | 2 | sarf |
-| 30 | `zimba` | Zımba | 2 | ⚒ alet |
-| 31 | `ahsap-kasik` | Ahşap kaşık (işlenmemiş) | 1 | sarf |
-| 32 | `ahsap-raf-tahtasi-40-15-cm` | Ahşap raf tahtası 40×15 cm (4 delikli) | 1 | sarf |
-| 33 | `ahsap-tahta-18-mm` | Ahşap tahta 18 mm | 1 | sarf |
-| 34 | `akvaryum-makasi` | Akvaryum makası | 1 | ⚒ alet |
-| 35 | `bitki-tabletleri` | Bitki tabletleri (gübre) | 1 | sarf |
-| 36 | `cerceve-citasi-2-4-cm` | Çerçeve çıtası (kanallı) 2×4 cm | 1 | sarf |
-| 37 | `defne-yagi` | Defne yağı | 1 | sarf |
-| 38 | `delikli-deniz-kabugu` | Delikli deniz kabuğu | 1 | sarf |
-| 39 | `dikis-sokucu` | Dikiş sökücü | 1 | ⚒ alet |
-| 40 | `forstner-uc-12-mm` | Forstner uç Ø12 mm | 1 | ⚒ alet |
-| 41 | `hali-bitkisi` | Halı bitkisi (ör. Eleocharis, Monte Carlo) | 1 | sarf |
-| 42 | `kablo-uc-kapagi` | Kablo uç kapağı | 1 | sarf |
-| 43 | `kalin-corap-yunu` | Kalın çorap yünü | 1 | sarf |
-| 44 | `kalin-deri-serit-3-cm-60-cm` | Kalın deri şerit 3 cm × 60 cm | 1 | sarf |
-| 45 | `kutuk-dilimi-veya-kontrplak-daire-30-cm` | Kütük dilimi veya kontrplak daire Ø30 cm | 1 | sarf |
-| 46 | `masif-cita-1-5-6-cm` | Masif çıta 1,5×6 cm | 1 | sarf |
-| 47 | `masif-sert-agac-4-6-15-cm` | Masif sert ağaç 4×6×15 cm | 1 | sarf |
-| 48 | `mumlu-ip-1-mm` | Mumlu ip 1 mm | 1 | sarf |
-| 49 | `panc-forstner-uc-25-mm` | Panç / Forstner uç Ø25 mm | 1 | ⚒ alet |
-| 50 | `parke-tamir-mum-ve-kalem-seti` | Parke tamir mum ve kalem seti | 1 | sarf |
-| 51 | `pilli-led-taban` | Pilli LED taban (lamba altlığı) | 1 | sarf |
-| 52 | `plastik-file-tul` | Plastik file / tül | 1 | sarf |
-| 53 | `seffaf-silikon-sert-kilif` | Şeffaf silikon/sert kılıf | 1 | sarf |
-| 54 | `spatula-ve-rulo` | Spatula ve rulo | 1 | ⚒ alet |
-| 55 | `toprak-test-kiti` | Toprak test kiti (pH, N-P-K) | 1 | sarf |
-| 56 | `usb-destekli-kumanda` | USB destekli kumanda (EdgeTX/OpenTX vb.) | 1 | ⚒ alet |
-| 57 | `uzun-makas` | Uzun makas | 1 | ⚒ alet |
-| 58 | `zimpara-120-400` | Zımpara 120–400 | 1 | sarf |
-| 59 | `zimpara-120-600` | Zımpara 120–600 | 1 | sarf |
-| 60 | `0702-0802-fircasiz-motor` | 0702/0802 fırçasız motor | 1 | sarf |
-| 61 | `1-24-olcek-otomobil-maketi` | 1/24 ölçek otomobil maketi | 1 | sarf |
-| 62 | `1-35-olcek-plastik-tank-maketi` | 1/35 ölçek plastik tank maketi | 1 | sarf |
-| 63 | `10-f-kondansator` | 10 µF kondansatör | 1 | sarf |
-| 64 | `1000-2000-boy-makara` | 1000–2000 boy makara | 1 | ⚒ alet |
-| 65 | `12-v-adaptor` | 12 V adaptör | 1 | sarf |
-| 66 | `1n4007-diyot` | 1N4007 diyot | 1 | sarf |
-| 67 | `1s-lipo-pil-300-450-mah` | 1S LiPo pil 300–450 mAh | 1 | sarf |
-| 68 | `1s-lipo-sarj-cihazi` | 1S LiPo şarj cihazı (dengeli) | 1 | ⚒ alet |
-| 69 | `1s-ucus-kontrol-karti` | 1S uçuş kontrol kartı (AIO, alıcılı) | 1 | sarf |
-| 70 | `2s-lipo-veya-6-aa-pil-yuvasi` | 2S LiPo veya 6×AA pil yuvası | 1 | sarf |
-| 71 | `2s-lipo-veya-nimh-pil` | 2S LiPo veya NiMH pil | 1 | sarf |
-| 72 | `3-v-pil-yuvasi-anahtarli` | 3 V pil yuvası anahtarlı (2×AA) | 1 | sarf |
-| 73 | `31-40-mm-pervane-seti` | 31–40 mm pervane seti | 1 | sarf |
-| 74 | `3s-lipo-1000-1300-mah` | 3S LiPo 1000–1300 mAh | 1 | sarf |
-| 75 | `4-kanalli-kumanda-ve-alici` | 4+ kanallı kumanda ve alıcı | 1 | ⚒ alet |
-| 76 | `4-mm-mikro-hortum` | 4 mm mikro hortum | 1 | sarf |
-| 77 | `5-mm-beyaz-led` | 5 mm beyaz LED | 1 | sarf |
-| 78 | `5-mm-kirmizi-led` | 5 mm kırmızı LED | 1 | sarf |
-| 79 | `5-v-dc-fan` | 5 V DC fan | 1 | sarf |
-| 80 | `5-v-mini-dalgic-pompa-hortum` | 5 V mini dalgıç pompa + hortum | 1 | sarf |
-| 81 | `5-v-role-modulu-veya-mosfet-modulu` | 5 V röle modülü veya MOSFET modülü | 1 | sarf |
-| 82 | `65-75-mm-whoop-govdesi` | 65–75 mm whoop gövdesi (pervane korumalı) | 1 | sarf |
-| 83 | `9-g-mikro-servo` | 9 g mikro servo | 1 | sarf |
-| 84 | `abajur` | Abajur | 1 | sarf |
-| 85 | `acik-halka-6-mm` | Açık halka 6 mm (tel 1 mm) | 1 | sarf |
-| 86 | `agirlik` | Ağırlık (taş) | 1 | sarf |
-| 87 | `agizli-metal-kap` | Ağızlı metal kap | 1 | sarf |
-| 88 | `ahsap-boncuk-4-cm` | Ahşap boncuk (tutma ucu) Ø4 cm | 1 | sarf |
-| 89 | `ahsap-cita` | Ahşap çıta (alt dayanak) | 1 | sarf |
-| 90 | `ahsap-cita-1-1-cm` | Ahşap çıta (korkuluk) 1×1 cm | 1 | sarf |
-| 91 | `ahsap-cita-2-2-cm` | Ahşap çıta 2×2 cm | 1 | sarf |
-| 92 | `ahsap-cita-2-4-cm` | Ahşap çıta 2×4 cm | 1 | sarf |
-| 93 | `ahsap-cita-5-mm` | Ahşap çıta 5 mm (90 ve 75 cm) | 1 | sarf |
-| 94 | `ahsap-cubuk-100-cm` | Ahşap çubuk 100 cm | 1 | sarf |
-| 95 | `ahsap-cubuk-60-cm` | Ahşap çubuk 60 cm | 1 | sarf |
-| 96 | `ahsap-direk-7-7-60-cm-veya-pvc-boru` | Ahşap direk 7×7×60 cm veya PVC boru | 1 | sarf |
-| 97 | `ahsap-dubel-cubuk-18-mm-veya-metal-kanca` | Ahşap dübel çubuk Ø18 mm veya metal kanca | 1 | sarf |
-| 98 | `ahsap-dubel-cubuk-25-mm` | Ahşap dübel çubuk Ø25 mm | 1 | sarf |
-| 99 | `ahsap-halka-30-cm` | Ahşap halka Ø30 cm | 1 | sarf |
-| 100 | `ahsap-tutkali-ve-kucuk-civi` | Ahşap tutkalı ve küçük çivi | 1 | sarf |
+| 3 | `kalin-mukavva` | Kalın mukavva (taban ve şablon) | 2 | sarf |
+| 4 | `su-gecirmez-vernik` | Su geçirmez vernik | 2 | sarf |
+| 5 | `acik-halka-6-mm` | Açık halka 6 mm (tel 1 mm) | 1 | sarf |
+| 6 | `agizli-metal-kap` | Ağızlı metal kap | 1 | sarf |
+| 7 | `ahsap-boncuk-4-cm` | Ahşap boncuk (tutma ucu) Ø4 cm | 1 | sarf |
+| 8 | `ahsap-direk-7-7-60-cm-veya-pvc-boru` | Ahşap direk 7×7×60 cm veya PVC boru | 1 | sarf |
+| 9 | `ahsap-dubel-cubuk-18-mm-veya-metal-kanca` | Ahşap dübel çubuk Ø18 mm veya metal kanca | 1 | sarf |
+| 10 | `ahsap-kasik` | Ahşap kaşık (işlenmemiş) | 1 | sarf |
+| 11 | `ahsap-raf-tahtasi-40-15-cm` | Ahşap raf tahtası 40×15 cm (4 delikli) | 1 | sarf |
+| 12 | `ahsap-tahta-18-mm` | Ahşap tahta 18 mm | 1 | sarf |
+| 13 | `akrilik-minyatur-boyasi-seti` | Akrilik minyatür boyası seti | 1 | sarf |
+| 14 | `akvaryum-40-60-l` | Akvaryum 40–60 L | 1 | ⚒ alet |
+| 15 | `akvaryuma-uygun-pigment` | Akvaryuma uygun pigment | 1 | sarf |
+| 16 | `altigen-tornavida-seti` | Altıgen tornavida seti (1,5–2,5 mm) | 1 | ⚒ alet |
+| 17 | `aquasoil-veya-inert-kum` | Aquasoil veya inert kum | 1 | sarf |
+| 18 | `artik-ihlamur-tahtasi` | Artık ıhlamur tahtası | 1 | sarf |
+| 19 | `bambu-kamisi` | Bambu kamışı | 1 | sarf |
+| 20 | `banyo-bombasi-kalibi` | Banyo bombası kalıbı | 1 | sarf |
+| 21 | `baslangic-seviyesi-ahsap-gemi-kiti` | Başlangıç seviyesi ahşap gemi kiti | 1 | sarf |
+| 22 | `bassiz-maket-kibrit-copu` | Başsız maket kibrit çöpü | 1 | sarf |
+| 23 | `bitki-tabletleri` | Bitki tabletleri (gübre) | 1 | sarf |
+| 24 | `boncuk-ipi` | Boncuk ipi (nylon) | 1 | sarf |
+| 25 | `bros-ignesi` | Broş iğnesi | 1 | sarf |
+| 26 | `buyuk-dugme` | Büyük düğme (3,5 cm+) | 1 | sarf |
+| 27 | `cakma-seti` | Çakma seti | 1 | ⚒ alet |
+| 28 | `cam` | Cam (isteğe bağlı üst tabla) | 1 | sarf |
+| 29 | `cam-kap` | Cam kap (yarı açık) | 1 | sarf |
+| 30 | `cam-tahta-2-25-cm` | Çam tahta 2×25 cm | 1 | sarf |
+| 31 | `cam-tahta-2-cm` | Çam tahta 2 cm | 1 | sarf |
+| 32 | `canli-kenarli-ceviz-mese-tahta` | Canlı kenarlı ceviz/meşe tahta (2 parça) | 1 | sarf |
+| 33 | `cekul-veya-lazer-terazi` | Çekül veya lazer terazi | 1 | ⚒ alet |
+| 34 | `co-difuzoru` | CO₂ difüzörü (seramik) | 1 | sarf |
+| 35 | `cocuk-makasi` | Çocuk makası | 1 | ⚒ alet |
+| 36 | `coklu-kilit` | Çoklu kilit (layering clasp) | 1 | sarf |
+| 37 | `dar-agizli-cam-sise` | Dar ağızlı cam şişe | 1 | sarf |
+| 38 | `defne-yagi` | Defne yağı | 1 | sarf |
+| 39 | `dekoratif-kum-veya-yosun` | Dekoratif kum veya yosun | 1 | sarf |
+| 40 | `delikli-ahsap-blok` | Delikli ahşap blok | 1 | sarf |
+| 41 | `delinmemis-dogal-tas` | Delinmemiş doğal taş | 1 | sarf |
+| 42 | `depron-xps-kopuk-6-mm` | Depron / XPS köpük 6 mm | 1 | sarf |
+| 43 | `deri-bagcik` | Deri bağcık | 1 | sarf |
+| 44 | `dis-cephe-ahsap-boyasi` | Dış cephe ahşap boyası | 1 | sarf |
+| 45 | `duvara-asilabilir-yarim-kure-cam` | Duvara asılabilir yarım küre cam | 1 | sarf |
+| 46 | `forstner-uc-12-mm` | Forstner uç Ø12 mm | 1 | ⚒ alet |
+| 47 | `forstner-uc-25-mm` | Forstner uç Ø25 mm | 1 | ⚒ alet |
+| 48 | `fpv-gozluk` | FPV gözlük (5,8 GHz) | 1 | ⚒ alet |
+| 49 | `fpv-kamera-video-verici` | FPV kamera + video verici (VTX) | 1 | sarf |
+| 50 | `frenli-tekerlek` | Frenli tekerlek | 1 | sarf |
+| 51 | `hali-bitkisi` | Halı bitkisi (ör. Eleocharis, Monte Carlo) | 1 | sarf |
+| 52 | `halka-sarma-ipligi` | Halka sarma ipliği | 1 | sarf |
+| 53 | `ham-deri-urun` | Ham deri ürün | 1 | sarf |
+| 54 | `hazir-su-roketi-rampasi-firlatici-basligi` | Hazır su roketi rampası / fırlatıcı başlığı | 1 | sarf |
+| 55 | `hazir-terraryum` | Hazır terraryum | 1 | sarf |
+| 56 | `hidroponik-besin-solusyonu` | Hidroponik besin solüsyonu (A+B) | 1 | sarf |
+| 57 | `hindistan-cevizi-lifi-astar` | Hindistan cevizi lifi astar | 1 | sarf |
+| 58 | `hortum-fircasi` | Hortum fırçası | 1 | ⚒ alet |
+| 59 | `igneli-civi` | İğneli çivi (head pin) | 1 | sarf |
+| 60 | `ince-fiber-kumas` | İnce fiber kumaş | 1 | sarf |
+| 61 | `ip-ucu` | İp ucu (bead tip) | 1 | sarf |
+| 62 | `islenmemis-ahsap-tahta` | İşlenmemiş ahşap tahta | 1 | sarf |
+| 63 | `izopod-ve-springtail-kulturu` | İzopod ve springtail kültürü | 1 | sarf |
+| 64 | `kablo-uc-kapagi` | Kablo uç kapağı | 1 | sarf |
+| 65 | `kalin-orta-ip` | Kalın orta ip (omurga) | 1 | sarf |
+| 66 | `kalin-tel-halka-1-2-mm` | Kalın tel halka 1,2 mm (Ø4 cm) | 1 | sarf |
+| 67 | `kamis-sehpasi` | Kamış sehpası | 1 | ⚒ alet |
+| 68 | `kasik-oyma-bicagi` | Kaşık oyma bıçağı (kanca) | 1 | ⚒ alet |
+| 69 | `kayin-lata-4-4-cm` | Kayın lata 4×4 cm | 1 | sarf |
+| 70 | `kaymaz-plastik-file` | Kaymaz plastik file (ızgara) | 1 | sarf |
+| 71 | `kemer-tokasi-35-mm` | Kemer tokası 35 mm | 1 | sarf |
+| 72 | `kirmizi-kaliforniya-solucani` | Kırmızı kaliforniya solucanı | 1 | sarf |
+| 73 | `kitap-halkasi` | Kitap halkası | 1 | sarf |
+| 74 | `kopuk-veya-balsa-govde-malzemesi` | Köpük veya balsa gövde malzemesi | 1 | sarf |
+| 75 | `kose-dikmesi-5-5-cm` | Köşe dikmesi 5×5 cm | 1 | sarf |
+| 76 | `kozmetik-bal-mumu-pastil` | Kozmetik bal mumu pastil | 1 | sarf |
+| 77 | `krom-kalem` | Krom kalem | 1 | sarf |
+| 78 | `kucuk-bitki` | Küçük bitki (sarmaşık, eğrelti) | 1 | sarf |
+| 79 | `kucuk-yaprakli-bitkiler` | Küçük yapraklı bitkiler | 1 | sarf |
+| 80 | `kumas-sertlestirici-sprey` | Kumaş sertleştirici sprey | 1 | sarf |
+| 81 | `kursun-agirlik` | Kurşun ağırlık (yapışkan) | 1 | sarf |
+| 82 | `kurumus-kutuk-dilimi-30-cm` | Kurumuş kütük dilimi Ø30 cm | 1 | sarf |
+| 83 | `kutuk-dilimi-veya-kontrplak-daire-30-cm` | Kütük dilimi veya kontrplak daire Ø30 cm | 1 | sarf |
+| 84 | `makara-yagi-ve-gresi` | Makara yağı ve gresi | 1 | sarf |
+| 85 | `maket-cilasi` | Maket cilası (polisaj) | 1 | sarf |
+| 86 | `maket-duvar-kagidi-desenli-kagit` | Maket duvar kağıdı / desenli kağıt | 1 | sarf |
+| 87 | `manyetik-pervane-dengeleyici` | Manyetik pervane dengeleyici | 1 | ⚒ alet |
+| 88 | `masif-ahsap-blok` | Masif ahşap blok (gövde) | 1 | sarf |
+| 89 | `masif-cita-1-5-6-cm` | Masif çıta 1,5×6 cm | 1 | sarf |
+| 90 | `masif-sert-agac-4-6-15-cm` | Masif sert ağaç 4×6×15 cm | 1 | sarf |
+| 91 | `masif-tahta-2-12-15-cm` | Masif tahta 2×12×15 cm (taban) | 1 | sarf |
+| 92 | `masif-tahta-2-12-80-cm` | Masif tahta 2×12×80 cm | 1 | sarf |
+| 93 | `masif-tahta-2-15-35-cm` | Masif tahta 2×15×35 cm | 1 | sarf |
+| 94 | `masif-tahta-3-30-30-cm` | Masif tahta 3×30×30 cm (oturak) | 1 | sarf |
+| 95 | `masif-tahta-30-25-cm-2-cm` | Masif tahta 30×25 cm, 2 cm | 1 | sarf |
+| 96 | `mavi-macun-veya-renkli-recine` | Mavi macun veya renkli reçine (deniz) | 1 | sarf |
+| 97 | `mdf-taban-20-30-cm` | MDF taban 20×30 cm | 1 | sarf |
+| 98 | `melamin-veya-mdf-kalip` | Melamin veya MDF kalıp | 1 | sarf |
+| 99 | `mermer-veya-granit-altlik` | Mermer veya granit altlık | 1 | ⚒ alet |
+| 100 | `metal-uc` | Metal uç (lastik ucu) | 1 | sarf |

@@ -3155,7 +3155,7 @@
     "id": "duz-taslar",
     "ad": "Düz taşlar",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -5122,7 +5122,7 @@
     "id": "agirlik",
     "ad": "Ağırlık (taş)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -5966,7 +5966,7 @@
     "id": "ana-tanktan-alinmis-sunger-filtre",
     "ad": "Ana tanktan alınmış sünger filtre",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -6562,7 +6562,7 @@
     "id": "bayat-ekmek-ici",
     "ad": "Bayat ekmek içi",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -6646,7 +6646,7 @@
     "id": "beyaz-sirke",
     "ad": "Beyaz sirke",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -7298,7 +7298,7 @@
     "id": "cadi-findigi-suyu-veya-su",
     "ad": "Cadı fındığı suyu veya su (sprey)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -8126,7 +8126,7 @@
     "id": "damitik-su-veya-yagmur-suyu",
     "ad": "Damıtık su veya yağmur suyu",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -8932,7 +8932,7 @@
     "id": "dis-fircasi",
     "ad": "Diş fırçası",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -8946,7 +8946,7 @@
     "id": "dis-fircasi-ve-kurdan",
     "ad": "Diş fırçası ve kürdan (doku için)",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9616,7 +9616,7 @@
     "id": "eski-akvaryum",
     "ad": "Eski akvaryum",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9644,7 +9644,7 @@
     "id": "eski-kalin-kazak",
     "ad": "Eski kalın kazak",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9672,7 +9672,7 @@
     "id": "eski-konserve-kutusu",
     "ad": "Eski konserve kutusu (eritme kabı)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9714,7 +9714,7 @@
     "id": "eski-resim-cercevesi",
     "ad": "Eski resim çerçevesi",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9728,7 +9728,7 @@
     "id": "eski-temiz-corap",
     "ad": "Eski temiz çorap",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9742,7 +9742,7 @@
     "id": "etiket-ve-kalem",
     "ad": "Etiket ve kalem",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -9756,7 +9756,7 @@
     "id": "ev-firini",
     "ad": "Ev fırını",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -10412,7 +10412,7 @@
     "id": "hali-parcasi",
     "ad": "Halı parçası (taban kaplama)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -10624,7 +10624,7 @@
     "id": "havlu",
     "ad": "Havlu",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -10964,7 +10964,7 @@
     "id": "ic-ice-gecen-iki-plastik-kap",
     "ad": "İç içe geçen iki plastik kap",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11136,7 +11136,7 @@
     "id": "ilik-sabunlu-su",
     "ad": "Ilık sabunlu su",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11150,7 +11150,7 @@
     "id": "ilik-su-banyosu",
     "ad": "Ilık su banyosu",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11164,7 +11164,7 @@
     "id": "ilik-tatli-su",
     "ad": "Ilık tatlı su",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11506,7 +11506,7 @@
     "id": "isi-tabancasi-sac-kurutma-makinesi",
     "ad": "Isı tabancası / saç kurutma makinesi",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11564,7 +11564,7 @@
     "id": "islak-bez",
     "ad": "Islak bez",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11578,7 +11578,7 @@
     "id": "islak-palet",
     "ad": "Islak palet (ıslak kağıt havlu + yağlı kağıt)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11804,7 +11804,7 @@
     "id": "kabak-puresi",
     "ad": "Kabak püresi (sade)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11874,7 +11874,7 @@
     "id": "kagit",
     "ad": "Kağıt (yelken için)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11916,7 +11916,7 @@
     "id": "kagit-sablon",
     "ad": "Kağıt şablon",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11972,7 +11972,7 @@
     "id": "kagit-zarf-ve-etiket",
     "ad": "Kağıt zarf ve etiket",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -12552,7 +12552,7 @@
     "id": "karton",
     "ad": "Karton (iç astar)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -12636,7 +12636,7 @@
     "id": "kati-bitkisel-yag-veya-sade-ic-yagi",
     "ad": "Katı bitkisel yağ veya sade iç yağı",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -13004,7 +13004,7 @@
     "id": "kesme-tahtasi",
     "ad": "Kesme tahtası",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -13260,7 +13260,7 @@
     "id": "konik-karton-veya-kalin-rulo",
     "ad": "Konik karton veya kalın rulo",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -13500,7 +13500,7 @@
     "id": "kozalak-kuru-dal-agac-kabugu",
     "ad": "Kozalak, kuru dal, ağaç kabuğu",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -13930,7 +13930,7 @@
     "id": "kum-veya-su",
     "ad": "Kum veya su (ağırlık)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14074,7 +14074,7 @@
     "id": "kurdan",
     "ad": "Kürdan",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14088,7 +14088,7 @@
     "id": "kurdan-veya-atac",
     "ad": "Kürdan veya ataç",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14186,7 +14186,7 @@
     "id": "kursun-kalem-ve-tukenmez",
     "ad": "Kurşun kalem ve tükenmez (doku için)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14228,7 +14228,7 @@
     "id": "kuru-maya",
     "ad": "Kuru maya",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14256,7 +14256,7 @@
     "id": "kuru-tukenmez-kalem",
     "ad": "Kuru tükenmez kalem (katlama izi için)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14284,7 +14284,7 @@
     "id": "kuru-yaprak",
     "ad": "Kuru yaprak",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14312,7 +14312,7 @@
     "id": "kuru-yaprak-ve-agac-kabugu",
     "ad": "Kuru yaprak ve ağaç kabuğu",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14326,7 +14326,7 @@
     "id": "kuru-yaprak-ve-saman",
     "ad": "Kuru yaprak ve saman",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14368,7 +14368,7 @@
     "id": "kurutulmus-kahve-telvesi",
     "ad": "Kurutulmuş kahve telvesi",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14484,7 +14484,7 @@
     "id": "lastik-bant",
     "ad": "Lastik bant",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14498,7 +14498,7 @@
     "id": "lastik-bant-cubuk",
     "ad": "Lastik bant / çubuk",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -14966,7 +14966,7 @@
     "id": "masa-lambasi",
     "ad": "Masa lambası",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -15716,7 +15716,7 @@
     "id": "misir-nisastasi",
     "ad": "Mısır nişastası",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -15730,7 +15730,7 @@
     "id": "misir-unu",
     "ad": "Mısır unu",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -15816,7 +15816,7 @@
     "id": "mum-artiklari",
     "ad": "Mum artıkları",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -16016,7 +16016,7 @@
     "id": "naylon-corap",
     "ad": "Naylon çorap",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -16174,7 +16174,7 @@
     "id": "not-defteri",
     "ad": "Not defteri",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -16246,7 +16246,7 @@
     "id": "olgun-domates-ve-kuru-fasulye",
     "ad": "Olgun domates ve kuru fasulye",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -16524,7 +16524,7 @@
     "id": "pamuklu-tisort",
     "ad": "Pamuklu tişört (yıkanmış)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -16962,7 +16962,7 @@
     "id": "peynir-veya-sarimsak",
     "ad": "Peynir veya sarımsak (koku)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -17144,7 +17144,7 @@
     "id": "pipet-veya-kalem",
     "ad": "Pipet veya kalem",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -17258,7 +17258,7 @@
     "id": "plastik-boru-parcasi",
     "ad": "Plastik boru parçası (drenaj deliği)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -17468,7 +17468,7 @@
     "id": "powerbank-veya-uzatma",
     "ad": "Powerbank veya uzatma (iç mekan)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -17698,7 +17698,7 @@
     "id": "referans-fotograf",
     "ad": "Referans fotoğraf",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -17712,7 +17712,7 @@
     "id": "rende",
     "ad": "Rende",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -17994,7 +17994,7 @@
     "id": "saklanma-icin-saksi-parcasi",
     "ad": "Saklanma için saksı parçası",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -18170,7 +18170,7 @@
     "id": "seffaf-kapak-strec-film",
     "ad": "Şeffaf kapak / streç film",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -18268,7 +18268,7 @@
     "id": "seramik-firini-erisimi",
     "ad": "Seramik fırını erişimi (atölye)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -18478,7 +18478,7 @@
     "id": "silgi-parcasi-mantar",
     "ad": "Silgi parçası / mantar",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -18944,7 +18944,7 @@
     "id": "sizma-olmayan-zeytinyagi",
     "ad": "Sızma olmayan zeytinyağı",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -19412,7 +19412,7 @@
     "id": "sunger-parcasi",
     "ad": "Sünger parçası (yontma efekti)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -19454,7 +19454,7 @@
     "id": "suzgec",
     "ad": "Süzgeç",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -20092,7 +20092,7 @@
     "id": "topografik-harita-ciktisi",
     "ad": "Topografik harita çıktısı",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -20178,7 +20178,7 @@
     "id": "toz-seker",
     "ad": "Toz şeker",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -20374,7 +20374,7 @@
     "id": "un",
     "ad": "Un",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -20944,7 +20944,7 @@
     "id": "yazici",
     "ad": "Yazıcı",
     "arac": true,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -21156,7 +21156,7 @@
     "id": "yulaf-ezmesi",
     "ad": "Yulaf ezmesi",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -21170,7 +21170,7 @@
     "id": "yulaf-unu",
     "ad": "Yulaf unu",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -21184,7 +21184,7 @@
     "id": "yumurta",
     "ad": "Yumurta",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -21268,7 +21268,7 @@
     "id": "yun-parcasi-sunger",
     "ad": "Yün parçası / sünger",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
