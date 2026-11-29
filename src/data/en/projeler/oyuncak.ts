@@ -42,7 +42,7 @@ export const EN_OYUNCAK: Record<string, ProjeCeviri> = {
       ],
       [
         "Fit the wheels",
-        "Slide the axle through the hole. Put a little glue in one wheel's hole and tap it onto the axle end. Leave a business-card-thick gap between body and wheel, then fit the other wheel the same way. Let the glue dry 24 hours.",
+        "If you use wood slices instead of ready-made wheels with holes, first peel off the bark, mark the exact center and drill straight with a Ø6 mm bit; an off-center hole makes the car wobble. Slide the axle through the hole. Put a little glue in one wheel's hole and tap it onto the axle end. Leave a business-card-thick gap between body and wheel, then fit the other wheel the same way. Let the glue dry 24 hours.",
         "Pushed on a flat floor the car runs straight, the wheels don't rub the body and don't come off when pulled by hand.",
       ],
     ],

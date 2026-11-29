@@ -98,6 +98,7 @@ export function katalogKimligi(ad: string): string {
 // Ayrılan birleşik kalemler (ör. "LED + 220 Ω direnç" → LED ve direnç): eski kayıtlı liste/"bende var"
 // işaretleri yeni kalemlere taşınır (store.tsx). Sol: eski katalog kimliği, sağ: yeni kimlikler.
 export const BOLUNEN: Record<string, string[]> = {
+  "ahsap-tekerlek-40-mm": ["ahsap-dilim-4-6-cm"], // ad değişti (Ø40 tekerlek piyasada yok)
   "led-220-direnc": ["5-mm-led", "220-direnc"],
   "kirmizi-led-220-direnc": ["5-mm-led", "220-direnc"],
   "beyaz-led-220-direnc": ["5-mm-led", "220-direnc"],

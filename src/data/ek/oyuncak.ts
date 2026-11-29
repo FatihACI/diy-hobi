@@ -298,7 +298,7 @@ export const OYUNCAK_EK: Proje[] = [
     ozet: "İpiyle çekilince ayakları paytak paytak dönen klasik oyuncak.",
     malzemeler: [
       m("oy-co1", "Çam tahta 2 cm", "20×15 cm"),
-      m("oy-co2", "Ahşap tekerlek Ø40 mm", "2 adet"),
+      m("oy-co2", "Ahşap dilim Ø4–6 cm (veya hazır Ø40 mm tekerlek)", "2 adet"),
       m("oy-co3", "Dübel Ø6 mm", "15 cm"),
       m("oy-co4", "Pamuklu ip (kalın)", "30 cm"),
       m("oy-co5", "Ahşap boncuk (tutma ucu) Ø4 cm", "1 adet"),
@@ -316,7 +316,9 @@ export const OYUNCAK_EK: Proje[] = [
         "Gövdenin önüne delik açıp ipi bağla; gövdeden boncuğa ip boyu en fazla 22 cm olsun. Ucuna büyük boncuğu sabitle.",
       ),
     ],
-    ipuclari: ["Tekerlek deliklerini birbirine zıt yönde kaçırırsan sallanma daha belirgin olur."],
+    ipuclari: [
+      "Tekerlek deliklerini birbirine zıt yönde kaçırırsan sallanma daha belirgin olur. Dilim kullanıyorsan önce kabuğunu soy ve kenarlarını zımparala.",
+    ],
     guvenlik: [
       "18 ay altı çocuklar için çekme ipi 22 cm'yi geçmemeli ve en az 1,5 mm kalın olmalı (dolanma/boğulma riski).",
       "Tutma ucu ve tekerlekler 3,2 cm'den büyük olmalı; tekerlek ve boncuğu sert çekişte çıkmayacak şekilde tutkalla.",

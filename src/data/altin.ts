@@ -115,7 +115,7 @@ export const ALTIN_ICERIK: Record<string, Icerik> = {
       ),
       a(
         "Tekerlekleri tak",
-        "Aksı deliğe geçir. Bir tekerleğin deliğine az tutkal sür, aksın ucuna çak. Gövdeyle tekerlek arasına bir kartvizit kalınlığında boşluk bırak, diğer tekerleği aynı şekilde tak. Tutkal 24 saat kurusun.",
+        "Hazır delikli tekerlek yerine ahşap dilim kullanıyorsan önce dilimlerin kabuğunu soy, tam ortasını işaretle ve Ø6 mm uçla dik del; delik ortada değilse araba yalpalar. Aksı deliğe geçir. Bir tekerleğin deliğine az tutkal sür, aksın ucuna çak. Gövdeyle tekerlek arasına bir kartvizit kalınlığında boşluk bırak, diğer tekerleği aynı şekilde tak. Tutkal 24 saat kurusun.",
         "15 dk + 24 saat",
         "Araba düz zeminde itince düz gidiyor, tekerlekler gövdeye sürtmüyor ve elle çekince çıkmıyor.",
       ),

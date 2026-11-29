@@ -23,7 +23,8 @@ const ILK_PROJELER: Proje[] = [
     ozet: "Tek parça ahşap bloktan, dönen tekerlekli klasik oyuncak araba.",
     malzemeler: [
       m("aa1", "Çam blok 4×8×18 cm", "1 adet"),
-      m("aa2", "Ahşap tekerlek Ø40 mm", "4 adet"),
+      m("aa2", "Ahşap dilim Ø4–6 cm (veya hazır Ø40 mm tekerlek)", "4 adet"),
+      m("aa2b", "Matkap ucu Ø6 mm (dilim için)", "1 adet", true),
       m("aa3", "Ahşap dübel çubuk Ø6 mm", "30 cm"),
       m("aa4", "Su bazlı oyuncak boyası (EN 71-3)", "1 set"),
       m("aa5", "Ahşap tutkalı", "1 adet"),

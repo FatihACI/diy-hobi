@@ -1,7 +1,7 @@
 // Malzeme adlarinin Ingilizce karsiliklari (kid -> ad).
 export const EN_KATALOG: Record<string, string> = {
   "cam-blok-4-8-18-cm": "Pine block 4×8×18 cm",
-  "ahsap-tekerlek-40-mm": "Wooden wheel Ø40 mm",
+  "ahsap-dilim-4-6-cm": "Wood slice Ø4–6 cm (or a ready-made Ø40 mm wheel)",
   "ahsap-dubel-cubuk-6-mm": "Wooden dowel rod Ø6 mm",
   "su-bazli-oyuncak-boyasi-en-71-3": "Water-based toy paint (EN 71-3)",
   "ahsap-tutkali": "Wood glue",

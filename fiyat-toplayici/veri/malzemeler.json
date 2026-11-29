@@ -2555,6 +2555,24 @@
     ]
   },
   {
+    "id": "ahsap-dilim-4-6-cm",
+    "ad": "Ahşap dilim Ø4–6 cm (veya hazır Ø40 mm tekerlek)",
+    "arac": false,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "ahsap-araba"
+    ],
+    "projeler": [
+      "ahsap-araba",
+      "cekme-ordek"
+    ],
+    "satirlar": [
+      "aa2",
+      "oy-co2"
+    ]
+  },
+  {
     "id": "ahsap-halka",
     "ad": "Ahşap halka",
     "arac": false,
@@ -2600,24 +2618,6 @@
     "satirlar": [
       "epoksi-tabak-duvar-1",
       "string-art-1"
-    ]
-  },
-  {
-    "id": "ahsap-tekerlek-40-mm",
-    "ad": "Ahşap tekerlek Ø40 mm",
-    "arac": false,
-    "evde": false,
-    "altin": true,
-    "altinProjeler": [
-      "ahsap-araba"
-    ],
-    "projeler": [
-      "ahsap-araba",
-      "cekme-ordek"
-    ],
-    "satirlar": [
-      "aa2",
-      "oy-co2"
     ]
   },
   {
@@ -3751,6 +3751,24 @@
     "satirlar": [
       "duvar-boyama-7",
       "suluboya-kartpostal-4"
+    ]
+  },
+  {
+    "id": "matkap-ucu-6-mm",
+    "ad": "Matkap ucu Ø6 mm (dilim için)",
+    "arac": true,
+    "evde": false,
+    "altin": true,
+    "altinProjeler": [
+      "ahsap-araba"
+    ],
+    "projeler": [
+      "ahsap-araba",
+      "solucan-kompost"
+    ],
+    "satirlar": [
+      "aa2b",
+      "sk-eb"
     ]
   },
   {
@@ -15184,20 +15202,6 @@
     ],
     "satirlar": [
       "sf8b"
-    ]
-  },
-  {
-    "id": "matkap-ucu-6-mm",
-    "ad": "Matkap ucu Ø6 mm",
-    "arac": true,
-    "evde": false,
-    "altin": false,
-    "altinProjeler": [],
-    "projeler": [
-      "solucan-kompost"
-    ],
-    "satirlar": [
-      "sk-eb"
     ]
   },
   {

@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-11-29T04:44:51.159Z",
+  "guncelleme": "2026-11-29T04:56:28.663Z",
   "fiyatlar": {
     "matkap": [
       {
@@ -866,6 +866,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "ahsap-dilim-4-6-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 49.99,
+        "url": "https://www.trendyol.com/bfhome/4-adet-4-6-cm-dogal-ahsap-dilimleri-agac-kabugu-ile-daireler-tum-dekoratif-isler-icin-1-cm-kalinlik-p-1161220358",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "ahsap-halka": [
       {
         "magaza": "Trendyol",
@@ -1253,6 +1261,14 @@
         "magaza": "Trendyol",
         "fiyat": 46.53,
         "url": "https://www.trendyol.com/pyaar/maskeleme-bandi-kagit-bant-48mm-p-118469395",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "matkap-ucu-6-mm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 199,
+        "url": "https://www.trendyol.com/depomega/9-parca-ahsap-beton-metal-delme-matkap-ucu-5-6-8-mm-p-1115583344",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -2316,14 +2332,6 @@
         "guncelleme": "2026-11-25"
       }
     ],
-    "matkap-ucu-6-mm": [
-      {
-        "magaza": "Trendyol",
-        "fiyat": 199,
-        "url": "https://www.trendyol.com/depomega/9-parca-ahsap-beton-metal-delme-matkap-ucu-5-6-8-mm-p-1115583344",
-        "guncelleme": "2026-11-29"
-      }
-    ],
     "matkap-ucu-7-mm": [
       {
         "magaza": "Hepsiburada",
@@ -2898,6 +2906,14 @@
         "fiyat": 159.95,
         "url": "https://www.hepsiburada.com/su-zimparasi-240-kum-ince-taneli-islak-kuru-zimpara-kagidi-pm-HBC0000F7F9M4",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "zimpara-takozu": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 40,
+        "url": "https://www.trendyol.com/atlas/sunger-zimpara-120-kum-zimpara-takozu-1-adet-p-116386534",
+        "guncelleme": "2026-11-29"
       }
     ],
     "zincir-temizleme-fircasi": [
