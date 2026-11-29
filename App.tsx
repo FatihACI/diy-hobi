@@ -3,6 +3,7 @@ import { DarkTheme, DefaultTheme, NavigationContainer, NavigationState } from "@
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { StatusBar } from "expo-status-bar";
 import { useRef } from "react";
+import { useWindowDimensions } from "react-native";
 import { SafeAreaProvider, useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ikon } from "./src/components";
 import { IkonAdi } from "./src/data/types";
@@ -26,7 +27,7 @@ import { IlkAcilisUyarisi } from "./src/uyari";
 import { StoreProvider, useStore } from "./src/store";
 import { TemaProvider, useTema } from "./src/tema";
 import { DilProvider } from "./src/dil";
-import { t } from "./src/i18n";
+import { aktifDil, t } from "./src/i18n";
 import { renk } from "./src/theme";
 
 const Stack = createNativeStackNavigator<RootParams>();
@@ -43,6 +44,8 @@ const IKONLAR: Record<string, [IkonAdi, IkonAdi]> = {
 function Sekmeler() {
   // Telefonun alt navigasyon tuşları (geri/ana ekran) sekme çubuğunun üstüne binmesin
   const alt = useSafeAreaInsets().bottom;
+  // Dar ekranda (<360 dp) 5 sekme yazısı sığsın diye yazı bir punto küçülür
+  const dar = useWindowDimensions().width < 360;
   const { liste } = useStore();
   const bekleyen = Object.values(liste).filter((x) => !x.alindi).length;
   return (
@@ -60,7 +63,7 @@ function Sekmeler() {
           borderTopColor: renk.cizgi,
           backgroundColor: renk.kart,
         },
-        tabBarLabelStyle: { fontSize: 12, fontWeight: "600", marginBottom: 6 },
+        tabBarLabelStyle: { fontSize: dar ? 11 : 12, fontWeight: "600", marginBottom: 6 },
         tabBarIcon: ({ focused, color }) => (
           <Ikon name={IKONLAR[route.name][focused ? 0 : 1]} size={24} color={color} />
         ),
@@ -78,7 +81,7 @@ function Sekmeler() {
         }}
       />
       <Tab.Screen name="Favoriler" component={Favoriler} options={{ tabBarLabel: t("Favoriler") }} />
-      <Tab.Screen name="Atölyem" component={Atolye} options={{ tabBarLabel: t("Atölyem") }} />
+      <Tab.Screen name="Atölyem" component={Atolye} options={{ tabBarLabel: aktifDil() === "en" ? "Workshop" : t("Atölyem") }} />
     </Tab.Navigator>
   );
 }

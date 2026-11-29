@@ -1,7 +1,7 @@
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { useState } from "react";
 import type { LayoutChangeEvent } from "react-native";
-import { Pressable, ScrollView, Text, View } from "react-native";
+import { Pressable, ScrollView, Text, useWindowDimensions, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { AdimCizim, adimCizimVar, KAGIT_RENGI, KAGIT_YAZI, ProjeCizim } from "../cizimler";
 import { Ikon, Rozet, tl, ZorlukRozet } from "../components";
@@ -341,6 +341,8 @@ function MalzemeGrup({ baslik, liste }: { baslik: string; liste: Malzeme[] }) {
   const st = useStore();
   const fy = useFiyat();
   const [acik, setAcik] = useState<string | null>(null);
+  // Dar ekranda (<360 dp) malzeme adı sıkışmasın: "Bende var?" yalnız ikon, "Fiyat yakında" iki satıra kırılır
+  const dar = useWindowDimensions().width < 360;
   if (!liste.length) return null;
   return (
     <View style={{ marginBottom: bosluk.l }}>
@@ -372,7 +374,7 @@ function MalzemeGrup({ baslik, liste }: { baslik: string; liste: Malzeme[] }) {
                     <Text style={s.magaza}>{f.magaza} ›</Text>
                   </Pressable>
                 ) : (
-                  <Text style={[yazi.kucuk, { fontStyle: "italic" }]}>
+                  <Text style={[yazi.kucuk, { fontStyle: "italic", textAlign: "right", maxWidth: dar ? 64 : 96 }]}>
                     {m.evde ? t("Evde bulunur") : t("Fiyat yakında")}
                   </Text>
                 )}
@@ -389,9 +391,11 @@ function MalzemeGrup({ baslik, liste }: { baslik: string; liste: Malzeme[] }) {
                     size={16}
                     color={bende ? renk.ana : listede ? renk.basari : renk.yaziIkincil}
                   />
-                  <Text style={[s.bendeYazi, bende && { color: renk.ana }]}>
-                    {bende ? t("Bende") : t("Bende var?")}
-                  </Text>
+                  {!dar && (
+                    <Text style={[s.bendeYazi, bende && { color: renk.ana }]}>
+                      {bende ? t("Bende") : t("Bende var?")}
+                    </Text>
+                  )}
                 </Pressable>
               </Pressable>
               {genis &&

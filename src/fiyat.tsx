@@ -74,7 +74,10 @@ export function FiyatProvider({ children }: { children: ReactNode }) {
     const iptal = new AbortController();
     const zaman = setTimeout(() => iptal.abort(), 10000);
     try {
-      const r = await fetch(ADRES, { signal: iptal.signal, headers: { "Cache-Control": "no-cache" } });
+      // Önbelleği aşmak için başlık değil adres parametresi: "Cache-Control" başlığı web'de
+      // CORS ön kontrolüne takılıyor (raw.githubusercontent izin vermiyor), telefonda fark etmez.
+      const url = `${ADRES}${ADRES.includes("?") ? "&" : "?"}t=${Date.now()}`;
+      const r = await fetch(url, { signal: iptal.signal });
       const j = await r.json();
       if (!gecerliMi(j)) throw new Error("geçersiz fiyat dosyası");
       const yeni = { dosya: j, indirilme: Date.now() };

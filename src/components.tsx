@@ -135,7 +135,7 @@ export function ProjeKart({ p, onPress, yatay }: { p: Proje; onPress: () => void
         </View>
       </View>
       <View style={{ padding: bosluk.m, gap: 6 }}>
-        <Text style={yazi.altBaslik} numberOfLines={1}>
+        <Text style={yazi.altBaslik} numberOfLines={2}>
           {p.ad}
         </Text>
         <Text style={yazi.kucuk} numberOfLines={2}>

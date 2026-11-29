@@ -24,7 +24,8 @@ test("Atölyem'den dil değiştirilir", async () => {
   expect((await screen.findAllByText("My Workshop")).length).toBeGreaterThan(0);
   await fireEvent.press(screen.getAllByText("Categories").at(-1)!);
   expect(await screen.findByText(EN_KATEGORI.elektronik.ad)).toBeTruthy();
-  await fireEvent.press(screen.getAllByText("My Workshop").at(-1)!);
+  // İngilizcede sekme yazısı kısa: "Workshop" (ekran başlığı "My Workshop")
+  await fireEvent.press(screen.getAllByText("Workshop").at(-1)!);
   await fireEvent.press(await screen.findByText("Türkçe"));
   expect((await screen.findAllByText("Atölyem")).length).toBeGreaterThan(0);
 });
