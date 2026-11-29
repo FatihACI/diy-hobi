@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-11-29T08:17:22.610Z",
+  "guncelleme": "2026-11-29T08:21:19.892Z",
   "fiyatlar": {
     "matkap": [
       {
@@ -1128,6 +1128,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "drenaj-filesi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 300,
+        "url": "https://www.trendyol.com/trendbahce/1-mt-x-10-mt-sulzer-kumas-sera-taban-yabani-ot-ortusu-jut-peyzaj-uygulama-yer-malc-naylonu-p-863627174",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "drenaj-tasi": [
       {
         "magaza": "Trendyol",
@@ -1166,6 +1174,14 @@
         "fiyat": 145,
         "url": "https://www.hepsiburada.com/bts-12241-marangoz-gonye-30-cm-pm-HB00000GP6N6",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "gonye-testere": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 599,
+        "url": "https://www.trendyol.com/magnotto/acili-gonye-kesim-testeresi-japon-testere-gonyeli-kesim-aparati-plastik-cita-laminat-parke-supurgelik-strafor-hassas-kesmek-icin-testere-seti-alet-cerceve-ahsap-90-45-derece-marangoz-hobi-aparati-p-1218578731",
+        "guncelleme": "2026-11-29"
       }
     ],
     "guclu-yapistirici": [
@@ -1286,6 +1302,14 @@
         "fiyat": 213.34,
         "url": "https://www.trendyol.com/cecen-home/2-adet-hasir-jut-ip-kalin-halat-cap-kalinlik-6mm-uzunluk-boy-10mt-p-713576096",
         "guncelleme": "2026-11-27"
+      }
+    ],
+    "kalin-mukavva": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 299,
+        "url": "https://www.trendyol.com/boxmaster-kolikapinda/duz-seperator-ara-karton-oluklu-mukavva-kraft-tek-oluk-50x70cm-3mm-p-1035296044",
+        "guncelleme": "2026-11-29"
       }
     ],
     "kapakli-cam-kavanoz": [
@@ -1624,6 +1648,14 @@
         "guncelleme": "2026-11-27"
       }
     ],
+    "su-gecirmez-vernik": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 299.9,
+        "url": "https://www.trendyol.com/akfix/glossy-clear-coat-ic-ve-dis-mekanlara-uygun-parlak-sprey-vernik-400-ml-1-adet-p-1080579435",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "taki-yapistiricisi": [
       {
         "magaza": "Trendyol",
@@ -1784,6 +1816,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "0702-0802-fircasiz-motor": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 1449.14,
+        "url": "https://www.trendyol.com/feetech/fpv-yarisi-icin-t-motor-m1103-8000kv-2-3s-fircasiz-motor-p-1088028897",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "1-24-olcek-otomobil-maketi": [
       {
         "magaza": "Trendyol",
@@ -1848,11 +1888,27 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "1s-lipo-pil-300-450-mah": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 345,
+        "url": "https://www.trendyol.com/sertec/lipo-polimer-502535-450mah-3-7v-li-plymer-pil-p-896315288",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "1s-lipo-sarj-cihazi": [
       {
         "magaza": "Trendyol",
         "fiyat": 209.88,
         "url": "https://www.trendyol.com/robotistan/tp4056-type-c-1s-3-7v-lipo-li-ion-pil-sarj-devresi-p-114917488",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "1s-ucus-kontrol-karti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 2199.05,
+        "url": "https://www.trendyol.com/robotistan/f4v3s-lc-inav-betaflight-ucus-kontrol-karti-p-1053977263",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -2000,6 +2056,22 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "acik-halka-6-mm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 218.45,
+        "url": "https://www.trendyol.com/hedef-bijuteri/25gr-nikel-gumus-renk-6mm-metal-taki-yapim-halkasi-klips-halka-400-adet-p-148195444",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "agizli-metal-kap": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 320,
+        "url": "https://www.trendyol.com/torna-turk/tornaturk-seramik-dokum-canak-pota-no-1-altin-eritme-potasi-5-5cm-p-815216191",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "ahsap-boyasi": [
       {
         "magaza": "Trendyol",
@@ -2040,6 +2112,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "ahsap-cita-5-mm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 160,
+        "url": "https://www.trendyol.com/degerli-hobi/ahsap-bambu-tasarim-maket-cubuklari-5-mm-30-cm-60-adet-p-923149409",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "ahsap-cubuk-100-cm": [
       {
         "magaza": "Trendyol",
@@ -2057,6 +2137,14 @@
       }
     ],
     "ahsap-cubuk-60-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 259,
+        "url": "https://www.trendyol.com/marangozi/15mm-1-5cm-5-adet-60cm-yuvarlak-ahsap-cubuk-makrome-cita-sopa-p-780980652",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "ahsap-dubel-cubuk-18-mm-veya-metal-kanca": [
       {
         "magaza": "Trendyol",
         "fiyat": 259,
@@ -2104,6 +2192,14 @@
         "guncelleme": "2026-11-27"
       }
     ],
+    "ahsap-kasik": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 349.9,
+        "url": "https://www.trendyol.com/ulgenev/3-lu-bambu-kayin-tahta-kasik-seti-pilav-sos-servis-ve-mama-kasigi-ahsap-mutfak-seti-ceyizlik-p-979284838",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "ahsap-kesme-tahtasi": [
       {
         "magaza": "Trendyol",
@@ -2133,6 +2229,22 @@
         "magaza": "Trendyol",
         "fiyat": 317.6,
         "url": "https://www.trendyol.com/freed-tools/16-parca-hss-matkap-ucu-seti-beton-ahsap-metal-delme-p-1135090451",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "ahsap-raf-tahtasi-40-15-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "ahsap-tahta-18-mm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -2264,6 +2376,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "akrilik-minyatur-boyasi-seti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 383.76,
+        "url": "https://www.trendyol.com/rich/master-mix-akrilik-boya-seti-12-li-p-40574028",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "akrilik-veya-pamuk-ip": [
       {
         "magaza": "Trendyol",
@@ -2304,6 +2424,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "akvaryum-40-60-l": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 3250,
+        "url": "https://www.trendyol.com/ikizlerakvaryum/akvaryum-50-cm-beyaz-renk-p-343033019",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "akvaryum-cakili": [
       {
         "magaza": "Trendyol",
@@ -2342,11 +2470,27 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "akvaryuma-uygun-pigment": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 127,
+        "url": "https://www.trendyol.com/power-time-epoxy/opak-transparan-sivi-pigment-boya-30-gram-mavi-epoksi-icin-p-75705163",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "alkol": [
       {
         "magaza": "Hepsiburada",
         "fiyat": 219,
         "url": "https://www.hepsiburada.com/lepus-kimya-izo-propil-alkol-ipa-c3h70h-99-9-saflik-1-lt-pm-HBC00006QLZUB",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "altigen-tornavida-seti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 187.6,
+        "url": "https://www.trendyol.com/kitchen-beauty/ozel-kutulu-25-parca-mini-tornavida-seti-profesyonel-masa-telefon-gozluk-saat-tamir-seti-yidiz-p-891141375",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -2390,6 +2534,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "aquasoil-veya-inert-kum": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 255,
+        "url": "https://www.trendyol.com/genel-markalar/beyaz-akvaryum-tasi-1-kg-dogal-dekoratif-akvaryum-cakili-3-8-mm-akvaryum-taban-tasi-tatli-ve-tuzlu-su-uyumlu-beyaz-dogal-tas-p-1178023721",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "ara-boncuk": [
       {
         "magaza": "Hepsiburada",
@@ -2411,6 +2563,14 @@
         "magaza": "Trendyol",
         "fiyat": 449.72,
         "url": "https://www.trendyol.com/revive/artemia-yumurtasi-acik-50-gr-p-1145072472",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "artik-ihlamur-tahtasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 510.6,
+        "url": "https://www.trendyol.com/kuriswood/30x20x-2-cm-ihlamur-levha-ahsap-oymacilik-p-1181071517",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -2630,11 +2790,27 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "baslangic-seviyesi-ahsap-gemi-kiti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 899,
+        "url": "https://www.trendyol.com/eslazerkesim/ahsap-yelkenli-gemi-maketi-kendin-yap-diy-dekoratif-kit-3d-puzzle-41cm-p-1142603260",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "basli-civi-2-cm": [
       {
         "magaza": "Trendyol",
         "fiyat": 149.9,
         "url": "https://www.trendyol.com/konur-store/tel-civi-basli-2-cm-250-gram-p-361366907",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "bassiz-maket-kibrit-copu": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 94.05,
+        "url": "https://www.trendyol.com/lino/ahsap-kibrit-copu-renkli-rbz035-p-47057606",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -2806,6 +2982,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "boncuk-ipi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 32.99,
+        "url": "https://www.trendyol.com/factorial/30-metre-seffaf-olta-misinasi-cok-amacli-balik-tutma-ipi-misina-fonksiyonel-tasarim-estetik-gorunum-p-971388458",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "boncuk-ve-pul": [
       {
         "magaza": "Trendyol",
@@ -2918,6 +3102,22 @@
         "guncelleme": "2026-11-27"
       }
     ],
+    "cakma-seti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 499.9,
+        "url": "https://www.trendyol.com/zephoo/kemer-delme-pense-seti-ve-percin-pensesi-100-adet-percin-dahil-deri-kumas-kemer-canta-ayakkabi-delme-ve-percinleme-aparati-profesyonel-tamir-ve-hobi-seti-p-1151309861",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "cam": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 50,
+        "url": "https://www.trendyol.com/genel-markalar/seha-pleksi-akrilik-3-mm-levha-seffaf-kalinlik-tum-ebatlar-icin-gecerlidir-p-679153989",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "cam-bilye": [
       {
         "magaza": "Hepsiburada",
@@ -2955,6 +3155,14 @@
         "magaza": "Trendyol",
         "fiyat": 202,
         "url": "https://www.trendyol.com/hibana/ahsap-standli-yuvarlak-seffaf-kapak-luks-kek-fanus-p-1164303293",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "cam-kap": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 270,
+        "url": "https://www.trendyol.com/pasabahce/kucuk-botanica-cam-fanus-kucuk-boy-8x10cm-p-90264287",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -3007,6 +3215,22 @@
       }
     ],
     "cam-tahta-2-15-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "cam-tahta-2-25-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "cam-tahta-2-cm": [
       {
         "magaza": "Trendyol",
         "fiyat": 550,
@@ -3214,6 +3438,22 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "co-difuzoru": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 1132,
+        "url": "https://www.trendyol.com/jbl/proflora-taifun-glass-mini-co2-difuzoru-p-1234054449",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "cocuk-makasi": [
+      {
+        "magaza": "Hepsiburada",
+        "fiyat": 300,
+        "url": "https://www.hepsiburada.com/chichi-plastik-sapli-terzi-makasi-10-inc-25-cm-gl130-pm-HBC00000ZQSL0",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "comlek-carki": [
       {
         "magaza": "Trendyol",
@@ -3334,6 +3574,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "dekoratif-kum-veya-yosun": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 74.95,
+        "url": "https://www.trendyol.com/royall-craft/beyaz-akvaryum-kumu-dekoratif-balik-akvaryumu-susleme-kumlari-500-gr-p-1065812342",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "dekoratif-tas": [
       {
         "magaza": "Trendyol",
@@ -3414,6 +3662,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "delinmemis-dogal-tas": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 46.25,
+        "url": "https://www.trendyol.com/genel-markalar/kristal-kuvars-dogal-tas-ham-uc-p-121382789",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "delme-zimbasi": [
       {
         "magaza": "Trendyol",
@@ -3438,6 +3694,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "depron-xps-kopuk-6-mm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 140,
+        "url": "https://www.trendyol.com/europiyer/fotoblok-alternatifi-33x60-cm-xps-maket-plaka-levhasi-15-mm-kalinlik-1-adet-p-70908122",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "depron-xps-kopuk-levha-3-6-mm": [
       {
         "magaza": "Hepsiburada",
@@ -3451,6 +3715,14 @@
         "magaza": "Trendyol",
         "fiyat": 499,
         "url": "https://www.trendyol.com/ipekbazaar/full-vejetal-vaketa-parca-deri-a5-14-8x21-cm-deri-hobi-icin-desene-ve-boyamaya-uygun-hakiki-deri-p-311971979",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "deri-bagcik": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 199,
+        "url": "https://www.trendyol.com/welmg/deri-kaucuk-kolye-ipi-kahverengi-56-cm-uzunluk-3-adet-kolye-ipi-p-1223031555",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -3668,6 +3940,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "dis-cephe-ahsap-boyasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 549.9,
+        "url": "https://www.trendyol.com/decoboya/deco-silikonlu-dis-cephe-duvar-boyasi-3-kg-beyaz-p-273863581",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "dis-mekan-kontrplak-15-mm": [
       {
         "magaza": "Trendyol",
@@ -3817,6 +4097,14 @@
         "magaza": "Trendyol",
         "fiyat": 199.9,
         "url": "https://www.trendyol.com/soillium/cift-tarafli-yapiskanli-gecmeli-klips-seffaf-duvar-asma-kancasi-5-cift-esya-sabitleme-kanca-askisi-p-970190028",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "duvara-asilabilir-yarim-kure-cam": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 270,
+        "url": "https://www.trendyol.com/pasabahce/kucuk-botanica-cam-fanus-kucuk-boy-8x10cm-p-90264287",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -4092,6 +4380,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "forstner-uc-12-mm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 358.26,
+        "url": "https://www.trendyol.com/senbang/4-lu-forstner-ahsap-delme-matkap-ucu-seti-14-16-18-20-mm-mdf-sunta-laminat-delik-acma-ucu-p-1193421751",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "fosforlu-veya-sedefli-pigment": [
       {
         "magaza": "Trendyol",
@@ -4106,6 +4402,14 @@
         "fiyat": 149,
         "url": "https://www.trendyol.com/knt/bisiklet-fren-teli-2-li-ic-ve-dis-p-108457945",
         "guncelleme": "2026-11-27"
+      }
+    ],
+    "frenli-tekerlek": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 181.71,
+        "url": "https://www.trendyol.com/karapolat/50-mm-doner-tablali-bilyali-frenli-mobilya-tekeri-masa-dolap-sehpa-tekeri-p-1156958235",
+        "guncelleme": "2026-11-29"
       }
     ],
     "genis-agizli-cam-kase": [
@@ -4204,6 +4508,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "gizli-raf-konsolu": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 340.86,
+        "url": "https://www.trendyol.com/venon/2-adet-metal-puante-20-cm-beyaz-lazer-kesim-raf-alti-tutucu-l-kose-konsol-raf-tutucu-p-993665525",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "gliserin": [
       {
         "magaza": "Trendyol",
@@ -4268,6 +4580,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "hali-bitkisi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 632.47,
+        "url": "https://www.trendyol.com/ayizi/hydrocotyle-verticillata-ozel-tur-kolay-akvaryum-bitkisi-1-saksi-canli-bitki-p-1220251117",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "hali-veya-kaymaz-kece": [
       {
         "magaza": "Trendyol",
@@ -4281,6 +4601,14 @@
         "magaza": "Trendyol",
         "fiyat": 179.4,
         "url": "https://www.trendyol.com/fujin/s-split-ring-halka-no-3-p-32739351",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "halka-sarma-ipligi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 299,
+        "url": "https://www.trendyol.com/dm-dikismarket/oltali-120no-dikis-ipi-makina-ipi-5000mt-2-adet-ip-siyah-beyaz-p-1053110378",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -4436,12 +4764,28 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "hazir-terraryum": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 669.99,
+        "url": "https://www.trendyol.com/racoonco/komple-set-teraryum-kiti-cam-akvaryum-dahil-kullanim-kilavuzu-dogal-sukulent-kendin-yap-p-1197623742",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "hc-sr501-pir-sensor": [
       {
         "magaza": "Trendyol",
         "fiyat": 91.18,
         "url": "https://www.trendyol.com/arduino-projeleri/pir-hareket-sensoru-hc-sr501-p-92367244",
         "guncelleme": "2026-11-27"
+      }
+    ],
+    "hidroponik-besin-solusyonu": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 599,
+        "url": "https://www.trendyol.com/guneydogutopraksiztarim/hidroponik-cilek-besini-1-litre-a-ve-b-besini-topraksiz-tarim-tarim-bakanlikgi-onayli-p-99527208",
+        "guncelleme": "2026-11-29"
       }
     ],
     "higrometre": [
@@ -4453,6 +4797,14 @@
       }
     ],
     "hindistan-cevizi-lifi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 269,
+        "url": "https://www.trendyol.com/sukulentistanbul/hindistan-cevizi-torfu-cocopeat-tugla-blok-10-litre-p-882802419",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "hindistan-cevizi-lifi-astar": [
       {
         "magaza": "Trendyol",
         "fiyat": 269,
@@ -4481,6 +4833,14 @@
         "magaza": "Trendyol",
         "fiyat": 632.47,
         "url": "https://www.trendyol.com/ayizi/hydrocotyle-verticillata-ozel-tur-kolay-akvaryum-bitkisi-1-saksi-canli-bitki-p-1220251117",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "hortum-fircasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 249,
+        "url": "https://www.trendyol.com/my-brusher/5-li-akvaryum-mini-boru-filtre-temizleme-fircasi-seti-hortum-filtre-girisi-cikisi-ve-dar-alan-temizligi-p-1159104579",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -4530,6 +4890,14 @@
         "fiyat": 259.57,
         "url": "https://www.hepsiburada.com/hazir-olta-igne-seti-karbon-celik-4-numara-halkali-olta-kancasi-igne-seti-klipsli-firdondu-pm-HBC0000ADWHWX",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "igneli-civi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 35.9,
+        "url": "https://www.trendyol.com/yfhobi/30-adet-20-mm-nikel-kaplama-top-basli-duz-taki-civisi-bijuteri-top-basli-igne-tel-0-50mm-p-1050194379",
+        "guncelleme": "2026-11-29"
       }
     ],
     "ihlamur-pano-30-30-cm": [
@@ -4593,6 +4961,14 @@
         "magaza": "Trendyol",
         "fiyat": 165,
         "url": "https://www.trendyol.com/genel-markalar/dogal-volkanik-pomza-tasi-10-l-5-kg-saksi-drenaj-tasi-peyzaj-tasi-8-16-mm-p-1176847666",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "ince-fiber-kumas": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 199.99,
+        "url": "https://www.trendyol.com/euroluxe/metrelik-ince-kece-kumas-kece-1-mm-aktivite-kecesi-renkli-kece-el-isi-kecesi-1-metre-100cmx100cm-p-936292714",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -4764,6 +5140,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "islenmemis-ahsap-tahta": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "islenmemis-cam-tahta-15-mm": [
       {
         "magaza": "Trendyol",
@@ -4873,6 +5257,14 @@
         "magaza": "Trendyol",
         "fiyat": 128.94,
         "url": "https://www.trendyol.com/tek-is/plastik-kablo-bagi-cirt-kelepce-set-100-150-250-x-2-5-mm-siyah-20-x-3-60-adet-p-305736147",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "kablo-metal-dedektoru": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 198,
+        "url": "https://www.trendyol.com/sgs/sgs726-temassiz-isikli-kablo-voltaj-test-elektrik-kacak-dijital-kontrol-kalemi-cihazi-p-964682490",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -5004,6 +5396,22 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "kalin-orta-ip": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 163.2,
+        "url": "https://www.trendyol.com/kuzey-halat/4-mm-20-metre-uzunlugunda-100-polyester-iskota-halat-bayrak-branda-kamp-ipi-tekne-halati-hamak-salincak-ipi-p-1205396704",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "kalin-tel-halka-1-2-mm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 135,
+        "url": "https://www.trendyol.com/ebma-hobi/yayli-metal-halka-40-mm-4-adet-altin-rengi-p-751992485",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "kalin-yumusak-deri-2-mm": [
       {
         "magaza": "Trendyol",
@@ -5025,6 +5433,14 @@
         "magaza": "Trendyol",
         "fiyat": 199.99,
         "url": "https://www.trendyol.com/gazzal/chunky-100-merino-yun-kalin-orgu-ipi-50-gr-77-m-kazak-hirka-bere-atki-ipi-1-adet-150-p-1199828237",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "kamis-sehpasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 125,
+        "url": "https://www.trendyol.com/remixon/captain-kamis-ayagi-plastik-vidali-plastik-1ad-cok-renkli-1pk-p-62932423",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -5164,6 +5580,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "kasik-oyma-bicagi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 1001,
+        "url": "https://www.trendyol.com/genel-markalar/ahsap-oyma-iskarpela-alet-seti-kasik-heykel-kuksa-oval-duz-oyma-yontma-kivrik-bicagi-4lu-p-670299105",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "kati-sabun-kalibi": [
       {
         "magaza": "Trendyol",
@@ -5212,12 +5636,28 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "kayin-lata-4-4-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 150,
+        "url": "https://www.trendyol.com/alyones/4cm-x-4cm-x-100cm-cam-agaci-citasi-ahsap-cubuk-cok-amacli-cita-p-749746986",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "kaymaz-kece-ayak": [
       {
         "magaza": "Hepsiburada",
         "fiyat": 119,
         "url": "https://www.hepsiburada.com/kacar-yapiskanli-mobilya-masa-sandalye-parke-zemin-ayak-koruyucu-kaydirmaz-kecesi-20-mm-100-lu-paket-pm-HBC000077DC1I",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "kaymaz-plastik-file": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 399,
+        "url": "https://www.trendyol.com/cotto-home/hali-alti-kaydirmaz-ped-kayma-onleyici-tutucu-bant-hali-tutma-aparati-hali-kilim-zemin-sabitleyici-p-1139484551",
+        "guncelleme": "2026-11-29"
       }
     ],
     "kaz-veya-tavus-kusu-tuyu-sapi": [
@@ -5388,6 +5828,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "kitap-halkasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 75,
+        "url": "https://www.trendyol.com/sem-aksesuar/yayli-yuvarlak-halka-canta-baglanti-ve-aksesuar-halkasi-10-adet-p-1196972636",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "klipsli-firdondu": [
       {
         "magaza": "Trendyol",
@@ -5516,6 +5964,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "kopuk-veya-balsa-govde-malzemesi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 381.6,
+        "url": "https://www.trendyol.com/genel-markalar/balsa-levha-4-mm-10x100-cm-p-744321191",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "kor-uclu-nakis-ignesi": [
       {
         "magaza": "Trendyol",
@@ -5529,6 +5985,14 @@
         "magaza": "Trendyol",
         "fiyat": 299,
         "url": "https://www.trendyol.com/setekshome/3-rayli-kornis-perde-rayi-kaliteli-saglam-ambalaj-2-metre-p-883841460",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "kose-dikmesi-5-5-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 349,
+        "url": "https://www.trendyol.com/agac/silinmis-sedir-ahsap-kereste-5x5x300cm-p-942500289",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -5610,6 +6074,14 @@
         "fiyat": 179,
         "url": "https://www.hepsiburada.com/yigit-aksesuar-100-adet-gold-dorika-boncuk4-mm-ara-aparati-pm-HBC00000YWLTG",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "kucuk-bitki": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 186.2,
+        "url": "https://www.trendyol.com/genel-markalar/ask-merdiveni-fujer-nephrolepis-exaltata-egrelti-otu-15-cm-saksi-30-cm-uzunluk-p-53678138",
+        "guncelleme": "2026-11-29"
       }
     ],
     "kucuk-cakil": [
@@ -5716,6 +6188,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "kucuk-yaprakli-bitkiler": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 186.2,
+        "url": "https://www.trendyol.com/genel-markalar/ask-merdiveni-fujer-nephrolepis-exaltata-egrelti-otu-15-cm-saksi-30-cm-uzunluk-p-53678138",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "kuf-onleyici-boya": [
       {
         "magaza": "Trendyol",
@@ -5745,6 +6225,14 @@
         "magaza": "Trendyol",
         "fiyat": 161,
         "url": "https://www.trendyol.com/viktoria/kumas-boyasi-siyah-2-paket-fiske-sabitleme-1paket-p-32876824",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "kumas-sertlestirici-sprey": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 281.96,
+        "url": "https://www.trendyol.com/rossmann/domol-2-si-1-arada-camasir-kolasi-utu-yardimcisi-sprey-500-ml-p-729865287",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -5828,6 +6316,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "kursun-agirlik": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/bsr-lastik-market/yapistirma-balans-kursunu-galvaniz-sac-uzeri-mavi-genis-bantli-40-adet-net-2-4kg-5-5-gr-p-792771420",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "kursun-salma-agirligi": [
       {
         "magaza": "Trendyol",
@@ -5852,6 +6348,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "kurumus-kutuk-dilimi-30-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 444,
+        "url": "https://www.trendyol.com/kasnem/kavak-kontrplak-12-mm-kalinlik-21-00-x-29-70-1-adet-p-1087147087",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "kurutulmus-cicek": [
       {
         "magaza": "Trendyol",
@@ -5873,6 +6377,14 @@
         "magaza": "Trendyol",
         "fiyat": 114,
         "url": "https://www.trendyol.com/ozcan-ambalaj/kus-tuyu-beyaz-100-lu-diger-parti-malzemeleri-diger-parti-malzemeleri-p-101167272",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "kutuk-dilimi-veya-kontrplak-daire-30-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 444,
+        "url": "https://www.trendyol.com/kasnem/kavak-kontrplak-12-mm-kalinlik-21-00-x-29-70-1-adet-p-1087147087",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -6004,6 +6516,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "makara-yagi-ve-gresi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 189.9,
+        "url": "https://www.trendyol.com/paparca/philips-espresso-kahve-makineleri-ile-uyumlu-silikonlu-nsf-gres-yagi-5gr-p-1183383311",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "makas-veya-maket-bicagi": [
       {
         "magaza": "Trendyol",
@@ -6036,6 +6556,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "maket-cilasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 319,
+        "url": "https://www.trendyol.com/genel-markalar/pasta-cila-polisaj-parlatma-sunger-post-ve-cirt-taban-seti-p-121369881",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "maket-cim-tozu": [
       {
         "magaza": "Trendyol",
@@ -6049,6 +6577,14 @@
         "magaza": "Trendyol",
         "fiyat": 74.9,
         "url": "https://www.trendyol.com/neptunstore/yapay-cim-a4-20x30-cm-maket-teraryum-diorama-ve-dekoratif-hobi-cimi-proje-zemin-cimi-p-1185839978",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "maket-duvar-kagidi-desenli-kagit": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 280,
+        "url": "https://www.trendyol.com/flying-tiger-copenhagen/cok-renkli-150-adet-origami-kagidi-p-1077973693",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -6132,12 +6668,84 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "masif-ahsap-blok": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 510.6,
+        "url": "https://www.trendyol.com/kuriswood/30x20x-2-cm-ihlamur-levha-ahsap-oymacilik-p-1181071517",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "masif-cam-tahta-60-20-4-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "masif-cita-1-5-6-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 650,
+        "url": "https://www.trendyol.com/ahsap/3-cm-x-8-cm-x-150-cm-silinmis-cam-cita-tahta-taslak-kereste-ve-blok-1-adet-p-356796451",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "masif-sert-agac-35-22-2-cm": [
       {
         "magaza": "Trendyol",
         "fiyat": 855.36,
         "url": "https://www.trendyol.com/woodlife/kayin-ahsap-plaka-1-sinif-masif-panel-eni-30cm-boyu-50cm-kalinligi-18mm-p-106465264",
         "guncelleme": "2026-11-27"
+      }
+    ],
+    "masif-sert-agac-4-6-15-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 510.6,
+        "url": "https://www.trendyol.com/kuriswood/30x20x-2-cm-ihlamur-levha-ahsap-oymacilik-p-1181071517",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "masif-tahta-2-12-15-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "masif-tahta-2-12-80-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "masif-tahta-2-15-35-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "masif-tahta-3-30-30-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "masif-tahta-30-25-cm-2-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
       }
     ],
     "mat-ahsap-vernik": [
@@ -6196,6 +6804,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "mavi-macun-veya-renkli-recine": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 339,
+        "url": "https://www.trendyol.com/arcmarin-kimya-ve-denizcilik-hirdavat/arc-art-deniz-efekti-sanatsal-kaplama-tuval-ince-dokum-seffaf-epoksi-recine-0-5-litre-set-p-329766866",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "mavi-pigment": [
       {
         "magaza": "Trendyol",
@@ -6217,6 +6833,38 @@
         "magaza": "Trendyol",
         "fiyat": 449,
         "url": "https://www.trendyol.com/samaksesuar/supla-levha-6-adet-3-mm-ham-mdf-30-x40-cm-p-836624365",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "mdf-taban-20-30-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 187,
+        "url": "https://www.trendyol.com/baytuval/40x60-cm-mdf-levha-3-mm-p-12719009",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "mdf-taban-60-120-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 187,
+        "url": "https://www.trendyol.com/baytuval/40x60-cm-mdf-levha-3-mm-p-12719009",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "melamin-veya-mdf-kalip": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 444,
+        "url": "https://www.trendyol.com/kasnem/kavak-kontrplak-12-mm-kalinlik-21-00-x-29-70-1-adet-p-1087147087",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "mermer-veya-granit-altlik": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 379,
+        "url": "https://www.trendyol.com/saban/20x30cm-siyah-mermer-gorunumlu-cam-kesme-tahtasi-p-49140428",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -6532,6 +7180,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "naylon-astar": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 300,
+        "url": "https://www.trendyol.com/trendbahce/1-mt-x-10-mt-sulzer-kumas-sera-taban-yabani-ot-ortusu-jut-peyzaj-uygulama-yer-malc-naylonu-p-863627174",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "naylon-ortu": [
       {
         "magaza": "Trendyol",
@@ -6700,6 +7356,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "paletli-robot-sasi-kiti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 934.99,
+        "url": "https://www.trendyol.com/genel-markalar/arduino-uyumlu-4wd-black-mamba-robot-platformu-palet-tekerlekli-tank-sasesi-arazi-robot-kiti-p-1105326881",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "pamuk-amigurumi-ipi": [
       {
         "magaza": "Trendyol",
@@ -6780,6 +7444,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "panel-line-wash": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 395.9,
+        "url": "https://www.trendyol.com/vallejo/70644-18-ml-sand-primer-mecha-color-astar-model-boyasi-p-1096025014",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "paracord-550": [
       {
         "magaza": "Trendyol",
@@ -6825,6 +7497,14 @@
         "magaza": "Trendyol",
         "fiyat": 270,
         "url": "https://www.trendyol.com/mywarehouse/2-adet-paslanmaz-celik-mama-ve-su-kabi-alt-taban-16-cm-250-ml-8-oz-p-816916498",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "paslanmaz-celik-veya-plastik-izgara": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 195,
+        "url": "https://www.trendyol.com/genel-markalar/agac-sapli-30x40-cm-izgara-teli-p-129400956",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -6921,6 +7601,14 @@
         "magaza": "Trendyol",
         "fiyat": 490,
         "url": "https://www.trendyol.com/sutest/havuz-suyu-olcum-ph-klor-test-kiti-p-107551973",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "pigment-tozu": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 460,
+        "url": "https://www.trendyol.com/mh-toys/12-renk-su-bazli-pigment-seti-504-gr-tas-tozu-boyasi-cimento-boyasi-alci-boyasi-seramik-tozu-boyasi-p-1141311557",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -7044,6 +7732,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "plastik-file-tul": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 17.18,
+        "url": "https://www.trendyol.com/zeymerade/beyaz-iran-grek-tul-nisan-ceyiz-bohca-kapi-dogum-gunu-konvoy-parti-dekor-susleme-1-metre-en-70cm-p-1083499433",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "plastik-ic-saksi": [
       {
         "magaza": "Trendyol",
@@ -7065,6 +7761,14 @@
         "magaza": "Trendyol",
         "fiyat": 74.9,
         "url": "https://www.trendyol.com/streak/bisiklet-tekerlek-lastik-sokme-acma-aparati-levyesi-teker-cikarma-p-1200250079",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "plastik-tava": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 350,
+        "url": "https://www.trendyol.com/set/rulo-firca-icin-boyama-kabi-boya-teknesi-p-865785413",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -7212,6 +7916,22 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "raf-tahtasi-1-5-8-35-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "raf-tahtasi-2-15-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 550,
+        "url": "https://www.trendyol.com/alyones/1-adet-2-5x15x150-cm-silinmis-kereste-ahsap-cam-tahta-p-460184648",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "raf-ve-konsol": [
       {
         "magaza": "Trendyol",
@@ -7233,6 +7953,14 @@
         "magaza": "Trendyol",
         "fiyat": 189.9,
         "url": "https://www.trendyol.com/amentes/10-lu-dekoratif-bambu-oda-kokusu-cubugu-dogal-rattan-reed-diffuser-yedek-cubuk-p-1205440031",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "ray-civisi-ve-kucuk-cekic": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 199,
+        "url": "https://www.trendyol.com/5n-vera/tablo-ve-cerceve-asma-seti-100-gr-cekic-20-adet-celik-beton-civisi-duvar-saat-resim-ayna-ve-dekorasyon-icin-montaj-seti-p-1193741790",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -7322,6 +8050,14 @@
         "fiyat": 170.18,
         "url": "https://www.trendyol.com/rodevino/10-adet-rgb-led-5mm-seffaf-katot-ortak-eksi-4-bacakli-katod-arduino-raspberry-p-902612632",
         "guncelleme": "2026-11-27"
+      }
+    ],
+    "ripstop-naylon-veya-mylar": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 299.9,
+        "url": "https://www.trendyol.com/renk-tekstil/metrelik-kamuflaj-kumas-ripstop-orijinal-askeri-kumas-arac-cadiri-branda-av-kiyafetleri-p-922125983",
+        "guncelleme": "2026-11-29"
       }
     ],
     "rulo-uzatma-sapi": [
@@ -7468,6 +8204,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "seffaf-plastik-kapak": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 50,
+        "url": "https://www.trendyol.com/genel-markalar/seha-pleksi-akrilik-3-mm-levha-seffaf-kalinlik-tum-ebatlar-icin-gecerlidir-p-679153989",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "seffaf-pleksi-3-mm": [
       {
         "magaza": "Trendyol",
@@ -7508,11 +8252,27 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "seramik-karo-veya-metal-tepsi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 450,
+        "url": "https://www.trendyol.com/mozaikristal/hobi-ve-sanatsal-calismalar-icin-25x25-c-kahve-31-5x31-5cm-fileli-cam-mozaik-1-file-karo-fiyati-p-1087327839",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "serit-metre": [
       {
         "magaza": "Trendyol",
         "fiyat": 134.9,
         "url": "https://www.trendyol.com/ikon-tools/serit-metre-3m-x-16mm-profesyonel-olcu-metresi-dayanikli-govde-kilitli-mekanizma-hassas-olcum-p-1136294732",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "sert-agac-tahta": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 510.6,
+        "url": "https://www.trendyol.com/kuriswood/30x20x-2-cm-ihlamur-levha-ahsap-oymacilik-p-1181071517",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -7545,6 +8305,14 @@
         "magaza": "Trendyol",
         "fiyat": 108,
         "url": "https://www.trendyol.com/oem/sg90-mini-servo-p-838850608",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "shade-wash-boyasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 395.9,
+        "url": "https://www.trendyol.com/vallejo/70644-18-ml-sand-primer-mecha-color-astar-model-boyasi-p-1096025014",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -7628,11 +8396,27 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "silikon-amortisor-yagi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 400,
+        "url": "https://www.trendyol.com/hybrid/10wfork-oil-amortisor-yagi-p-870054209",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "silikon-duzeltme-spatulasi": [
       {
         "magaza": "Trendyol",
         "fiyat": 199.9,
         "url": "https://www.trendyol.com/nelerbulurum/3-u-1-arada-silikon-sokme-ve-sekillendirme-aparati-derz-kaziyici-spatula-fayans-derz-temizleme-mutfak-banyo-silikon-cekme-ve-duzeltme-aleti-4-yedek-uclu-p-1224880000",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "silikon-halka": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 179,
+        "url": "https://www.trendyol.com/exhoo/225-adet-18-olcu-o-ring-seti-oring-seti-nbr70-metrik-set-ozel-asilabilir-kutulu-nitril-kaucuk-conta-seti-sizdirmazlik-seti-p-1222527988",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -7812,6 +8596,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "sok-lider-misina-0-50-0-60-mm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 360,
+        "url": "https://www.trendyol.com/haya/2-0-0-249mm-100-florokarbon-sok-lider-misina-50-metre-4-20kg-9-26lb-p-1076512780",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "soya-mumu": [
       {
         "magaza": "Hepsiburada",
@@ -7834,6 +8626,14 @@
         "fiyat": 179,
         "url": "https://www.hepsiburada.com/3-parca-dar-agiz-celik-spatula-seti-50-60-80-mm-macun-kazima-siva-spatulasi-pm-HBC0000RDFYD3",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "spatula-ve-rulo": [
+      {
+        "magaza": "Hepsiburada",
+        "fiyat": 179,
+        "url": "https://www.hepsiburada.com/3-parca-dar-agiz-celik-spatula-seti-50-60-80-mm-macun-kazima-siva-spatulasi-pm-HBC0000RDFYD3",
+        "guncelleme": "2026-11-29"
       }
     ],
     "spin-kamis-2-10-2-40-m": [
@@ -7924,11 +8724,35 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "su-efekti-jeli": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 279,
+        "url": "https://www.trendyol.com/artdesign/maket-su-efekti-durgun-27x22-cm-2-adet-p-1127029002",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "su-gecirmez-astar-ve-boya": [
       {
         "magaza": "Trendyol",
         "fiyat": 1680,
         "url": "https://www.trendyol.com/dyo/hidrolux-2-5-litre-beyaz-su-bazli-ahsap-metal-boyasi-p-344906314",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "su-gecirmez-boya": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 520,
+        "url": "https://www.trendyol.com/cadence/akrilik-boya-hybrid-multisurface-500ml-h094-somon-p-1205545055",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "su-gecirmez-cati-kecesi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 1950,
+        "url": "https://www.trendyol.com/standart-izolasyon/kirmizi-yuvarlak-shingle-bitukal-marka-cati-ortusu-kaplamasi-p-131067294",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -8052,6 +8876,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "tas-cips-boncuk": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 155.19,
+        "url": "https://www.trendyol.com/rlx-bujiteri/orjinal-pembe-turmalin-dogal-tas-dizisi-8-mm-p-718971299",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "tas-yunu-kup-veya-hindistan-cevizi-lifi": [
       {
         "magaza": "Trendyol",
@@ -8068,6 +8900,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "tatli-su-incisi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 34.99,
+        "url": "https://www.trendyol.com/hobimos/25-gram-karisik-sekilli-ve-yamuk-plastik-inci-boncuk-taki-aksesuar-yapim-boncugu-p-983100253",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "tavan-duvar-kancasi": [
       {
         "magaza": "Trendyol",
@@ -8081,6 +8921,14 @@
         "magaza": "Trendyol",
         "fiyat": 171.67,
         "url": "https://www.trendyol.com/badem10/kancali-celik-dubel-m6-salincak-boks-torbasi-avize-tavan-asma-aparati-asacagi-kapali-agiz-5-adet-p-823280090",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "taze-ihlamur-kayin-parcasi-25-6-3-cm": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 510.6,
+        "url": "https://www.trendyol.com/kuriswood/30x20x-2-cm-ihlamur-levha-ahsap-oymacilik-p-1181071517",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -8108,6 +8956,14 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "tekerlek-ve-pedal-reflektoru": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 70,
+        "url": "https://www.trendyol.com/oto-aksesuarcim/reflektorlu-kirmizi-jant-seridi-0-5cmx10-metre-p-34637328",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "tel-0-4-mm": [
       {
         "magaza": "Trendyol",
@@ -8121,6 +8977,14 @@
         "magaza": "Trendyol",
         "fiyat": 129,
         "url": "https://www.trendyol.com/igne-izi/0-6-mm-boncuk-dizme-teli-el-yapimi-stil-ve-sekillendirme-teli-diy-taki-ve-mucevher-teli-altin-renk-g-p-1217636312",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "tel-asma-sepet-zincir": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 196,
+        "url": "https://www.trendyol.com/veniv/dekoratif-antik-orta-gunes-asmali-balkon-saksisi-6-40-litre-1-adet-p-1160728091",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -8194,6 +9058,14 @@
         "fiyat": 130,
         "url": "https://www.hepsiburada.com/mf-botanik-ozel-kaktus-sukulent-teraryum-topragi-2-5-lt-p-HBV00000QW1PW",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "terzi-tebesiri": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 159,
+        "url": "https://www.trendyol.com/giotto/robercolor-tebesir-karisik-renkli-10-lu-kutu-p-3968611",
+        "guncelleme": "2026-11-29"
       }
     ],
     "tig-10-12-mm": [
@@ -8276,6 +9148,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "toprak-test-kiti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 490,
+        "url": "https://www.trendyol.com/sutest/havuz-suyu-olcum-ph-klor-test-kiti-p-107551973",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "toprak-ve-kucuk-bitkiler": [
       {
         "magaza": "Hepsiburada",
@@ -8316,11 +9196,27 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "tubeless-sibop": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 781.35,
+        "url": "https://www.trendyol.com/zefal/bisiklet-tubeless-valf-presta-sibop-set-45-mm-p-758219193",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "turba-yosunu": [
       {
         "magaza": "Trendyol",
         "fiyat": 199.9,
         "url": "https://www.trendyol.com/bitkicim/kuru-sphagnum-yosunu-sphagnum-moss-1-lt-p-780866605",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "tutkal-rulosu": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 42.03,
+        "url": "https://www.trendyol.com/hld/cift-tarafli-bant-10-mm-x-5-metre-montaj-bandi-p-852711723",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -8369,6 +9265,14 @@
         "magaza": "Trendyol",
         "fiyat": 297.16,
         "url": "https://www.trendyol.com/nga/hava-nemlendirici-icin-esansiyel-ucucu-yag-aroma-difuzoru-kokusu-buhurdanlik-yagi-10-ml-10-adet-p-1140019811",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "ucurtma-ipi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 163.2,
+        "url": "https://www.trendyol.com/kuzey-halat/4-mm-20-metre-uzunlugunda-100-polyester-iskota-halat-bayrak-branda-kamp-ipi-tekne-halati-hamak-salincak-ipi-p-1205396704",
         "guncelleme": "2026-11-29"
       }
     ],
@@ -8476,12 +9380,36 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "uzun-cubuk-kasik-ve-baglanmis-mantar": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 180.71,
+        "url": "https://www.trendyol.com/transformacion/uzun-30-cm-celik-cimbiz-akvaryum-masasi-p-798554696",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "uzun-makas": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 699,
+        "url": "https://www.trendyol.com/ehlipet/akvaryum-bitki-makasi-egik-uclu-25-cm-p-1244659760",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "v-fren-balatasi": [
       {
         "magaza": "Trendyol",
         "fiyat": 119,
         "url": "https://www.trendyol.com/honda/i-bisiklet-fren-papucu-v-fren-alyan-papuc-balata-4ad-p-69933367",
         "guncelleme": "2026-11-27"
+      }
+    ],
+    "venus-sinekkapani-drosera": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 378.81,
+        "url": "https://www.trendyol.com/mobuflora/drosera-capensis-kucuk-boy-5-5-cm-saksida-yari-yetiskin-etobur-bitki-sinek-kapan-p-854882709",
+        "guncelleme": "2026-11-29"
       }
     ],
     "vida-4-50": [
@@ -8506,6 +9434,22 @@
         "fiyat": 399,
         "url": "https://www.trendyol.com/5n-vera/361-parca-ekonomik-vida-dubel-seti-sunta-vidasi-ahsap-vidasi-plastik-dubel-pul-pz2-bits-uc-organizer-kutulu-tamir-ve-montaj-seti-p-1252500359",
         "guncelleme": "2026-11-27"
+      }
+    ],
+    "vida-halkasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 34.77,
+        "url": "https://www.trendyol.com/proalet/acik-kancali-piton-vida-duvar-tavan-aski-vidasi-soru-isareti-kanca-20x80-mm-6-adet-vida-6-adet-du-p-1155303881",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "vidali-kemer-percini": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 74.9,
+        "url": "https://www.trendyol.com/srtfootcare/kemer-vidasi-5-adet-p-877712674",
+        "guncelleme": "2026-11-29"
       }
     ],
     "vidali-kucuk-kanca": [
@@ -8564,6 +9508,22 @@
         "guncelleme": "2026-11-25"
       }
     ],
+    "yanip-sonen-led-lehim-kiti": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 217.95,
+        "url": "https://www.trendyol.com/eding-egitim-platformu/ayasofya-cami-pcb-anahtarlik-lehim-pratik-devre-seti-elektronik-kit-stem-kiti-led-cr2032-p-1186357055",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "yanmaz-lipo-sarj-cantasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 749.42,
+        "url": "https://www.trendyol.com/robotistan/lipo-saklama-cantasi-19x8x7-cm-p-121327924",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "yapay-kar-tozu": [
       {
         "magaza": "Trendyol",
@@ -8610,6 +9570,14 @@
         "fiyat": 166.6,
         "url": "https://www.hepsiburada.com/26-jant-uyumlu-oto-kalin-sibop-bisiklet-ic-lastik-26x1-90-2-15-pm-HBC0000O44ZT8",
         "guncelleme": "2026-11-25"
+      }
+    ],
+    "yedek-kamis-halkasi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 675,
+        "url": "https://www.trendyol.com/megsaydin/13-adet-olta-kamisi-kilavuz-halkasi-seti-paslanmaz-celik-seramik-ic-halkali-kamis-halkalari-p-1149891623",
+        "guncelleme": "2026-11-29"
       }
     ],
     "yedek-nozul": [
@@ -8732,6 +9700,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "yun-kece-elyafi": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 175,
+        "url": "https://www.trendyol.com/hobi-kece/merinos-yunu-50-gr-kirmizi-rengi-p-891541977",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "yun-veya-akrilik-ip": [
       {
         "magaza": "Trendyol",
@@ -8804,6 +9780,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "yuzey-bitkisi-ve-genis-yaprakli-bitki": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 632.47,
+        "url": "https://www.trendyol.com/ayizi/hydrocotyle-verticillata-ozel-tur-kolay-akvaryum-bitkisi-1-saksi-canli-bitki-p-1220251117",
+        "guncelleme": "2026-11-29"
+      }
+    ],
     "yuzuk-cubugu": [
       {
         "magaza": "Trendyol",
@@ -8817,6 +9801,14 @@
         "magaza": "Trendyol",
         "fiyat": 198,
         "url": "https://www.trendyol.com/cata/zaman-ayarli-mekanik-priz-ct-9180-p-34416064",
+        "guncelleme": "2026-11-29"
+      }
+    ],
+    "zil": [
+      {
+        "magaza": "Trendyol",
+        "fiyat": 107.22,
+        "url": "https://www.trendyol.com/robesbon/ultra-light-metal-bisiklet-zili-p-267415069",
         "guncelleme": "2026-11-29"
       }
     ],

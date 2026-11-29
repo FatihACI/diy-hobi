@@ -6576,7 +6576,7 @@
     "id": "beton-blok",
     "ad": "Beton blok (yükseltme)",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [
@@ -11422,7 +11422,7 @@
     "id": "ip-makarasi",
     "ad": "İp makarası",
     "arac": false,
-    "evde": false,
+    "evde": true,
     "altin": false,
     "altinProjeler": [],
     "projeler": [

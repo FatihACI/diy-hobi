@@ -103,6 +103,8 @@ export const EVDE = new Set([
   "el-feneri",
   "kova-veya-kap",
   "drone-simulatoru",
+  "beton-blok",
+  "ip-makarasi",
   "seffaf-kapak-strec-film",
   "bayat-ekmek-ici",
   "ana-tanktan-alinmis-sunger-filtre",
