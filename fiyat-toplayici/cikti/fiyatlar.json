@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-11-29T12:27:02.828Z",
+  "guncelleme": "2026-12-01T07:42:45.873Z",
   "fiyatlar": {
     "matkap": [
       {
@@ -5956,6 +5956,14 @@
         "guncelleme": "2026-11-27"
       }
     ],
+    "kirmizi-kaliforniya-solucani": [
+      {
+        "magaza": "Hepsiburada",
+        "fiyat": 469.99,
+        "url": "https://www.hepsiburada.com/kadam-organik-kirmizi-kaliforniya-solucani-pm-HBC00003ELHDL",
+        "guncelleme": "2026-12-01"
+      }
+    ],
     "kiskac-mandal": [
       {
         "magaza": "Hepsiburada",
@@ -6804,6 +6812,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "manyetik-pervane-dengeleyici": [
+      {
+        "magaza": "Hepsiburada",
+        "fiyat": 900,
+        "url": "https://www.hepsiburada.com/rc-pervane-dengeleme-standi-drone-pervane-test-aparati-pm-HBC0000PG1JZC",
+        "guncelleme": "2026-12-01"
+      }
+    ],
     "marul-tohumu": [
       {
         "magaza": "Trendyol",
@@ -7380,6 +7396,14 @@
         "guncelleme": "2026-11-29"
       }
     ],
+    "neocaridina-karides": [
+      {
+        "magaza": "Hepsiburada",
+        "fiyat": 499,
+        "url": "https://www.hepsiburada.com/mavi-karides-5-adet-1-1-5cm-pm-HBC0000FEF8Z4",
+        "guncelleme": "2026-12-01"
+      }
+    ],
     "neodyum-miknatis-10-mm": [
       {
         "magaza": "Trendyol",
@@ -7634,6 +7658,14 @@
         "fiyat": 380,
         "url": "https://www.trendyol.com/by-lara/soya-wax-soya-mumu-soya-mum-hammaddesi-dogal-mum-soya-parafini-p-40963507",
         "guncelleme": "2026-11-29"
+      }
+    ],
+    "parke-tamir-mum-ve-kalem-seti": [
+      {
+        "magaza": "Hepsiburada",
+        "fiyat": 297,
+        "url": "https://www.hepsiburada.com/ahsap-mobilya-rotus-kalemi-3-lu-set-cizik-giderici-tamir-kalemi-masa-dolap-kapi-parke-uyumlu-pm-HBC0000ML1RP3",
+        "guncelleme": "2026-12-01"
       }
     ],
     "parlak-vernik": [
