@@ -889,31 +889,58 @@
     "ilgisiz": false
   },
   "asili-terraryum": {
-    "tarih": "2026-11-29T04:27:40.265Z",
-    "sorgu": "asma cam teraryum yapımı",
-    "secim": 0,
+    "tarih": "2026-12-01T10:30:03.017Z",
+    "sorgu": "hanging glass terrarium DIY",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "_ExBR_R2vlc",
-        "baslik": "TERARYUM YAPIMI. 🌵🦔 evde uygun fiyatlı ekosistem yaratalım. 🌿",
-        "kanal": "Venüs'ün gözünden",
-        "sure": "4:40",
-        "saniye": 280,
-        "izlenme": 32528,
-        "puan": 11.8
+        "id": "hcOVnBD0OUo",
+        "baslik": "DIY 08 Create a open terrarium using hanging glass ball",
+        "kanal": "Zantelle Shop",
+        "sure": "2:45",
+        "saniye": 165,
+        "izlenme": 17206,
+        "puan": 5.9
       },
       {
-        "id": "Z3uPcVZ-irg",
-        "baslik": "Ahşap teraryum yapımı/Az maliyetle kendi teraryumlarınızı yapın #teraryum #ahşapteraryum #bahçesüsü",
-        "kanal": "HOBİ SANDIĞIM🎊",
-        "sure": "9:02",
-        "saniye": 542,
-        "izlenme": 1820,
-        "puan": 7.9
+        "id": "MGg-pKzZDyY",
+        "baslik": "How I Made Mini Orchid Spheres | DIY Hanging Glass Terrariums",
+        "kanal": "Haus of Gruen",
+        "sure": "8:53",
+        "saniye": 533,
+        "izlenme": 21808,
+        "puan": 5
+      },
+      {
+        "id": "GbjMGNG-VdI",
+        "baslik": "How To Make Your Own Hanging Glass Terrarium",
+        "kanal": "Festive Lights",
+        "sure": "1:39",
+        "saniye": 99,
+        "izlenme": 5512,
+        "puan": 4.6
+      },
+      {
+        "id": "IF_Sywl3cSQ",
+        "baslik": "Making Hanging Glass Ball Terrariums",
+        "kanal": "bensellgreenhouse",
+        "sure": "12:38",
+        "saniye": 758,
+        "izlenme": 29273,
+        "puan": 4.2
+      },
+      {
+        "id": "bi6VTL-3umc",
+        "baslik": "DIY hanging glass terrarium",
+        "kanal": "Basement DIY",
+        "sure": "4:54",
+        "saniye": 294,
+        "izlenme": 49,
+        "puan": 3
       }
     ],
-    "ilgisiz": true,
-    "tur": 3
+    "ilgisiz": false,
+    "tur": 4
   },
   "kus-yuvasi": {
     "tarih": "2026-11-17T18:38:41.242Z",
@@ -7471,22 +7498,40 @@
     "ilgisiz": false
   },
   "epoksi-dugme": {
-    "tarih": "2026-11-29T04:27:42.188Z",
-    "sorgu": "reçine düğme yapımı",
+    "tarih": "2026-12-01T10:30:03.469Z",
+    "sorgu": "resin buttons DIY silicone mold",
     "secim": 0,
     "adaylar": [
       {
-        "id": "sTl1Ac6U-bo",
-        "baslik": "Producing Plastic and Resin Buttons | Inside a Large-Scale Button Factory",
-        "kanal": "Abhishek Ashra",
-        "sure": "11:35",
-        "saniye": 695,
-        "izlenme": 253631,
-        "puan": 9.1
+        "id": "sqQGiF-xF1s",
+        "baslik": "DIY Silicone Mold & Resin Casting for Custom Roku Remote Control",
+        "kanal": "Jaycon",
+        "sure": "18:27",
+        "saniye": 1107,
+        "izlenme": 5353,
+        "puan": 7.1
+      },
+      {
+        "id": "WLBYJxym8Ow",
+        "baslik": "How To Make a Silicone Mold for Resin Casting - Easy DIY",
+        "kanal": "Steve McDonald Arts and Crafts",
+        "sure": "13:19",
+        "saniye": 799,
+        "izlenme": 36087,
+        "puan": 6.8
+      },
+      {
+        "id": "soDZKu7bIno",
+        "baslik": "How to Make Silicone Molds for Epoxy Resin - Easy DIY",
+        "kanal": "Ben's Worx",
+        "sure": "13:38",
+        "saniye": 818,
+        "izlenme": 249855,
+        "puan": 6.6
       }
     ],
-    "ilgisiz": true,
-    "tur": 3
+    "ilgisiz": false,
+    "tur": 4
   },
   "epoksi-tamir": {
     "tarih": "2026-11-25T17:04:05.924Z",
@@ -8368,12 +8413,22 @@
     "tur": 3
   },
   "kil-miknatis-meyve": {
-    "tarih": "2026-11-29T04:27:43.345Z",
-    "sorgu": "polimer kil meyve dilimi yapımı",
-    "secim": 0,
-    "adaylar": [],
+    "tarih": "2026-12-01T10:30:03.900Z",
+    "sorgu": "polymer clay fruit fridge magnet",
+    "secim": 1,
+    "adaylar": [
+      {
+        "id": "tqAhvOiyW_I",
+        "baslik": "Fridge Magnets DIY - Fruits | How to make diy fridge magnets at home | Clay Magnets",
+        "kanal": "Jenna HandCrafts",
+        "sure": "7:23",
+        "saniye": 443,
+        "izlenme": 75118,
+        "puan": 7.8
+      }
+    ],
     "ilgisiz": false,
-    "tur": 3
+    "tur": 4
   },
   "seramik-kupa-boyama": {
     "tarih": "2026-11-25T17:04:18.419Z",
@@ -8784,12 +8839,58 @@
     "tur": 2
   },
   "kus-banyosu": {
-    "tarih": "2026-11-29T04:27:44.048Z",
-    "sorgu": "beton kuş banyosu yapımı",
-    "secim": 0,
-    "adaylar": [],
+    "tarih": "2026-12-01T10:30:04.506Z",
+    "sorgu": "DIY concrete bird bath",
+    "secim": 1,
+    "adaylar": [
+      {
+        "id": "IGjx5LC6dts",
+        "baslik": "Making a Concrete Bird Bath - DIY Birdbath",
+        "kanal": "Grow With Kit",
+        "sure": "21:58",
+        "saniye": 1318,
+        "izlenme": 174904,
+        "puan": 9.9
+      },
+      {
+        "id": "Ui_I7s2Dl3I",
+        "baslik": "Making a Concrete Bird Bath | DIY Concrete Bird Bath",
+        "kanal": "Grow With Kit",
+        "sure": "17:01",
+        "saniye": 1021,
+        "izlenme": 131629,
+        "puan": 9.2
+      },
+      {
+        "id": "AX-hTJ2FWHs",
+        "baslik": "DIY hypertufa bird bath using.. plastic bottles!",
+        "kanal": "Irene's DIY Addiction ",
+        "sure": "13:32",
+        "saniye": 812,
+        "izlenme": 156315,
+        "puan": 8.3
+      },
+      {
+        "id": "n8lvqXuddOs",
+        "baslik": "Easy DIY bird bath idea  | Easily make for your garden",
+        "kanal": "creative lka",
+        "sure": "8:59",
+        "saniye": 539,
+        "izlenme": 130880,
+        "puan": 6.7
+      },
+      {
+        "id": "chY_QDa2eLM",
+        "baslik": "How To Make A Concrete Birdbath Part 1",
+        "kanal": "Soat Mon",
+        "sure": "13:59",
+        "saniye": 839,
+        "izlenme": 126231,
+        "puan": 5.2
+      }
+    ],
     "ilgisiz": false,
-    "tur": 3
+    "tur": 4
   },
   "kus-keki": {
     "tarih": "2026-11-29T04:27:44.535Z",
@@ -9128,12 +9229,58 @@
     "ilgisiz": false
   },
   "kedi-raflari": {
-    "tarih": "2026-11-29T04:27:44.958Z",
-    "sorgu": "kedi duvar rafı DIY",
-    "secim": 0,
-    "adaylar": [],
+    "tarih": "2026-12-01T10:30:05.016Z",
+    "sorgu": "DIY cat wall shelves",
+    "secim": 1,
+    "adaylar": [
+      {
+        "id": "p3-2iQdnyyo",
+        "baslik": "DIY Cat Wall Perch/Hammock/Shelf | Easy Step by Step Tutorial",
+        "kanal": "Aaron Fixes Stuff",
+        "sure": "10:59",
+        "saniye": 659,
+        "izlenme": 1271269,
+        "puan": 11.2
+      },
+      {
+        "id": "Mjt4z6EuGpo",
+        "baslik": "DIY Floating Cat Wall  Shelf -WALL PART 2-　猫 DIY キャットウォーク",
+        "kanal": "DIY CAT VILLAGE",
+        "sure": "12:06",
+        "saniye": 726,
+        "izlenme": 55913,
+        "puan": 7.6
+      },
+      {
+        "id": "usta9jqsqcw",
+        "baslik": "DIY CAT SHELVES !",
+        "kanal": "Emilie Reigneau",
+        "sure": "12:41",
+        "saniye": 761,
+        "izlenme": 159207,
+        "puan": 6.3
+      },
+      {
+        "id": "pGHulqd7GIs",
+        "baslik": "How To Make  Easy DIY Floating Cat Shelf",
+        "kanal": "Patrick's WorkShop",
+        "sure": "6:21",
+        "saniye": 381,
+        "izlenme": 64904,
+        "puan": 6.2
+      },
+      {
+        "id": "uqpHaOSN7Lc",
+        "baslik": "Catification On A Budget: Wall Mounted Cat Shelves (DIY + Product Critique)",
+        "kanal": "MeloCat",
+        "sure": "18:37",
+        "saniye": 1117,
+        "izlenme": 196631,
+        "puan": 5.9
+      }
+    ],
     "ilgisiz": false,
-    "tur": 3
+    "tur": 4
   },
   "kus-tunegi": {
     "tarih": "2026-11-25T17:04:28.638Z",
@@ -9950,49 +10097,40 @@
     "ilgisiz": false
   },
   "strafor-kale": {
-    "tarih": "2026-11-29T04:27:46.115Z",
-    "sorgu": "strafor kale yapımı",
-    "secim": 0,
+    "tarih": "2026-12-01T10:30:05.521Z",
+    "sorgu": "styrofoam castle DIY",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "6xl3C7suw2w",
-        "baslik": "Kale Plus Dekoratif Duvar Panelleri İnce Kesme Taş Serisi KT07-305 Nasıl Uygulanır ?",
-        "kanal": "KAREPLUS DEKORATİF DUVAR PANELLERİ",
-        "sure": "2:31",
-        "saniye": 151,
-        "izlenme": 250160,
-        "puan": 19.6
+        "id": "meIX-ow3xQs",
+        "baslik": "DIY Foam Castle AMAZING",
+        "kanal": "Tabletop WitchCRAFT",
+        "sure": "20:52",
+        "saniye": 1252,
+        "izlenme": 143529,
+        "puan": 8.7
       },
       {
-        "id": "3ms6LMjbHgY",
-        "baslik": "Kale Şeklinde Saksı Yapımı & Plastik Şişe ve Strafor ile",
-        "kanal": "Hüseyin Güler",
-        "sure": "11:01",
-        "saniye": 661,
-        "izlenme": 804684,
-        "puan": 14.4
+        "id": "qIFrsw7XuLg",
+        "baslik": "Crafting a Fantasy Castle: Foam, Balsa Wood, and Cardboard | Diorama Tutorial",
+        "kanal": "Mistral Miniatures",
+        "sure": "28:19",
+        "saniye": 1699,
+        "izlenme": 210886,
+        "puan": 8
       },
       {
-        "id": "r-iT75rl3fE",
-        "baslik": "Strafor duvar kaplama  nasıl uygulanır",
-        "kanal": "Woodipol",
-        "sure": "1:57",
-        "saniye": 117,
-        "izlenme": 74772,
-        "puan": 9.8
-      },
-      {
-        "id": "V_PMqvEgTp0",
-        "baslik": "Strafor dan ortaçağ kalkanı yaptık!",
-        "kanal": "Atomik Kedi",
-        "sure": "10:40",
-        "saniye": 640,
-        "izlenme": 43,
-        "puan": 3
+        "id": "nZzvEMGne-s",
+        "baslik": "How To Make Bricks for Castle out of XPS Foam Board Tutorial DIY",
+        "kanal": "Matt Skalski",
+        "sure": "4:05",
+        "saniye": 245,
+        "izlenme": 13909,
+        "puan": 6.7
       }
     ],
-    "ilgisiz": true,
-    "tur": 3
+    "ilgisiz": false,
+    "tur": 4
   },
   "makrome-anahtarlik": {
     "tarih": "2026-11-25T17:04:41.232Z",
@@ -11534,22 +11672,58 @@
     "ilgisiz": false
   },
   "cekme-ordek": {
-    "tarih": "2026-11-29T04:27:47.233Z",
-    "sorgu": "ahşap çekme ördek oyuncak",
-    "secim": 0,
+    "tarih": "2026-12-01T10:30:06.021Z",
+    "sorgu": "wooden pull toy duck DIY",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "OuvY8Ov9BIk",
-        "baslik": "Ekolojik Oyuncaklar Yaparak Para Kazanıyor",
-        "kanal": "Aksu Haber",
-        "sure": "1:53",
-        "saniye": 113,
-        "izlenme": 97,
-        "puan": 1.5
+        "id": "jMLbJwGPUaU",
+        "baslik": "Make a classic wooden duck pull toy.",
+        "kanal": "Steve Ramsey - Woodworking for Mere Mortals",
+        "sure": "6:42",
+        "saniye": 402,
+        "izlenme": 135187,
+        "puan": 9.7
+      },
+      {
+        "id": "7ORX6zytpV4",
+        "baslik": "How To Make The Duck Push Toy // Easy Woodworking Project",
+        "kanal": "Boydston Grove",
+        "sure": "5:30",
+        "saniye": 330,
+        "izlenme": 14798,
+        "puan": 7.8
+      },
+      {
+        "id": "lKQA-7talJU",
+        "baslik": "DIY wooden duck push toy",
+        "kanal": "ST Crafts",
+        "sure": "4:51",
+        "saniye": 291,
+        "izlenme": 8778,
+        "puan": 5.4
+      },
+      {
+        "id": "6OOnvPo6Slc",
+        "baslik": "Watch Me Make a Push Along Wooden Duck",
+        "kanal": "EB Woodwork",
+        "sure": "12:21",
+        "saniye": 741,
+        "izlenme": 451,
+        "puan": 3
+      },
+      {
+        "id": "UP-lMlDnZdg",
+        "baslik": "wooden Duck / wooden pull Toy by John Davis /  wooden lock and key",
+        "kanal": "John Davis",
+        "sure": "1:37",
+        "saniye": 97,
+        "izlenme": 835,
+        "puan": 2.9
       }
     ],
-    "ilgisiz": true,
-    "tur": 3
+    "ilgisiz": false,
+    "tur": 4
   },
   "kukla-tiyatrosu": {
     "tarih": "2026-11-26T09:08:45.420Z",
@@ -11657,58 +11831,58 @@
     "ilgisiz": false
   },
   "yapi-bloklari": {
-    "tarih": "2026-11-29T04:27:47.566Z",
-    "sorgu": "ahşap yapı blokları yapımı",
-    "secim": 0,
+    "tarih": "2026-12-01T10:30:06.556Z",
+    "sorgu": "DIY wooden building blocks",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "KhEpC3jRxFk",
-        "baslik": "100 Parça Ahşap Bloklar │ Hayallerini Gerçeğe Dönüştür │ Eğitici Oyuncak",
-        "kanal": "KAYHANCA",
-        "sure": "15:57",
-        "saniye": 957,
-        "izlenme": 8728,
-        "puan": 15.9
+        "id": "z8aDWhfSOHI",
+        "baslik": "DIY Children's Toy Blocks | How to Make Wooden Blocks for Kids",
+        "kanal": "Sway Designs Woodworking",
+        "sure": "11:24",
+        "saniye": 684,
+        "izlenme": 37531,
+        "puan": 8.4
       },
       {
-        "id": "YnhNafNOhMQ",
-        "baslik": "AHŞAP EV YAPIMI - DİY MİNİ LOG CABİN Ahşap ev yapımı serisi(3)",
-        "kanal": "Ramazan İşcen",
-        "sure": "9:39",
-        "saniye": 579,
-        "izlenme": 19641,
-        "puan": 15.9
+        "id": "NTKSbzbTdpw",
+        "baslik": "Making Interlocking Wooden Toy Blocks | Part 1",
+        "kanal": "PlayingMan",
+        "sure": "5:12",
+        "saniye": 312,
+        "izlenme": 12421,
+        "puan": 8.1
       },
       {
-        "id": "eimu6hnHHS4",
-        "baslik": "Kapla Blokları  ile Ev Yapımı | Building a House with Kapla Blocks",
-        "kanal": "İndi Oyuncak",
-        "sure": "4:59",
-        "saniye": 299,
-        "izlenme": 43139,
-        "puan": 15.5
+        "id": "lAR_vxjLY0w",
+        "baslik": "How to make Jenga living room/Jenga/Jenga game/blocks/jenga sofa, table, chairs and TV/Jenga blocks ",
+        "kanal": "Mokshu building blocks ",
+        "sure": "5:30",
+        "saniye": 330,
+        "izlenme": 103822,
+        "puan": 7
       },
       {
-        "id": "8lb21ptxRxw",
-        "baslik": "RENKLİ AHŞAP BLOKLARI AÇTIM | SALYANGOZ, KAPLUMBAĞA ÇİCEK YAPTIM",
-        "kanal": "Kağıtların Dünyası (Radicatus Arbour)",
-        "sure": "6:23",
-        "saniye": 383,
-        "izlenme": 63,
-        "puan": 13.2
+        "id": "xfZbjOmeBSY",
+        "baslik": "Jenga Tutorial #14: How to Make a 3 Story Jenga House 🏠 with Stairs and Car Parking 🚘 #jengahouse",
+        "kanal": "Jenga Wooden Blocks Building",
+        "sure": "5:43",
+        "saniye": 343,
+        "izlenme": 103350,
+        "puan": 6.5
       },
       {
-        "id": "XxFxPuA1xhU",
-        "baslik": "Ahşap oyuncaklar - tutitu oyuncaklar | tahta oyuncaklar / ahşap oyuncaklar",
-        "kanal": "Bıcık Tv",
-        "sure": "2:20",
-        "saniye": 140,
-        "izlenme": 20598,
-        "puan": 8
+        "id": "M3k3Mr-UXnQ",
+        "baslik": "WOODEN BUILDING BLOCKS DIY | Ale's Everyday",
+        "kanal": "Ale's Everyday",
+        "sure": "10:55",
+        "saniye": 655,
+        "izlenme": 3014,
+        "puan": 6.2
       }
     ],
-    "ilgisiz": true,
-    "tur": 3
+    "ilgisiz": false,
+    "tur": 4
   },
   "bez-bebek": {
     "tarih": "2026-11-27T13:40:47.906Z",
@@ -12076,31 +12250,49 @@
     "ilgisiz": false
   },
   "pirografi-kalemlik": {
-    "tarih": "2026-11-29T04:27:48.308Z",
-    "sorgu": "pirografi kalemlik",
-    "secim": 0,
+    "tarih": "2026-12-01T10:30:07.060Z",
+    "sorgu": "wood burning pencil holder",
+    "secim": 1,
     "adaylar": [
       {
-        "id": "zRdO5FKOPEA",
-        "baslik": "Sıfır (0) Tl'ye Ahşap Yakma Kalemi Yapımı (el yapımı)",
-        "kanal": "Bilgi inc.",
-        "sure": "5:18",
-        "saniye": 318,
-        "izlenme": 4484,
-        "puan": 9
+        "id": "D9f4uowGsdo",
+        "baslik": "Wood burning for beginners (pyrography) - how to get started",
+        "kanal": "Hobby Hoarder",
+        "sure": "6:49",
+        "saniye": 409,
+        "izlenme": 1402441,
+        "puan": 9.7
       },
       {
-        "id": "qQdybl7wWGY",
-        "baslik": "KALEMLİK AHŞAP MAKET YAPIMI",
-        "kanal": "joyoyuncak",
-        "sure": "2:19",
-        "saniye": 139,
-        "izlenme": 150,
-        "puan": 6.8
+        "id": "CXnD9uEJIx4",
+        "baslik": "How to Make a Pencil Holder using Wooden Gears",
+        "kanal": "DM Idea",
+        "sure": "7:56",
+        "saniye": 476,
+        "izlenme": 17023,
+        "puan": 6.3
+      },
+      {
+        "id": "VI7dfNNO7Fw",
+        "baslik": "DIY Woodburning Tool | Homemade Pyrography Pen (5V USB / Battery Powered)",
+        "kanal": "99feels",
+        "sure": "2:57",
+        "saniye": 177,
+        "izlenme": 7344,
+        "puan": 4.8
+      },
+      {
+        "id": "-vikozj1OII",
+        "baslik": "DIY Wood Burning Pen at Home! 🔥🛠️",
+        "kanal": "inventor Man",
+        "sure": "5:32",
+        "saniye": 332,
+        "izlenme": 1185,
+        "puan": 2.1
       }
     ],
-    "ilgisiz": true,
-    "tur": 3
+    "ilgisiz": false,
+    "tur": 4
   },
   "akrilik-tuval-manzara": {
     "tarih": "2026-11-26T09:08:51.555Z",
@@ -14133,49 +14325,12 @@
     "ilgisiz": false
   },
   "minyatur-sahne": {
-    "tarih": "2026-11-29T04:27:54.307Z",
-    "sorgu": "minyatür teraryum sahnesi",
+    "tarih": "2026-12-01T10:30:07.499Z",
+    "sorgu": "miniature terrarium scene",
     "secim": 0,
-    "adaylar": [
-      {
-        "id": "T3wKLK5Jgfk",
-        "baslik": "Part2(Küçük İnsanlar)Fantastik Filmler Türkçe Dublaj 2023 - Diziler/oats studios god seregenti izle",
-        "kanal": "GeNeL FiLmLeR",
-        "sure": "1:33",
-        "saniye": 93,
-        "izlenme": 52646,
-        "puan": 8.1
-      },
-      {
-        "id": "nrqbwaNHpFU",
-        "baslik": "1000 Termit vs. Ev",
-        "kanal": "TerraYeşil Türkçe",
-        "sure": "11:36",
-        "saniye": 696,
-        "izlenme": 299687,
-        "puan": 6.2
-      },
-      {
-        "id": "dyOei-M0GyE",
-        "baslik": "Açık Sistem Teraryum Bakımı 🌿 | Doğal Düzenleme ve Yenileme",
-        "kanal": "aquapolia",
-        "sure": "6:26",
-        "saniye": 386,
-        "izlenme": 125,
-        "puan": 5.2
-      },
-      {
-        "id": "HN0OFgUKbaI",
-        "baslik": "Özgecan’da Teraryum Atölyesi Gerçekleştirildi",
-        "kanal": "Samsun İlk Haber",
-        "sure": "1:57",
-        "saniye": 117,
-        "izlenme": 4,
-        "puan": 2.5
-      }
-    ],
-    "ilgisiz": true,
-    "tur": 3
+    "adaylar": [],
+    "ilgisiz": false,
+    "tur": 4
   },
   "terraryum-bakimi": {
     "tarih": "2026-11-29T04:27:54.580Z",
