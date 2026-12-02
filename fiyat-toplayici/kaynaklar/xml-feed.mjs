@@ -20,7 +20,13 @@ export function fiyatCoz(s) {
 }
 
 export function feedUrunleri(xml) {
-  const p = new XMLParser({ ignoreAttributes: true, removeNSPrefix: true });
+  // Gerçek mağaza feed'lerinde açıklamalar binlerce &amp; / &lt; içerir; kütüphanenin varsayılan
+  // 1000 açılım sınırı ilk büyük feed'de (Kuzey Boncuk, ~2 MB) patladı. Sınırlar büyük ama sonlu tutuldu.
+  const p = new XMLParser({
+    ignoreAttributes: true,
+    removeNSPrefix: true,
+    processEntities: { enabled: true, maxTotalExpansions: 10_000_000, maxExpandedLength: 50_000_000 },
+  });
   const j = p.parse(xml);
   // RSS 2.0 (channel.item) veya Atom (feed.entry)
   let items = j?.rss?.channel?.item ?? j?.feed?.entry ?? [];
@@ -55,8 +61,11 @@ export async function topla({ malzemeler, kurallar, kok, log }) {
       continue;
     }
     const urunler = feedUrunleri(xml).filter((u) => u.stokta);
+    // Büyük feed'lerde varsayılan (malzeme adından türeyen) kurallar yanlış eşleşme üretir
+    // (ör. "Kilit" → "Kilitli kapaklı saklama kutusu"); "kalemler" verilmişse yalnız onlar aranır.
+    const hedef = Array.isArray(f.kalemler) ? malzemeler.filter((m) => f.kalemler.includes(m.id)) : malzemeler;
     let n = 0;
-    for (const m of malzemeler) {
+    for (const m of hedef) {
       for (const u of urunler) {
         if (eslesiyorMu(u.baslik, u.fiyat, kurallar[m.id])) {
           sonuc.push({ malzemeId: m.id, magaza: f.magaza, fiyat: u.fiyat, url: u.url, baslik: u.baslik });

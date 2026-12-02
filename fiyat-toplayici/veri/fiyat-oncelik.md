@@ -1,6 +1,6 @@
 # Fiyat girme öncelik listesi
 
-Otomatik üretildi: `npm run oncelik` · 2026-12-01
+Otomatik üretildi: `npm run oncelik` · 2026-12-02
 
 - Katalog kalemi: **1294** · fiyatlı: **1274**
 - Malzeme satırı kapsamı: **1810 / 1832** (%98.8)

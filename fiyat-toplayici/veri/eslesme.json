@@ -148,5 +148,71 @@
       "hc",
       "sr04"
     ]
+  },
+  "boncuk-ignesi": {
+    "arama": "boncuk iğnesi",
+    "zorunlu": [
+      "boncuk",
+      "igne"
+    ],
+    "max": 150
+  },
+  "boncuk-ipi": {
+    "arama": "boncuk ipi 50 metre",
+    "zorunlu": [
+      "boncuk ipi",
+      "50 metre"
+    ],
+    "max": 400
+  },
+  "harf-boncuk-seti": {
+    "arama": "harf boncuk",
+    "zorunlu": [
+      "harf",
+      "boncuk"
+    ],
+    "max": 200
+  },
+  "kupe-kancasi": {
+    "arama": "küpe kancası",
+    "zorunlu": [
+      "kupe kancasi"
+    ],
+    "max": 200
+  },
+  "taki-yapistiricisi": {
+    "arama": "takı yapıştırıcısı",
+    "zorunlu": [
+      "yapistiric"
+    ],
+    "max": 400
+  },
+  "yuvarlak-agizli-pense": {
+    "arama": "yuvarlak pense",
+    "zorunlu": [
+      "yuvarlak pense"
+    ],
+    "max": 400
+  },
+  "yuvarlak-uclu-pense": {
+    "arama": "yuvarlak pense",
+    "zorunlu": [
+      "yuvarlak pense"
+    ],
+    "max": 400
+  },
+  "kesme-pensesi": {
+    "arama": "yan keski",
+    "zorunlu": [
+      "yan keski"
+    ],
+    "max": 400
+  },
+  "yan-keski": {
+    "arama": "yan keski",
+    "zorunlu": [
+      "yan keski"
+    ],
+    "max": 400
   }
 }
