@@ -52,15 +52,36 @@ export async function calistir({ kaynaklar = KAYNAKLAR, bugun = new Date().toISO
     }
   }
 
+  // Fiyatsız bağlantılar (veri/baglantilar.csv: katalogId;magaza;url). Amazon gibi fiyatın yalnız
+  // resmi API'den gösterilebildiği mağazalar için: uygulama "Mağazada gör" linki gösterir.
+  const baglantilar = baglantilariOku(kok, new Set(malzemeler.map((m) => m.id)));
+
   // Fiyatlar değişmediyse eski tarihi koru: her gün boş "güncellendi" commit'i atılmasın
   const onceki = oku("cikti/fiyatlar.json", null);
-  const ayni = onceki && JSON.stringify(onceki.fiyatlar) === JSON.stringify(fiyatlar);
+  const ayni =
+    onceki &&
+    JSON.stringify(onceki.fiyatlar) === JSON.stringify(fiyatlar) &&
+    JSON.stringify(onceki.baglantilar ?? {}) === JSON.stringify(baglantilar);
   // surum 2: anahtarlar katalog kimliği (uygulama eski malzeme kimliğine de geri düşer)
   const cikti = { surum: 2, guncelleme: ayni ? onceki.guncelleme : bugun, fiyatlar };
+  if (Object.keys(baglantilar).length) cikti.baglantilar = baglantilar;
   mkdirSync(new URL("cikti/", kok), { recursive: true });
   writeFileSync(new URL("cikti/fiyatlar.json", kok), JSON.stringify(cikti, null, 2));
   log(`✔ ${Object.keys(fiyatlar).length}/${malzemeler.length} malzemenin fiyatı bulundu → cikti/fiyatlar.json`);
   return cikti;
+}
+
+export function baglantilariOku(kok, ids) {
+  const yol = new URL("veri/baglantilar.csv", kok);
+  if (!existsSync(yol)) return {};
+  const sonuc = {};
+  for (const s of readFileSync(yol, "utf8").split(/\r?\n/)) {
+    if (!s.trim() || s.startsWith("#")) continue;
+    const [id, magaza, url] = s.split(";").map((x) => x.trim());
+    if (!ids.has(id) || !magaza || !url?.startsWith("https://")) continue;
+    (sonuc[id] ??= []).push({ magaza, url });
+  }
+  return sonuc;
 }
 
 // Windows'ta da çalışsın: argv yolunu URL'ye çevirerek karşılaştır

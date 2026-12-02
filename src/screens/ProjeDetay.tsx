@@ -353,6 +353,7 @@ function MalzemeGrup({ baslik, liste }: { baslik: string; liste: Malzeme[] }) {
         {liste.map((m, i) => {
           const teklifler = [...fy.teklifler(m)].sort((x, y) => x.fiyat - y.fiyat);
           const f = teklifler[0];
+          const bag = !f && !m.evde ? fy.baglantilar(m)[0] : undefined;
           const listede = !!st.liste[m.kid!];
           const bende = st.bendeMi(m.kid!);
           const genis = acik === m.id && teklifler.length > 1;
@@ -372,6 +373,11 @@ function MalzemeGrup({ baslik, liste }: { baslik: string; liste: Malzeme[] }) {
                   <Pressable onPress={() => linkAc(f.url)} style={{ alignItems: "flex-end" }} hitSlop={6}>
                     <Text style={s.fiyat}>{tl(f.fiyat)}</Text>
                     <Text style={s.magaza}>{f.magaza} ›</Text>
+                  </Pressable>
+                ) : bag ? (
+                  <Pressable onPress={() => linkAc(bag.url)} style={{ alignItems: "flex-end" }} hitSlop={6}>
+                    <Text style={[yazi.kucuk, { fontStyle: "italic" }]}>{t("Mağazada gör")}</Text>
+                    <Text style={s.magaza}>{bag.magaza} ›</Text>
                   </Pressable>
                 ) : (
                   <Text style={[yazi.kucuk, { fontStyle: "italic", textAlign: "right", maxWidth: dar ? 64 : 96 }]}>
@@ -420,6 +426,8 @@ function FiyatNotu({ alet }: { alet: number }) {
     "Fiyatlar güvenilir mağazalardan toplanır; her malzemede en düşük fiyat gösterilir. Üstteki malzeme maliyeti yalnızca sarf malzemeleri kapsar ve her kalemden bir paket alındığını varsayar; kargo hariçtir.",
   );
   if (alet > 0) metin += "\n" + t("Elinde olmayan aletler için ek: en az {tutar}.", { tutar: tl(alet) });
+  // Amazon Ortaklar Programı açıklaması (zorunlu)
+  metin += "\n" + t("Bir Amazon Ortağı olarak Protyp, uygun alışverişlerden kazanç elde eder.");
   let renkNot: string = renk.yaziIkincil;
   if (fy.durum === "kapali") metin = t("Fiyat servisi henüz bağlanmadı. Fiyatlar yakında burada görünecek.");
   else if (fy.durum === "yukleniyor" && !fy.guncelleme) metin = t("Fiyatlar yükleniyor…");

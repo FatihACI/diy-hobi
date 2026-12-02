@@ -370,4 +370,7 @@ export const EN: Record<string, string> = {
   Önerilen: "Recommended",
   "₺/kWh": "₺/kWh",
   "≤ 1 saat": "≤ 1 hour",
+  "Mağazada gör": "See in store",
+  "Bir Amazon Ortağı olarak Protyp, uygun alışverişlerden kazanç elde eder.":
+    "As an Amazon Associate, Protyp earns from qualifying purchases.",
 };

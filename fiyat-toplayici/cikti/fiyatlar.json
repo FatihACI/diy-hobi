@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-02T09:13:34.367Z",
+  "guncelleme": "2026-12-02T10:52:59.076Z",
   "fiyatlar": {
     "matkap": [
       {
@@ -229,7 +229,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 199.9,
         "url": "https://www.takimalzemelerim.com/mini-taki-tasarimcilari-ve-elektronikciler-icin-yayli-yan-keski-115-mm",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       }
     ],
     "dekupaj-testere": [
@@ -827,7 +827,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 199.9,
         "url": "https://www.takimalzemelerim.com/mini-taki-tasarimcilari-icin-halka-acma-tel-kivirma-yayli-ucu-yuvarlak-pense-115-mm",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       }
     ],
     "zimba-tabancasi": [
@@ -1673,7 +1673,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 199.9,
         "url": "https://www.takimalzemelerim.com/hasulith-miyuki-boncuk-ve-degerli-tas-yapistiricisi-30-ml",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       },
       {
         "magaza": "Trendyol",
@@ -3037,7 +3037,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 19.9,
         "url": "https://www.takimalzemelerim.com/regal-boncuk-ignesi-12-numara",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       },
       {
         "magaza": "Trendyol",
@@ -3057,7 +3057,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 188.22,
         "url": "https://www.takimalzemelerim.com/miyuki-koyu-antrasit-rengi-boncuk-ipi-japon-50-metre-renk-kodu-22",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       }
     ],
     "boncuk-ve-pul": [
@@ -4759,7 +4759,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 54.43,
         "url": "https://www.takimalzemelerim.com/4x7mm-siyah-uzeri-renkli-kup-harf-boncuk-50-gr",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       },
       {
         "magaza": "Trendyol",
@@ -5947,7 +5947,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 199.9,
         "url": "https://www.takimalzemelerim.com/mini-taki-tasarimcilari-ve-elektronikciler-icin-yayli-yan-keski-115-mm",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       }
     ],
     "kestirme-fircasi": [
@@ -6451,7 +6451,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 34.9,
         "url": "https://www.takimalzemelerim.com/cengelli-kupe-kancasi-25-cift-50-adet",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       },
       {
         "magaza": "Hepsiburada",
@@ -10079,7 +10079,7 @@
         "magaza": "Kuzey Boncuk",
         "fiyat": 199.9,
         "url": "https://www.takimalzemelerim.com/mini-taki-tasarimcilari-icin-halka-acma-tel-kivirma-yayli-ucu-yuvarlak-pense-115-mm",
-        "guncelleme": "2026-12-02T09:13:34.367Z"
+        "guncelleme": "2026-12-02T10:52:59.076Z"
       }
     ],
     "yuvarlak-zimba": [
@@ -10312,6 +10312,32 @@
         "fiyat": 199,
         "url": "https://www.trendyol.com/welmg/deri-kaucuk-kolye-ipi-kahverengi-56-cm-uzunluk-3-adet-kolye-ipi-p-1223031555",
         "guncelleme": "2026-11-29"
+      }
+    ]
+  },
+  "baglantilar": {
+    "baglama-mengenesi": [
+      {
+        "magaza": "Amazon",
+        "url": "https://www.amazon.com.tr/dp/B0HC7WBZRY?tag=protyp-21"
+      }
+    ],
+    "baglama-ipligi": [
+      {
+        "magaza": "Amazon",
+        "url": "https://www.amazon.com.tr/dp/B0HCDMLMYK?tag=protyp-21"
+      }
+    ],
+    "kozmetik-bal-mumu-pastil": [
+      {
+        "magaza": "Amazon",
+        "url": "https://www.amazon.com.tr/dp/B0GTJ3S4MV?tag=protyp-21"
+      }
+    ],
+    "oluk-yonlendirici": [
+      {
+        "magaza": "Amazon",
+        "url": "https://www.amazon.com.tr/dp/B0BZ35T1HK?tag=protyp-21"
       }
     ]
   }

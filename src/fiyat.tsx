@@ -15,7 +15,9 @@ const ONBELLEK = "evde-hobi-fiyatlar-v1";
 const TAZELIK_MS = 6 * 60 * 60 * 1000; // 6 saatten eskiyse yeniden indir
 const ESKI_MS = 7 * 24 * 60 * 60 * 1000; // 7 günden eski fiyatlarda uyarı göster
 
-type Dosya = { surum: number; guncelleme: string; fiyatlar: Record<string, Fiyat[]> };
+// baglantilar: fiyatı gösterilmeyen mağaza linkleri (ör. Amazon: fiyat yalnız resmi API'den gösterilebilir)
+export type Baglanti = { magaza: string; url: string };
+type Dosya = { surum: number; guncelleme: string; fiyatlar: Record<string, Fiyat[]>; baglantilar?: Record<string, Baglanti[]> };
 type Kayit = { dosya: Dosya; indirilme: number; eski?: boolean };
 
 // Fiyatın gerçek tarihi: dosyanın yazılma zamanı değil, tekliflerin kontrol edildiği en son gün.
@@ -39,6 +41,8 @@ type Api = {
   eskiMi: boolean;
   teklifler: (m: Malzeme) => Fiyat[];
   enUcuz: (m: Malzeme) => Fiyat | undefined;
+  // fiyatsız mağaza linkleri; yalnız fiyatı olmayan kalemde gösterilir
+  baglantilar: (m: Malzeme) => Baglanti[];
   // toplam: yalnızca sarf malzemeler (aletler çoğu evde var; 3D yazıcı gibi kalemler maliyeti şişirmesin)
   maliyet: (p: Proje) => { toplam: number; fiyatliSayi: number; tumu: number; alet: number };
   yenile: () => Promise<void>;
@@ -111,6 +115,12 @@ export function FiyatProvider({ children }: { children: ReactNode }) {
   // Önce katalog kimliği (surum 2), yoksa eski malzeme kimliği (surum 1 dosyası)
   const teklifler = (m: Malzeme) => (m.kid && kayit?.dosya.fiyatlar[m.kid]) || kayit?.dosya.fiyatlar[m.id] || [];
   const enUcuz = (m: Malzeme) => [...teklifler(m)].sort((a, b) => a.fiyat - b.fiyat)[0];
+  const baglantilar = (m: Malzeme): Baglanti[] => {
+    const b = kayit?.dosya.baglantilar;
+    const l = (m.kid && b?.[m.kid]) || b?.[m.id] || [];
+    // Bozuk veri uygulamayı bozmasın: yalnız https bağlantıları
+    return Array.isArray(l) ? l.filter((x) => x && typeof x.magaza === "string" && /^https:\/\//.test(x.url)) : [];
+  };
   const guncelleme = kayit ? fiyatTarihi(kayit.dosya) : null;
 
   const api: Api = {
@@ -119,6 +129,7 @@ export function FiyatProvider({ children }: { children: ReactNode }) {
     eskiMi: !!kayit?.eski,
     teklifler,
     enUcuz,
+    baglantilar,
     maliyet: (p) => {
       const sarf = p.malzemeler.filter((m) => !m.arac && !m.evde);
       const fiyatli = sarf.filter((m) => enUcuz(m));
