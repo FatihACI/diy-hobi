@@ -12,7 +12,6 @@ Amaç: Trendyol/Hepsiburada dışı niş mağazalardan izinli ürün feed'i (XML
 |---|---|---|---|---|---|---|
 | 1 | Motorobit (İnfotek Elektronik) | Elektronik, Arduino, sensör | motorobit.com | info@motorobit.com | — | Yüksek (zaten CSV'de kaynak) |
 | 2 | direnc.net (İNT-EL) | Elektronik, komponent | direnc.net | destek@direnc.net | — | Yüksek |
-| 3 | Robotistan | Elektronik, robotik, 3D | robotistan.com | (form) | +90 850 766 0 425 | Yüksek — iletişim formundan |
 | 4 | Maketistan | Maket, boya, diorama | maketistan.com | bilgi@maketistan.com | 0850 532 24 25 | Orta |
 | 5 | Hobimodels | Maket, airbrush | hobimodels.com | info@hobimodels.com | +90 532 294 82 95 | Orta |
 | 6 | Poyrish | Mum, sabun | poyrish.com | iletisim@poyrish.com | +90 531 329 1932 | Orta |
@@ -21,11 +20,12 @@ Amaç: Trendyol/Hepsiburada dışı niş mağazalardan izinli ürün feed'i (XML
 | 9 | Kuzey Boncuk | Takı, Miyuki | takimalzemelerim.com | — | 0850 302 29 11 (WA) | Orta — WhatsApp |
 | 10 | Aktaş Hobi | Takı, makrome, keçe | aktashobi.com | — | 0850 242 24 10 (WA) | Orta — WhatsApp |
 | 11 | Deri Malzemeleri | Deri hobi | derimalzeme.com | — | 0538 440 91 69 (WA) | Orta — WhatsApp |
-| 12 | El ve Deri Sanatları | Deri, vegetal | elvederisanatlari.com | (site açılmadı, elle bak) | — | Düşük |
 | 13 | Akvaryum Bitkicim | Akvaryum, bitki | akvaryumbitkicim.com | — | +90 553 908 19 51 (WA) | Düşük |
 | 14 | Sakura Akvaryum | Akvaryum, karides | sakuraakvaryum.com | (gizli, sitede bak) | 0542 637 02 96 | Düşük |
 
-Sıra önerisi: 1–2–4–5–6 (e-posta var) → sonra WhatsApp grubu (7, 9, 10, 11, 13) → formlar (3, 8, 12, 14).
+Sıra önerisi: 1–2–4–5–6 (e-posta var) → sonra WhatsApp grubu (7, 8, 9, 10, 11, 13, 14).
+
+Listeden çıkarılanlar (2 Aralık, kullanıcı kararı): **Robotistan** (yalnız iletişim formu var, form pazarlama amaçlı KVKK açık rızası istiyor), **El ve Deri Sanatları** (site açılmadı, iletişim yolu yok).
 
 ## Ana e-posta şablonu
 
@@ -55,7 +55,6 @@ Protyp — protyp.app@gmail.com
 
 - **Motorobit:** Elektronik projelerimizde (Arduino, sensör, motor sürücü) birkaç ürününüzü zaten kaynak olarak gösteriyoruz; feed ile tüm listeyi doğru tutmak istiyoruz.
 - **direnc.net:** Elektronik projelerimizdeki direnç, kondansatör, modül ve kablo kalemleri için geniş ürün yelpazeniz çok uygun.
-- **Robotistan:** Robotik ve elektronik projelerimizde (Arduino, servo, sensör, 3D yazıcı malzemesi) ürünleriniz sık sık doğrudan eşleşiyor.
 - **Maketistan:** Maket ve diorama projelerimizde Tamiya/Vallejo boya, astar, macun ve el aletleri için sizi kaynak göstermek istiyoruz.
 - **Hobimodels:** Maket projelerimizdeki boya, maskeleme, maket bıçağı ve airbrush kalemleri için ürünleriniz birebir uyuyor.
 - **Poyrish:** Mum ve sabun yapım projelerimizde soya wax, esans, fitil ve kalıp kalemleri için sizi kaynak göstermek istiyoruz.
@@ -64,7 +63,6 @@ Protyp — protyp.app@gmail.com
 - **Kuzey Boncuk:** Takı projelerimizde Miyuki boncuk, ip, iğne ve takı aletleri için yetkili satış noktası olarak sizi göstermek istiyoruz.
 - **Aktaş Hobi:** Takı, makrome ve keçe projelerimizdeki ip, boncuk ve tel kalemleri için ürün yelpazeniz çok uygun.
 - **Deri Malzemeleri:** Deri hobi projelerimizde vegetal deri, mumlu ip, saraç iğnesi ve başlangıç setleri için sizi kaynak göstermek istiyoruz.
-- **El ve Deri Sanatları:** Deri projelerimizde vegetal deri ve deri el aletleri için sizi kaynak göstermek istiyoruz.
 - **Akvaryum Bitkicim:** Akvaryum projelerimizde canlı bitki, moss ve zemin malzemeleri için sizi kaynak göstermek istiyoruz.
 - **Sakura Akvaryum:** Akvaryum/aquascaping projelerimizde karides, bitki ve bakım ürünleri için sizi kaynak göstermek istiyoruz.
 
