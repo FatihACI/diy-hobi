@@ -79,5 +79,6 @@ Merhaba, ben Fatih. Evde hobi projelerini anlatan ücretsiz Protyp uygulamasın�
 | Maketistan | 2 Aralık 2026 (e-posta) | | | |
 | Hobimodels | 2 Aralık 2026 (e-posta) | | | |
 | Poyrish | 2 Aralık 2026 (e-posta) | | | |
+| Kuzey Boncuk | 2 Aralık 2026 (WhatsApp) | ✅ 2 Aralık, feed linkini kendileri paylaştı | Google Merchant XML (`veri/feedler.json`), 1308 ürün | 9 takı kalemi bağlandı (2d3d644). Yazışma = izin kanıtı, silinmesin |
 
 Cevap gelince: feed URL'sini `fiyat-toplayici` kaynaklarına ekle, eşleşme kurallarını `eslesme.json`'a yaz, izin e-postasını sakla (kanıt).
