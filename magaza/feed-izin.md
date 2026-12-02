@@ -76,6 +76,10 @@ Merhaba, ben Fatih. Evde hobi projelerini anlatan ücretsiz Protyp uygulamasın�
 
 | Mağaza | Gönderildi | Cevap | Feed URL / izin | Not |
 |---|---|---|---|---|
-| | | | | |
+| Motorobit | 2 Aralık 2026 (e-posta) | | | |
+| direnc.net | 2 Aralık 2026 (e-posta) | | | |
+| Maketistan | 2 Aralık 2026 (e-posta) | | | |
+| Hobimodels | 2 Aralık 2026 (e-posta) | | | |
+| Poyrish | 2 Aralık 2026 (e-posta) | | | |
 
 Cevap gelince: feed URL'sini `fiyat-toplayici` kaynaklarına ekle, eşleşme kurallarını `eslesme.json`'a yaz, izin e-postasını sakla (kanıt).
