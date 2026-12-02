@@ -3,7 +3,7 @@ import { DarkTheme, DefaultTheme, NavigationContainer, NavigationState } from "@
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { StatusBar } from "expo-status-bar";
 import { useRef } from "react";
-import { useWindowDimensions } from "react-native";
+import { useWindowDimensions, View } from "react-native";
 import { SafeAreaProvider, useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ikon } from "./src/components";
 import { IkonAdi } from "./src/data/types";
@@ -89,6 +89,7 @@ function Sekmeler() {
 // Tema veya dil değişince gezinme ağacı yeniden kurulur; kullanıcı bulunduğu ekranda kalsın diye durum saklanır
 function Gezinme({ durumRef }: { durumRef: { current?: NavigationState } }) {
   const { koyu } = useTema();
+  const ust = useSafeAreaInsets().top;
   const taban = koyu ? DarkTheme : DefaultTheme;
   const tema = {
     ...taban,
@@ -119,6 +120,11 @@ function Gezinme({ durumRef }: { durumRef: { current?: NavigationState } }) {
         <Stack.Screen name="Arac" component={AracDetay} />
         <Stack.Screen name="Rozetler" component={Rozetler} />
       </Stack.Navigator>
+      {/* Durum çubuğu zemini: kaydırılan içerik saat/pil simgelerinin altına girmesin */}
+      <View
+        pointerEvents="none"
+        style={{ position: "absolute", top: 0, left: 0, right: 0, height: ust, backgroundColor: renk.arkaPlan }}
+      />
       <IlkAcilisUyarisi />
     </NavigationContainer>
   );

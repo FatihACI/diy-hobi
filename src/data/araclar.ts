@@ -35,6 +35,7 @@ export type Arac = {
   ozet: string;
   ikon: IkonAdi;
   kategoriler: string[]; // ilgili kategori id'leri (proje detayında kısayol)
+  projeler?: string[]; // kategorisi dışında, kısayolun ayrıca gösterileceği tek tek projeler
   alanlar: Alan[];
   hesapla: (v: Degerler) => Hesap;
   not: string;
@@ -333,7 +334,9 @@ export const ARACLAR: Arac[] = [
     ad: "Akvaryum hacmi",
     ozet: "Litre, net su ve su değişimi",
     ikon: "fishbowl-outline",
-    kategoriler: ["akvaryum", "terraryum"],
+    kategoriler: ["akvaryum"],
+    // Teraryumda yalnız dikdörtgen tank/kutu kullanan projeler (kavanoz, küre, ızgara vb. için anlamsız)
+    projeler: ["akvaryumdan-terraryum", "biyoaktif-terraryum", "wardian-kutusu"],
     alanlar: [
       { tip: "sayi", id: "u", etiket: "Uzunluk", birim: "cm", varsayilan: 60 },
       { tip: "sayi", id: "g", etiket: "Genişlik", birim: "cm", varsayilan: 30 },
@@ -360,4 +363,5 @@ export const ARACLAR: Arac[] = [
 ];
 
 export const aracBul = (id: string) => ARACLAR.find((a) => a.id === id);
-export const kategoriAraclari = (kategoriId: string) => ARACLAR.filter((a) => a.kategoriler.includes(kategoriId));
+export const kategoriAraclari = (kategoriId: string, projeId?: string) =>
+  ARACLAR.filter((a) => a.kategoriler.includes(kategoriId) || (!!projeId && !!a.projeler?.includes(projeId)));

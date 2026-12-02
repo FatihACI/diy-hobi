@@ -40,7 +40,7 @@ export default function ProjeDetay({ route, navigation }: P) {
   const eksikler = p.malzemeler.filter((m) => !st.bendeMi(m.kid!));
   const sanaMaliyet = eksikler.reduce((t, m) => t + (fy.enUcuz(m)?.fiyat ?? 0), 0);
   const bendeSayi = p.malzemeler.length - eksikler.length;
-  const araclar = kategoriAraclari(p.kategoriId);
+  const araclar = kategoriAraclari(p.kategoriId, p.id);
   const tamam = st.tamamlandiMi(p.id);
   const hepsiBitti = biten.length === p.adimlar.length;
   const [yeniRozet, setYeniRozet] = useState<string[]>([]);
