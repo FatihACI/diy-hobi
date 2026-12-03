@@ -2,5 +2,6 @@
 import type { ProjeTanim } from "./tip";
 import { epoksiDugme } from "./epoksi-dugme";
 import { kusYemligi } from "./kus-yemligi";
+import { kusYuvasi } from "./kus-yuvasi";
 
-export const PROJELER: ProjeTanim[] = [epoksiDugme, kusYemligi];
+export const PROJELER: ProjeTanim[] = [epoksiDugme, kusYemligi, kusYuvasi];
