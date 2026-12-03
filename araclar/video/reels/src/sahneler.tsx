@@ -1,31 +1,27 @@
 // Reels sahneleri (1080×1920): üstte bilgi / adım sahnesi, ortada altyazı, altta anlatıcı.
 import React from "react";
 import { Audio } from "@remotion/media";
+import { fitText } from "@remotion/layout-utils";
 import { Easing, Img, Interactive, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import veri from "./data/veri.json";
-import { ADIM_SAHNELERI, ADIM_SESLERI } from "./adimlar";
-import { Altyazi, ANLATIM } from "./Altyazi";
+import { Altyazi } from "./Altyazi";
+import { useProje } from "./baglam";
 import { Anlatici, Anlatim, MarkaBandi, Zemin, useSaniye } from "./ortak";
 import { BASLA, BASLIK, GOVDE, R, W } from "./tema";
 
-type Proje = {
-  ad: string;
-  sure: string;
-  zorluk: string;
-  malzemeler: { ad: string; miktar: string }[];
-  adimlar: { baslik: string; aciklama: string }[];
-  ipuclari: string[];
-};
-const P = (veri as unknown as { proje: Proje }).proje;
+export const adimAdi = (k: number) => `${String(4 + k).padStart(2, "0")}-adim${k + 1}`;
 
 const giris = (frame: number, fps: number, bas = 0, sure = 0.6) =>
   interpolate(frame, [bas * fps, (bas + sure) * fps], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.16, 1, 0.3, 1) });
 
 // ---------- 1. Giriş ----------
 export const Giris: React.FC = () => {
+  const proje = useProje();
+  const P = proje.veri.proje;
   const ad = "01-giris";
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const sigdir = (text: string, pay = 0) => fitText({ text, withinWidth: 930 - pay, fontFamily: BASLIK, fontWeight: 800 }).fontSize;
+  const baslikBoy = Math.min(124, sigdir(proje.baslik.once), sigdir(`${proje.baslik.vurgu} ${proje.baslik.sonra}`, 40));
   return (
     <Zemin>
       <Anlatim ad={ad} />
@@ -34,18 +30,23 @@ export const Giris: React.FC = () => {
         name="Kategori"
         style={{ position: "absolute", left: 80, top: 255, fontFamily: GOVDE, fontWeight: 700, fontSize: 42, color: R.mor, letterSpacing: 1, opacity: giris(frame, fps) }}
       >
-        EPOKSİ REÇİNE · {P.zorluk.toLocaleUpperCase("tr")}
+        {(P.kategoriAd ?? "").toLocaleUpperCase("tr")} · {P.zorluk.toLocaleUpperCase("tr")}
       </Interactive.Div>
       <Interactive.Div
         name="Başlık"
         style={{
           position: "absolute",
           left: 74,
+          right: 60,
           top: 320,
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "flex-start",
+          gap: 10,
           fontFamily: BASLIK,
           fontWeight: 800,
-          fontSize: 124,
-          lineHeight: 1.08,
+          fontSize: baslikBoy,
+          lineHeight: 1.12,
           color: R.yazi,
           opacity: giris(frame, fps, 0.3, 0.7),
           translate: interpolate(frame, [0.3 * fps, 1.0 * fps], ["0px 40px", "0px 0px"], {
@@ -55,27 +56,26 @@ export const Giris: React.FC = () => {
           }),
         }}
       >
-        Evde <span style={{ background: R.mor, color: "#fff", borderRadius: 30, padding: "0 18px" }}>epoksi</span>
-        <br />
-        düğme yap
-      </Interactive.Div>
-      <Interactive.Div
-        name="Süre"
-        style={{
-          position: "absolute",
-          left: 80,
-          top: 640,
-          fontFamily: GOVDE,
-          fontWeight: 700,
-          fontSize: 40,
-          color: R.mor,
-          background: R.morAcik,
-          borderRadius: 40,
-          padding: "10px 26px",
-          opacity: giris(frame, fps, 0.9),
-        }}
-      >
-        {P.sure}
+        <div>{proje.baslik.once}</div>
+        <div style={{ whiteSpace: "nowrap" }}>
+          <span style={{ background: R.mor, color: "#fff", borderRadius: 30, padding: "0 18px" }}>{proje.baslik.vurgu}</span> {proje.baslik.sonra}
+        </div>
+        <div
+          style={{
+            marginTop: 26,
+            fontFamily: GOVDE,
+            fontWeight: 700,
+            fontSize: 40,
+            lineHeight: 1.2,
+            color: R.mor,
+            background: R.morAcik,
+            borderRadius: 40,
+            padding: "10px 26px",
+            opacity: giris(frame, fps, 0.9),
+          }}
+        >
+          {P.sure}
+        </div>
       </Interactive.Div>
       <Altyazi ad={ad} y={1040} />
       <Anlatici ad={ad} />
@@ -85,10 +85,12 @@ export const Giris: React.FC = () => {
 
 // ---------- 2. Malzemeler ----------
 export const Malzemeler: React.FC = () => {
+  const proje = useProje();
+  const P = proje.veri.proje;
   const ad = "02-malzeme";
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const k = ANLATIM[ad].kelimeler;
+  const k = proje.anlatim[ad].kelimeler;
   const bas = BASLA + (k[2]?.startMs ?? 1000) / 1000;
   const son = BASLA + k[k.length - 1].startMs / 1000;
   const n = P.malzemeler.length;
@@ -135,16 +137,12 @@ export const Malzemeler: React.FC = () => {
 };
 
 // ---------- 3. Güvenlik ----------
-const KISA_GUVENLIK: [string, string][] = [
-  ["Nitril eldiven", "+ havalandırma"],
-  ["Cilde bulaşırsa", "sabunlu su (alkol değil)"],
-  ["Delerken gözlük", "parça sabit, elde değil"],
-];
 export const Guvenlik: React.FC = () => {
+  const proje = useProje();
   const ad = "03-guvenlik";
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const k = ANLATIM[ad].kelimeler;
+  const k = proje.anlatim[ad].kelimeler;
   return (
     <Zemin>
       <Anlatim ad={ad} />
@@ -159,8 +157,8 @@ export const Guvenlik: React.FC = () => {
           </svg>
           <span style={{ fontFamily: BASLIK, fontWeight: 800, fontSize: 70, color: R.uyari }}>Önce güvenlik</span>
         </div>
-        {KISA_GUVENLIK.map(([b1, b2], i) => {
-          const ti = BASLA + k[Math.floor(k.length * (0.12 + 0.3 * i))].startMs / 1000;
+        {proje.guvenlikKisa.map(([b1, b2], i) => {
+          const ti = BASLA + k[Math.floor(k.length * (0.1 + (0.8 * i) / proje.guvenlikKisa.length))].startMs / 1000;
           const b = giris(frame, fps, ti - 0.1, 0.5);
           return (
             <div key={i} style={{ position: "absolute", left: 50, top: 240 + i * 165, display: "flex", gap: 26, opacity: b, translate: `${40 * (1 - b)}px 0px` }}>
@@ -185,11 +183,13 @@ export const Guvenlik: React.FC = () => {
 const S_Y = 470;
 const S_H = (W * 150) / 240;
 export const Adim: React.FC<{ k: number }> = ({ k }) => {
-  const ad = `0${4 + k}-adim${k + 1}`;
+  const proje = useProje();
+  const P = proje.veri.proje;
+  const ad = adimAdi(k);
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = useSaniye();
-  const Sahne = ADIM_SAHNELERI[k];
+  const Sahne = proje.adimlar[k];
   const n = P.adimlar.length;
   const adim = P.adimlar[k];
   return (
@@ -226,7 +226,8 @@ export const Adim: React.FC<{ k: number }> = ({ k }) => {
           top: 290,
           fontFamily: BASLIK,
           fontWeight: 800,
-          fontSize: 108,
+          fontSize: Math.min(108, fitText({ text: adim.baslik, withinWidth: 930, fontFamily: BASLIK, fontWeight: 800 }).fontSize),
+          whiteSpace: "nowrap",
           color: R.yazi,
           opacity: giris(frame, fps, 0.1),
           translate: interpolate(frame, [0.1 * fps, 0.7 * fps], ["0px 30px", "0px 0px"], {
@@ -246,24 +247,51 @@ export const Adim: React.FC<{ k: number }> = ({ k }) => {
       >
         <Sahne t={t} />
       </svg>
-      {ADIM_SESLERI[k].map(([src, bas, sure, ses], i) => (
+      {(proje.efektler[k] ?? []).map(([src, bas, sure, ses], i) => (
         <Sequence key={i} from={Math.round(bas * fps)} durationInFrames={Math.round(sure * fps)} name={`Efekt ${src}`} layout="none">
           <Audio src={staticFile(src)} volume={ses} />
         </Sequence>
       ))}
       <Altyazi ad={ad} y={1280} />
-      <Interactive.Div
-        name="Adım açıklaması"
-        style={{ position: "absolute", left: 80, right: 80, top: 1530, fontFamily: GOVDE, fontSize: 44, lineHeight: 1.35, color: R.yazi2, opacity: giris(frame, fps, 0.6) }}
-      >
-        {adim.aciklama}
-      </Interactive.Div>
+      {adim.kontrol ? (
+        <Interactive.Div
+          name="Doğru mu"
+          style={{
+            position: "absolute",
+            left: 74,
+            right: 74,
+            top: 1500,
+            display: "flex",
+            gap: 22,
+            alignItems: "flex-start",
+            background: "#ECFDF5",
+            borderRadius: 28,
+            padding: "26px 30px",
+            opacity: giris(frame, fps, 0.8),
+            translate: `0px ${20 * (1 - giris(frame, fps, 0.8))}px`,
+          }}
+        >
+          <div style={{ flexShrink: 0, width: 54, height: 54, borderRadius: 27, background: "#059669", color: "#fff", fontSize: 34, fontWeight: 800, display: "flex", alignItems: "center", justifyContent: "center" }}>✓</div>
+          <div style={{ fontFamily: GOVDE, fontSize: 40, lineHeight: 1.3, color: "#065F46" }}>
+            <b>Doğru mu?</b> {adim.kontrol}
+          </div>
+        </Interactive.Div>
+      ) : (
+        <Interactive.Div
+          name="Adım açıklaması"
+          style={{ position: "absolute", left: 80, right: 80, top: 1530, fontFamily: GOVDE, fontSize: 44, lineHeight: 1.35, color: R.yazi2, opacity: giris(frame, fps, 0.6) }}
+        >
+          {adim.aciklama.split(/(?<=[.!?])\s+/).slice(0, 2).join(" ")}
+        </Interactive.Div>
+      )}
     </Zemin>
   );
 };
 
 // ---------- İpucu ----------
 export const Ipucu: React.FC = () => {
+  const proje = useProje();
+  const P = proje.veri.proje;
   const ad = "90-ipucu";
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();

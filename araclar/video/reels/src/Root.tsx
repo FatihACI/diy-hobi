@@ -1,16 +1,14 @@
 import React from "react";
-import { Composition, Folder } from "remotion";
-import { Reels, SAHNELER, toplamSure } from "./Reels";
-import { sahneSuresi } from "./ortak";
+import { Composition } from "remotion";
+import { PROJELER } from "./projeler";
+import { Reels, toplamSure } from "./Reels";
 import { FPS, H, W } from "./tema";
 
+// Her proje bir kompozisyon: id = proje kimliği (ör. kus-yemligi)
 export const RemotionRoot: React.FC = () => (
   <>
-    <Folder name="Sahneler">
-      {SAHNELER.map((s) => (
-        <Composition key={s.ad} id={`S${s.ad}`} component={s.C} width={W} height={H} fps={FPS} durationInFrames={sahneSuresi(s.ad, s.taban, FPS)} />
-      ))}
-    </Folder>
-    <Composition id="EpoksiDugme" component={Reels} width={W} height={H} fps={FPS} durationInFrames={toplamSure()} />
+    {PROJELER.map((p) => (
+      <Composition key={p.id} id={p.id} component={Reels} defaultProps={{ id: p.id }} width={W} height={H} fps={FPS} durationInFrames={toplamSure(p)} />
+    ))}
   </>
 );

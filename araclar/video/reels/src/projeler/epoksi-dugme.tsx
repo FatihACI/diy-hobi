@@ -1,12 +1,15 @@
 // Epoksi düğme: 4 adım sahnesi (viewBox 0 0 240 150), renkli/gölgeli. Şekiller uygulamadaki adım çiziminden;
 // aleti ekran dışından uzanan kol (haki gömlek + nitril eldiven) tutar. Her sahne t (sn) alır.
 import React from "react";
-import veri from "./data/veri.json";
-import type { CizimVeri } from "./Cizgi";
-import { Atolye, Golge, Kol, MUREKKEP, Parca, Sivi, Tanimlar, yay } from "./renkli";
-import { aralik, ease, lerp, rastgele, type Nokta } from "./yardimci";
+import veri from "../data/projeler/epoksi-dugme/veri.json";
+import anlatim from "../data/projeler/epoksi-dugme/anlatim.json";
+import anlatici from "../data/projeler/epoksi-dugme/anlatici.json";
+import { Atolye, Golge, Kol, MUREKKEP, Parca, Sivi, Tanimlar, yay } from "../renkli";
+import { aralik, ease, lerp, rastgele, type Nokta } from "../yardimci";
+import type { Anlatim, Efekt, ProjeTanim, Veri } from "./tip";
 
-const ADIMLAR = (veri as unknown as { adim: CizimVeri[] }).adim;
+const V = veri as unknown as Veri;
+const ADIMLAR = V.adim;
 const BELIRME = 1.2;
 
 /** Nesnelerin belirme oranı (sırayla, 0..1) */
@@ -297,11 +300,10 @@ export const Adim4: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-export const ADIM_SAHNELERI = [Adim1, Adim2, Adim3, Adim4];
 
 /** Adım ses efektleri: [dosya, başlangıç sn, süre sn, ses] */
-export const ADIM_SESLERI: [string, number, number, number][][] = [
-  [0, 1, 2, 3].map((k) => ["sfx/dokum.wav", BELIRME + k * 1.15 + 0.38, 0.67, 0.35] as [string, number, number, number]),
+const EFEKTLER: Efekt[][] = [
+  [0, 1, 2, 3].map((k) => ["sfx/dokum.wav", BELIRME + k * 1.15 + 0.38, 0.67, 0.35] as Efekt),
   [
     ["sfx/klik.wav", BELIRME + 0.25, 0.3, 0.5],
     ["sfx/uv.wav", BELIRME + 0.3, 3.2, 0.25],
@@ -313,3 +315,50 @@ export const ADIM_SESLERI: [string, number, number, number][][] = [
   ],
   [["sfx/zimpara.wav", BELIRME + 0.8, 3.6, 0.35]],
 ];
+
+// Bitmiş ürün: iki parlak düğme (avatar videosu yokken alt kısımda)
+const BuyukDugme: React.FC<{ r: number; delik: number }> = ({ r, delik }) => {
+  const rr = rastgele(r);
+  const d = delik === 4 ? [[-0.22, -0.22], [0.22, -0.22], [-0.22, 0.22], [0.22, 0.22]] : [[-0.22, 0], [0.22, 0]];
+  return (
+    <g>
+      <circle r={r} fill="url(#recine)" stroke={MUREKKEP} strokeWidth={1.6} />
+      <circle r={r * 0.82} fill="none" stroke="#4C1D95" strokeOpacity={0.35} strokeWidth={1.2} />
+      {Array.from({ length: Math.floor(r * 1.4) }, (_, i) => {
+        const a = rr() * 6.28,
+          q = rr() * (r - 4);
+        return <circle key={i} cx={Math.cos(a) * q} cy={Math.sin(a) * q} r={0.5 + rr() * 0.5} fill={rr() < 0.7 ? "#FCD34D" : "#fff"} opacity={0.9} />;
+      })}
+      {d.map(([x, y], i) => (
+        <circle key={i} cx={x * r} cy={y * r} r={r * 0.08} fill="#2A1B3D" />
+      ))}
+      <path d={`M${-r * 0.65} ${-r * 0.4} A${r * 0.8} ${r * 0.8} 0 0 1 ${r * 0.05} ${-r * 0.78}`} stroke="#fff" strokeOpacity={0.8} strokeWidth={2.2} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+const Bitmis: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    <g transform={`translate(95 95) rotate(${-8 + 6 * Math.sin(t * 1.2)})`}>
+      <BuyukDugme r={38} delik={4} />
+    </g>
+    <g transform={`translate(160 118) rotate(${10 + 5 * Math.sin(t * 1.5 + 1)})`}>
+      <BuyukDugme r={26} delik={2} />
+    </g>
+  </g>
+);
+
+export const epoksiDugme: ProjeTanim = {
+  id: "epoksi-dugme",
+  baslik: { once: "Evde", vurgu: "epoksi", sonra: "düğme yap" },
+  guvenlikKisa: [
+    ["Nitril eldiven", "+ havalandırma"],
+    ["Cilde bulaşırsa", "sabunlu su (alkol değil)"],
+    ["Delerken gözlük", "parça sabit, elde değil"],
+  ],
+  adimlar: [Adim1, Adim2, Adim3, Adim4],
+  efektler: EFEKTLER,
+  Bitmis,
+  veri: V,
+  anlatim: anlatim as unknown as Anlatim,
+  anlatici,
+};
