@@ -1,0 +1,13 @@
+{
+ "01-giris": "Merhaba! Bugün şamandıralı bir olta takımı kuruyoruz. Kolay bir iş, yarım saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: ana misina, ince köstek misinası, kaydırmalı şamandıra, fırdöndü, olta iğnesi, saçma kurşunlar, şamandıra stoperi ve küçük bir makas.",
+ "03-guvenlik": "Önce güvenlik. Avlanmadan önce bölgedeki yasakları ve boy ölçülerini kontrol ediyorum. Atış yaparken arkamda kimse olmamalı. Kopan misinayı asla doğaya bırakmıyorum.",
+ "04-adim1": "Birinci adım: stoperi takıyorum. Misinayı stoper tüpünden geçirip stoperi kaydırıyorum. Stoperle şamandıra arası, yemin su altındaki derinliği.",
+ "05-adim2": "İkinci adım: şamandırayı geçiriyorum. Anteni yukarı, gövdesi aşağı bakıyor. Üstünde yazan taşıma gramajını not ediyorum.",
+ "06-adim3": "Üçüncü adım: kurşunları kademeli sıkıyorum. Toplam ağırlık şamandıranın gramajına eşit olmalı. Büyükleri üstte topluyorum, küçükleri aşağıya aralıklı diziyorum.",
+ "07-adim4": "Dördüncü adım: fırdöndüyü klinç düğümüyle bağlıyorum. Misinayı halkadan geçirip beş yedi tur sarıyorum, ucu halkalardan geçirip ıslatarak sıkıyorum.",
+ "08-adim5": "Beşinci adım: köstek hazırlıyorum. İnce misinanın bir ucuna iğneyi, diğer ucuna fırdöndüyü bağlıyorum. Takılmada sadece iğne kopar.",
+ "09-adim6": "Son adım: suda ayarlıyorum. Şamandıra yatıyorsa kurşun ekliyorum, batıyorsa çıkarıyorum. Doğru ayarda suyun üstünde sadece anten kalıyor.",
+ "90-ipucu": "Küçük bir ipucu: köstek ana misinadan ince olursa takılmada şamandıran kurtulur.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

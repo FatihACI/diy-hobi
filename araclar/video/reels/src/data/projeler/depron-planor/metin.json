@@ -1,0 +1,15 @@
+{
+ "01-giris": "Merhaba! Bugün depron köpükten elle atılan bir planör yapıyoruz. Kolay bir proje, iki saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: depron köpük levha, dört milimetrelik çubuk, köpüğe uygun yapıştırıcı, oyun hamuru, maket bıçağı, çelik cetvel ve zımpara.",
+ "03-guvenlik": "Önce güvenlik. Planörü asla insanlara, hayvanlara ya da araçlara doğru atmıyorum. Kesimi yetişkin yapıyor.",
+ "04-adim1": "Birinci adım: parçaları çiziyorum. Altmışa on kanat, yirmiye altı yatay kuyruk ve küçük bir dikey kuyruk.",
+ "05-adim2": "İkinci adım: kesiyorum. Çelik cetveli bastırıp bıçağı iki üç hafif geçişle çekiyorum. Tek seferde bastırmak köpüğü yırtar.",
+ "06-adim3": "Üçüncü adım: kanada profil veriyorum. Ön kenarı zımparayla yuvarlatıyor, arka kenarı inceltiyorum. Kesit damla gibi.",
+ "07-adim4": "Dördüncü adım: dihedral veriyorum. Kanadı ortadan kesip uçları dört beş santimetre kaldırıyor ve yapıştırıyorum.",
+ "08-adim5": "Beşinci adım: gövdeye birleştiriyorum. Kanat çubuğun önden üçte birine, kuyruklar arka uca. Hepsi dik ve paralel.",
+ "09-adim6": "Altıncı adım: ağırlık merkezini ayarlıyorum. Kanadın önden yüzde otuzundan tutuyorum, burun hafif aşağı bakana kadar hamur ekliyorum.",
+ "10-adim7": "Yedinci adım: kayma testi. Rüzgarsız bir günde, çimenlikte, planörü göz hizasından yumuşakça itiyorum.",
+ "11-adim8": "Son adım: trim ayarı. Dalıyorsa ağırlık alıyor, dalgalanıyorsa ekliyorum. Bir yana dönüyorsa dikey kuyruğu hafif büküyorum.",
+ "90-ipucu": "Küçük bir ipucu: rüzgarsız bir akşamüstü en iyi deneme zamanı.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

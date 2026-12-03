@@ -1,0 +1,14 @@
+{
+ "01-giris": "Merhaba! Bugün makrome bir duvar süsü yapıyoruz. Orta seviye bir proje, üç saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: pamuk makrome ipi, elli santimetrelik ahşap çubuk, kumaş makası ve bir tarak.",
+ "03-guvenlik": "Önce güvenlik. Makası kapalı ve çocukların ulaşamayacağı bir yerde tutuyorum.",
+ "04-adim1": "Birinci adım: çubuğu asıp ipleri kesiyorum. Çubuğu göz hizasına asıyorum, iki buçuk metrelik on altı ip kesiyorum.",
+ "05-adim2": "İkinci adım: ipleri ters baş düğümüyle çubuğa takıyorum. On altı ipi eşit aralıkla diziyorum.",
+ "06-adim3": "Üçüncü adım: ilk kare düğüm sırası. Dörderli gruplara, çubuktan üç santimetre aşağıda aynı hizada düğüm atıyorum.",
+ "07-adim4": "Dördüncü adım: kaydırmalı ikinci sıra. Komşu düğümlerden ikişer ip alıp yeni gruplar kuruyorum.",
+ "08-adim5": "Beşinci adım: ters üçgen deseni. Her sırada iki kenardan birer grup eksiltiyorum, ortada tek düğüme iniyor.",
+ "09-adim6": "Altıncı adım: çapraz şerit. Kılavuz ipe diğerlerini çift yarım düğümle sarıyor, ortada buluşan bir V çiziyorum.",
+ "10-adim7": "Son adım: saçağı kesip tarıyorum. Uçları V biçiminde kesiyor, tarakla iplikleri açıyorum.",
+ "90-ipucu": "Küçük bir ipucu: çubuğu bir kapı koluna ya da askılığa asmak işi çok kolaylaştırır.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

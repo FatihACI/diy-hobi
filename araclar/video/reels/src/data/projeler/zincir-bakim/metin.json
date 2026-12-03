@@ -1,0 +1,13 @@
+{
+ "01-giris": "Merhaba! Bugün bisiklet zincirini temizleyip yağlıyoruz. Kolay bir bakım, yarım saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: zincir temizleyici, zincir fırçası, bisiklet zincir yağı, temiz bez ve zincir aşınma ölçer.",
+ "03-guvenlik": "Önce güvenlik. Yağın janta ve fren disklerine bulaşmamasına dikkat ediyorum, frenleme gücünü düşürür.",
+ "04-adim1": "Birinci adım: aşınmayı ölçüyorum. Ölçer tamamen oturuyorsa zincir uzamış demektir, zamanında değişen zincir dişlileri kurtarır.",
+ "05-adim2": "İkinci adım: hazırlanıyorum. Altına karton seriyorum, disk frenleri bezle sarıyorum.",
+ "06-adim3": "Üçüncü adım: temizliyorum. Pedalı geri çevirirken temizleyici sıkıp fırçayla baklaları ve dişlileri ovuyorum.",
+ "07-adim4": "Dördüncü adım: durulayıp kuruluyorum. Az suyla durulayıp bezle siliyorum. Yağ ıslak zincire tutmaz.",
+ "08-adim5": "Beşinci adım: yağlıyorum. Her baklanın makarasına bir damla. Vitesleri birkaç kez değiştirip yağı içeri işliyorum.",
+ "09-adim6": "Son adım: fazlasını silip deniyorum. Yağ içeride kalmalı. Disklerin temiz olduğunu kontrol edip kısa bir sürüş yapıyorum.",
+ "90-ipucu": "Küçük bir ipucu: kuru havada kuru tip, yağmurlu havada ıslak tip yağ kullan.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

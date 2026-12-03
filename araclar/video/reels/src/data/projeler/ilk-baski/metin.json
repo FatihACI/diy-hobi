@@ -1,0 +1,14 @@
+{
+ "01-giris": "Merhaba! Bugün 3D yazıcıda tabla seviyeleme ve ilk baskıyı yapıyoruz. Kolay bir iş, bir buçuk saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: FDM 3D yazıcı, PLA filament, bir A4 kağıt, izopropil alkol, mikrofiber bez, dijital kumpas ve spatula.",
+ "03-guvenlik": "Önce güvenlik. Nozül iki yüz dereceyi geçiyor, çalışırken dokunmuyorum. Yazıcıyı uzun süre gözetimsiz bırakmıyorum ve odayı havalandırıyorum.",
+ "04-adim1": "Birinci adım: kurup kontrol ediyorum. Kayışlar gergin, vidalar sıkı, tablada boşluk yok.",
+ "05-adim2": "İkinci adım: filamenti yüklüyorum. Nozülü ısıtıp filamentin ucunu kırk beş derece kesiyorum ve ince bir iplik akana kadar itiyorum.",
+ "06-adim3": "Üçüncü adım: tablayı alkolle siliyorum. Bundan sonra tablaya parmakla dokunmuyorum.",
+ "07-adim4": "Dördüncü adım: seviyeliyorum. Tabla sıcakken her köşede nozülün altına kağıt koyup hafif sürtünmeyle kayacak şekilde ayarlıyorum.",
+ "08-adim5": "Beşinci adım: dilimliyorum. Hazır profille yirmi milimetrelik kalibrasyon küpünü dilimleyip yazıcıya aktarıyorum.",
+ "09-adim6": "Altıncı adım: ilk katmanı izliyorum. Çizgiler hafif ezik ve yapışık olmalı. Boşluk varsa nozül yüksek, dalgalıysa alçak.",
+ "10-adim7": "Son adım: bitirip ölçüyorum. Tabla soğuyunca küpü spatulayla çıkarıyor, kumpasla üç kenarı ölçüyorum.",
+ "90-ipucu": "Küçük bir ipucu: ilk katman yapışmıyorsa tabla sıcaklığını ve seviyelemeyi kontrol et.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

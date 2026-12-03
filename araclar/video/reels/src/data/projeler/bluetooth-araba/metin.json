@@ -1,0 +1,16 @@
+{
+ "01-giris": "Merhaba! Bugün telefonla kumanda edilen bir Arduino araba yapıyoruz. Orta seviye bir proje, üç dört saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: iki tekerlekli araba şasisi, Arduino Uno, L298N motor sürücü, HC-05 Bluetooth modülü, bir ve iki kiloohm direnç, altılı pil yuvası ve jumper kablolar.",
+ "03-guvenlik": "Önce güvenlik. Pilleri ters takmıyorum, kısa devre ısınır. Lehim yapacaksam havalandırma ve stand kullanıyorum. Lityum pilde korumalı pil şart.",
+ "04-adim1": "Birinci adım: şasiyi kuruyorum. Motorları vidalıyorum, tekerlekleri millere bastırıyorum ve sarhoş tekerleği takıyorum.",
+ "05-adim2": "İkinci adım: kartları yerleştiriyorum. Arduino'yu, sürücüyü ve pil yuvasını şasiye sabitliyorum. Kartların altı metale değmiyor.",
+ "06-adim3": "Üçüncü adım: motorları sürücüye bağlıyorum. Sol motor bir ve iki, sağ motor üç ve dört numaralı çıkışlara.",
+ "07-adim4": "Dördüncü adım: kontrol pinlerini bağlıyorum. Sürücünün girişlerini Arduino'nun beş, altı, dokuz ve on numaralı pinlerine götürüyorum.",
+ "08-adim5": "Beşinci adım: Bluetooth modülünü bağlıyorum. Modülün girişine iki dirençle gerilim bölücü yapıyorum, üç virgül üç voltluk girişi korunuyor.",
+ "09-adim6": "Altıncı adım: gücü bağlıyorum. Pili sürücüye bağlıyor, sürücünün toprağını Arduino'nun toprağıyla birleştiriyorum. Ortak toprak şart.",
+ "10-adim7": "Yedinci adım: kodu yüklüyorum. Pil kapalıyken Arduino'yu USB ile bağlayıp kodu yüklüyorum.",
+ "11-adim8": "Sekizinci adım: telefonu eşleştirip test ediyorum. Tekerlekler havadayken HC-05'e bağlanıp ileri, geri, sağ ve sol tuşlarını deniyorum.",
+ "12-adim9": "Son adım: yönleri düzeltiyorum. Ters dönen motorun kablolarını yer değiştirip arabayı yere indiriyorum.",
+ "90-ipucu": "Küçük bir ipucu: araba ters gidiyorsa o motorun iki kablosunu yer değiştir, kod değiştirmene gerek yok.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

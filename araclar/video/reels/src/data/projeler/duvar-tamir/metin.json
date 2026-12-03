@@ -1,0 +1,14 @@
+{
+ "01-giris": "Merhaba! Bugün duvardaki delik ve çatlakları tamir ediyoruz. Kolay bir iş; bir saat artı kuruma.",
+ "02-malzeme": "İhtiyacımız olanlar: hazır dolgu macunu, spatulalar, zımpara ve takozu, fileli tamir bandı, astar ve duvar boyası.",
+ "03-guvenlik": "Önce güvenlik. Zımparalarken toz maskesi takıyorum. Priz ve anahtar yakınında çalışırken sigortayı kapatıyorum.",
+ "04-adim1": "Birinci adım: temizleyip hazırlanıyorum. Dübeli çıkarıyorum, gevşek sıvayı kazıyıp tozu alıyorum.",
+ "05-adim2": "İkinci adım: küçük delikleri dolduruyorum. Macunu bastırarak dolduruyor, spatulayı yatık tutup tek hareketle sıyırıyorum.",
+ "06-adim3": "Üçüncü adım: büyük deliklere fileli bant. Bandı yapıştırıp üstüne ince bir kat macun çekiyorum, kenarları inceltiyorum.",
+ "07-adim4": "Dördüncü adım: kurutup zımparalıyorum. Renk açılınca kurumuş demektir; takozla dairesel düzeltiyorum.",
+ "08-adim5": "Beşinci adım: ikinci kat ve son zımpara. Çöken yerlere ince bir kat daha çekip ince kumla düzeltiyorum.",
+ "09-adim6": "Altıncı adım: astar sürüyorum. Astarsız macun boyayı emer ve mat bir leke gibi görünür.",
+ "10-adim7": "Son adım: boyuyorum. Tamir yerinden başlayıp kenarlara doğru incelterek sürüyorum.",
+ "90-ipucu": "Küçük bir ipucu: tek kalın kat yerine iki ince kat, çökmeyi ve çatlamayı önler.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

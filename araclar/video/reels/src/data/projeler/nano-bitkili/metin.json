@@ -1,0 +1,14 @@
+{
+ "01-giris": "Merhaba! Bugün otuz litrelik bitkili bir nano akvaryum kuruyoruz. Orta seviye bir proje; kurulum bir gün, döngü birkaç hafta.",
+ "02-malzeme": "İhtiyacımız olanlar: otuz litrelik akvaryum, filtre, ısıtıcı, bitki ışığı, aquasoil, taş ve kök, canlı bitkiler, su düzenleyici, test kiti ve termometre.",
+ "03-guvenlik": "Önce güvenlik. Suya el sokmadan önce ısıtıcı ve filtrenin fişini çekiyorum. Kablolarda prizden aşağı sarkan bir damlama halkası bırakıyorum. Akvaryumu kaçak akım röleli prize bağlıyorum.",
+ "04-adim1": "Birinci adım: yeri seçiyorum. Güneş almayan, prize yakın bir köşe. Dolu akvaryum kırk kilo olur, dolabın düz ve sağlam olduğunu su terazisiyle kontrol ediyorum.",
+ "05-adim2": "İkinci adım: zemini eğimli seriyorum. Aquasoil'i yıkamadan döküyorum; arkada altı, önde üç santimetre. Eğim derinlik hissi veriyor.",
+ "06-adim3": "Üçüncü adım: taş ve kökü yerleştiriyorum. Kökü önceden suda bekletiyorum ki yüzmesin. Ana taşı tam ortaya değil, üçte bir çizgisine koyuyorum.",
+ "07-adim4": "Dördüncü adım: bitkileri cımbızla dikiyorum. Toprağı spreyle nemlendiriyorum. Uzun türler arkaya, kısalar öne.",
+ "08-adim5": "Beşinci adım: suyu yavaşça dolduruyorum. Toprağın üstüne bir tabak koyup suyu onun üstüne döküyorum, toprak kalkmıyor. Su düzenleyiciyi de ekliyorum.",
+ "09-adim6": "Altıncı adım: ekipmanı çalıştırıyorum. Isıtıcıyı fişe takmadan önce yarım saat suda bekletiyorum. Işığı günde altı saate ayarlıyorum.",
+ "10-adim7": "Son adım: azot döngüsünü bekliyorum. İki üç günde bir tutam yem atıyorum ve haftada iki kez test ediyorum. Amonyak ve nitrit sıfıra inince balık zamanı.",
+ "90-ipucu": "Küçük bir ipucu: ilk haftalarda ışığı altı saatte tutmak yosun patlamasını azaltır.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

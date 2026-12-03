@@ -1,0 +1,13 @@
+{
+ "01-giris": "Merhaba! Bugün masif ağaçtan kesme tahtası yapıyoruz. Kolay bir proje; üç saat iş, bir gün de yağın kuruması.",
+ "02-malzeme": "İhtiyacımız olanlar: sert ağaçtan bir tahta, seksenden iki yüz kırka zımparalar, gıdaya uygun mineral yağ, pamuklu bez, dekupaj testere ve zımpara makinesi.",
+ "03-guvenlik": "Önce güvenlik. Vernik ya da cila kullanmıyorum, sadece gıdaya uygun yağ. Zımparada maske, kesimde gözlük takıyorum. Yağlı bezleri açık havada serip kurutuyorum, buruşuk bez kendiliğinden tutuşabilir.",
+ "04-adim1": "Birinci adım: tahtayı seçip formu çiziyorum. Lifler uzun kenar boyunca gidiyor. Köşeleri bir bardakla yuvarlatıyorum, sapa asma deliği işaretliyorum.",
+ "05-adim2": "İkinci adım: kesiyorum. Tahtayı işkenceyle sabitleyip dekupajla çizginin bir iki milimetre dışından kesiyorum.",
+ "06-adim3": "Üçüncü adım: kenarları yuvarlatıyorum. Seksen kumla kesim payını alıyorum, kenarları kırk beş derece tutarak pahlıyorum.",
+ "07-adim4": "Dördüncü adım: kademeli zımparalıyorum. Seksenden iki yüz kırka, hep lif yönünde. Önceki kumun çizikleri kaybolmadan sonrakine geçmiyorum.",
+ "08-adim5": "Beşinci adım: lifleri kaldırıyorum. Yüzeyi nemli bezle silip kurumasını bekliyorum, kalkan lifleri iki yüz kırk kumla tek geçişte alıyorum.",
+ "09-adim6": "Son adım: gıdaya uygun yağ sürüyorum. Bolca döküp bezle yayıyorum, yirmi dakika sonra fazlasını siliyorum. Üç dört kat tekrarlıyorum.",
+ "90-ipucu": "Küçük bir ipucu: çam gibi yumuşak ağaçlar bıçak izi tutar, sert ağaç tercih et.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

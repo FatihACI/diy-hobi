@@ -1,0 +1,13 @@
+{
+ "01-giris": "Merhaba! Bugün akvaryum için sünger filtre yapıyoruz. Kolay bir proje, bir saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: filtre süngeri, yirmi milimetrelik PVC boru ve kapağı, hava pompası, hava hortumu, çek valf, hava taşı ve dört milimetre uçlu matkap.",
+ "03-guvenlik": "Önce güvenlik. Pompa su seviyesinin altındaysa mutlaka çek valf takıyorum. Delerken gözlük takıyorum, boruyu mengeneyle sabitliyorum. Suya el sokmadan önce fişleri çekiyorum.",
+ "04-adim1": "Birinci adım: borunun altını delikliyorum. Alt on iki santimetreye bir santimetre arayla noktalar koyup dört milimetrelik uçla deliyorum. Çapakları temizliyorum.",
+ "05-adim2": "İkinci adım: alt ucu kapakla kapatıyorum. Kapak sıkıca oturuyor; gevşekse bir tur teflon bant sarıyorum.",
+ "06-adim3": "Üçüncü adım: süngeri delip boruyu geçiriyorum. Ortasına dar bir kanal açıyorum, boruyu döndürerek itiyorum. Delikli kısım tamamen süngerin içinde.",
+ "07-adim4": "Dördüncü adım: hava taşını borunun içine indiriyorum. Taşı hortuma takıp delikli kısmın hemen üstüne sarkıtıyorum.",
+ "08-adim5": "Beşinci adım: çek valfi takıp pompaya bağlıyorum. Valfin oku akvaryuma doğru bakıyor.",
+ "09-adim6": "Son adım: akvaryumda çalıştırıyorum. Süngeri akvaryum suyunda sıkıp köşeye yerleştiriyorum. Kabarcıklar yükseldikçe su süngerden çekiliyor.",
+ "90-ipucu": "Küçük bir ipucu: süngeri musluk suyuyla değil, akvaryum suyuyla çalkala. Faydalı bakteriler ölmesin.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

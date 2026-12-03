@@ -1,0 +1,13 @@
+{
+ "01-giris": "Merhaba! Bugün damlayan bir musluğun contasını değiştiriyoruz. Kolay bir iş, yarım saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: musluk contası seti, İngiliz anahtarı, düz ve yıldız tornavida, teflon bant ve bir bez.",
+ "03-guvenlik": "Önce güvenlik. Suyu kapatmadan mekanizmayı sökmüyorum. Sıcak su tarafındaysam suyun soğumasını bekliyorum.",
+ "04-adim1": "Birinci adım: suyu kapatıp hazırlanıyorum. Ara vanayı kapatıyorum, kalan suyu boşaltıyorum, gideri bezle tıkıyorum.",
+ "05-adim2": "İkinci adım: kolu söküyorum. Renkli kapağı kaldırıp vidayı söküyorum, parçaları sırayla bir beze diziyorum.",
+ "06-adim3": "Üçüncü adım: mekanizmayı çıkarıyorum. Somuna bez sarıp anahtarla saat yönünün tersine çeviriyorum.",
+ "07-adim4": "Dördüncü adım: contayı değiştiriyorum. Eski lastiği çıkarıp aynı çaptaki yenisini takıyorum.",
+ "08-adim5": "Beşinci adım: geri takıyorum. Mekanizmayı elle sonuna kadar çevirip anahtarla sadece çeyrek tur sıkıyorum.",
+ "09-adim6": "Son adım: test ediyorum. Vanayı yavaşça açıp beş dakika damlama ve sızıntı var mı bakıyorum.",
+ "90-ipucu": "Küçük bir ipucu: eski contayı hırdavatçıya götürürsen birebir aynısını bulmak kolaylaşır.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

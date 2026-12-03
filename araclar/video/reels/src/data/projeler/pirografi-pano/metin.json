@@ -1,0 +1,13 @@
+{
+ "01-giris": "Merhaba! Bugün bir kütük dilimine ahşap yakma tekniğiyle desen işliyoruz. Orta seviye bir proje, üç saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: ahşap kütük dilimi, pirografi kalemi, karbon kağıdı, zımpara ve mat vernik.",
+ "03-guvenlik": "Önce güvenlik. Kalemin ucu beş yüz dereceyi geçebilir, kullanmadığım her an standında. Vernikli, boyalı ya da MDF yakmıyorum, zehirli duman çıkar. Ortamı havalandırıyorum.",
+ "04-adim1": "Birinci adım: yüzeyi hazırlıyorum. Dilimi lif yönünde zımparalayıp tozunu alıyorum. Pürüzsüz yüzeyde kalem takılmıyor.",
+ "05-adim2": "İkinci adım: deseni aktarıyorum. Karbon kağıdını koyup desenin hatlarını kurşun kalemle çiziyorum.",
+ "06-adim3": "Üçüncü adım: hurda ahşapta deniyorum. Isıyı ve hızı, çizgi kahverengi olup siyah halka bırakmayacak şekilde ayarlıyorum.",
+ "07-adim4": "Dördüncü adım: ana hatları yakıyorum. Kalemi bastırmadan sabit hızda çekiyorum. Durursam yanık nokta kalır.",
+ "08-adim5": "Beşinci adım: gölgelendiriyorum. Düz uca geçip küçük dairelerle açıktan koyuya katman katman çalışıyorum.",
+ "09-adim6": "Son adım: temizleyip vernikliyorum. Karbon izlerini siliyorum, iki ince kat mat vernik sürüyorum.",
+ "90-ipucu": "Küçük bir ipucu: her ağaç farklı yanar, önce hurda parçada dene.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

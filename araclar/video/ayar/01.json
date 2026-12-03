@@ -1,0 +1,18 @@
+[{"id":"ahsap-araba",
+"baslik":["Ahşap","oyuncak","araba yap"],
+"guvenlik":[["Mengene","keserken parçayı elle tutma"],["EN 71-3 boya","yalnız oyuncağa uygun boya"],["Çekme testi","3 yaş altına tekerlek sağlam olsun"]],
+"renkler":["url(#cam)","#EF4444","url(#cam)","#3B82F6","#FBBF24"],
+"metin":{
+"01-giris":"Merhaba! Bugün tek bir çam bloktan ahşap oyuncak araba yapıyoruz. Kolay bir proje, yaklaşık üç saat sürüyor.",
+"02-malzeme":"İhtiyacımız olanlar: çam blok, dört ahşap tekerlek ya da dilim, altı milimetrelik dübel çubuk, oyuncak boyası, ahşap tutkalı, zımpara, matkap ve el testeresi.",
+"03-guvenlik":"Önce güvenlik. Keserken parçayı elle değil mengeneyle tutuyorum. Yalnızca oyuncağa uygun, EN yetmiş bir üç etiketli boya kullanıyorum. Üç yaş altına verilecekse tekerlekleri sağlam tutkallıyorum.",
+"04-adim1":"Birinci adım: bloğu kontrol edip şablonu çiziyorum. Budaksız bir blok seçiyorum, yan yüze gövde çizgisini ve üstüne eğimli kabini çiziyorum.",
+"05-adim2":"İkinci adım: aks yerlerini işaretliyorum. Alttan bir buçuk, uçlardan üç buçuk santimetre içeride iki nokta koyuyorum ve gönyeyle karşı yüze aktarıyorum.",
+"06-adim3":"Üçüncü adım: kabin dışındaki kısmı kesiyorum. Bloğu mengeneye bağlıyorum, önce dikey, sonra yatay kesiyorum. Çizgiye bir milimetre pay bırakıyorum.",
+"07-adim4":"Dördüncü adım: aks deliklerini açıyorum. Yedi milimetrelik uçla yarıya kadar deliyorum, bloğu çevirip karşı taraftan ortada buluşturuyorum. Böylece delik eğri çıkmıyor.",
+"08-adim5":"Beşinci adım: zımparalıyorum. Önce yüz yirmi kumla köşeleri yuvarlatıyorum, sonra iki yüz kırk kumla lif yönünde pürüzsüzleştiriyorum.",
+"09-adim6":"Altıncı adım: boyuyorum. Deliklere kürdan sokuyorum ki boya kaçmasın. Su bazlı boyayı ince katlar halinde sürüyorum, her kat iyice kurusun.",
+"10-adim7":"Yedinci adım: aksları kesiyorum. Dübelden gövde eni, iki tekerlek kalınlığı ve iki milimetre boşluk kadar iki parça kesiyorum, uçlarını hafif pahlıyorum.",
+"11-adim8":"Son adım: tekerlekleri takıyorum. Aksı deliğe geçirip tekerleklere az tutkal sürüyorum. Araba düz zeminde dümdüz gidiyorsa tamam.",
+"90-ipucu":"Küçük bir ipucu: aks deliği dübelden bir milimetre geniş olursa araba çok daha rahat yuvarlanır.",
+"99-kapanis":"Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"}}]

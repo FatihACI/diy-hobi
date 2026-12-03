@@ -1,0 +1,14 @@
+{
+ "01-giris": "Merhaba! Bugün Arduino ile bir trafik lambası yapıyoruz. Kolay bir proje, bir saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: Arduino Uno, breadboard, kırmızı, sarı ve yeşil LED, iki yüz yirmi ohmluk dirençler, jumper kablolar ve USB kablo.",
+ "03-guvenlik": "Önce güvenlik. LED'i asla dirençsiz bağlamıyorum, hem LED hem pin zarar görür. Devreyi kurarken USB kablosunu çıkarıyorum.",
+ "04-adim1": "Birinci adım: Arduino IDE'yi kurup kartı deniyorum. Kartı USB ile bağlıyorum, menüden Arduino Uno'yu ve doğru portu seçiyorum.",
+ "05-adim2": "İkinci adım: breadboard'ı tanıyorum. Kenardaki artı ve eksi sıraları boydan boya bağlı, ortadaki beşli sütunlar kendi içinde bağlı.",
+ "06-adim3": "Üçüncü adım: LED'leri yerleştiriyorum. Kırmızı, sarı, yeşil. Uzun bacak artı, kısa bacak eksi; kısa bacaklar hep aynı tarafta.",
+ "07-adim4": "Dördüncü adım: dirençleri ve kabloları bağlıyorum. Her LED'in uzun bacağına bir direnç, oradan Arduino'ya kablo: sekiz, dokuz ve on numaralı pinler.",
+ "08-adim5": "Beşinci adım: toprak hattını bağlıyorum. Kısa bacakları eksi sırasına, eksi sırasını da Arduino'nun GND pinine götürüyorum.",
+ "09-adim6": "Altıncı adım: kodu yüklüyorum. Kodu IDE'ye yapıştırıp doğruluyorum ve yüklüyorum. LED'ler sırayla yanmaya başlıyor.",
+ "10-adim7": "Son adım: geliştiriyorum. Süreleri değiştirebilirim, bir butonla yaya geçidi de ekleyebilirim.",
+ "90-ipucu": "Küçük bir ipucu: LED yanmıyorsa büyük ihtimalle ters takılmıştır, çevirip tekrar dene.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

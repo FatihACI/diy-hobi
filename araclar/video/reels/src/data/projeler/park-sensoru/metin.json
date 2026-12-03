@@ -1,0 +1,13 @@
+{
+ "01-giris": "Merhaba! Bugün Arduino ile ultrasonik bir park sensörü yapıyoruz. Orta seviye bir proje, bir buçuk saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: Arduino Uno ya da Nano, HC-SR04 ultrasonik sensör, pasif buzzer, breadboard ve jumper kablolar.",
+ "03-guvenlik": "Önce güvenlik. Bu bir hobi projesi, araçtaki güvenlik ekipmanının yerine geçmez. Sensörün beslemesini ters bağlamıyorum, ısınıp bozulabilir.",
+ "04-adim1": "Birinci adım: sensörü yerleştiriyorum. USB'yi çıkarıp sensörü breadboard'a gözleri dışarı bakacak şekilde takıyorum.",
+ "05-adim2": "İkinci adım: sensörü bağlıyorum. VCC beş volta, GND toprağa, Trig dokuza, Echo ona.",
+ "06-adim3": "Üçüncü adım: buzzer'ı bağlıyorum. Artı bacağı sekiz numaraya, diğerini toprağa. Farklı sesler için pasif buzzer gerekiyor.",
+ "07-adim4": "Dördüncü adım: kodu yüklüyorum. Kartı ve portu seçip yükle tuşuna basıyorum.",
+ "08-adim5": "Beşinci adım: test ediyorum. Elimi bir metreden yaklaştırıyorum; bip başlıyor ve yaklaştıkça hızlanıyor.",
+ "09-adim6": "Son adım: kutulayıp yerleştiriyorum. Sensörün gözleri için iki delik açıyorum ve garaj duvarına tampon hizasında takıyorum.",
+ "90-ipucu": "Küçük bir ipucu: sensör iki santimetreyle dört metre arası ölçer. Kumaş gibi yumuşak yüzeyler sesi emer.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

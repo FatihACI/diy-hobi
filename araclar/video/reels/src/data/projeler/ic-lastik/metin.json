@@ -1,0 +1,14 @@
+{
+ "01-giris": "Merhaba! Bugün bisikletin patlak iç lastiğini tamir edip yerine takıyoruz. Kolay bir iş, yarım saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: lastik sökme levyesi, yama seti, yedek iç lastik, pompa ve su dolu bir kap.",
+ "03-guvenlik": "Önce güvenlik. Lastik yanağında yazan maksimum basıncı aşmıyorum. Tekerleği taktıktan sonra frenleri mutlaka deniyorum.",
+ "04-adim1": "Birinci adım: tekerleği söküyorum. Vitesi en küçük arka dişliye alıp bisikleti ters çeviriyorum, fren kablosunu çıkarıyorum.",
+ "05-adim2": "İkinci adım: lastiği çıkarıyorum. Havayı tamamen indiriyorum, valfin karşısından levyeyle lastiği jant dışına kaldırıyorum.",
+ "06-adim3": "Üçüncü adım: deliği buluyorum. Lastiği hafif şişirip su dolu kaba batırıyorum, kabarcık çıkan yeri işaretliyorum.",
+ "07-adim4": "Dördüncü adım: dış lastiği kontrol ediyorum. İçini katlanmış bir bezle tarıyorum, batan cam ya da teli çıkarıyorum.",
+ "08-adim5": "Beşinci adım: yamalıyorum. Çevreyi zımparalayıp yapıştırıcı sürüyorum, mat olunca yamayı koyup bir dakika bastırıyorum.",
+ "09-adim6": "Altıncı adım: iç lastiği takıyorum. Önce valfi deliğe geçiriyorum, lastiği valfin karşısından başlayarak elle jante geçiriyorum.",
+ "10-adim7": "Son adım: şişirip tekerleği takıyorum ve frenleri deniyorum.",
+ "90-ipucu": "Küçük bir ipucu: takarken levye kullanmamaya çalış, iç lastiği sıkıştırıp yeniden patlatabilir.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}

@@ -1,0 +1,13 @@
+{
+ "01-giris": "Merhaba! Bugün 3D yazıcıda bir telefon standı basıyoruz. Kolay bir proje, baskıyla birlikte üç dört saat sürüyor.",
+ "02-malzeme": "İhtiyacımız olanlar: FDM 3D yazıcı, PLA ya da PETG filament, kaymaz keçe ayaklar ve iki yüz yirmi zımpara.",
+ "03-guvenlik": "Önce güvenlik. Spatulayı hep kendimden uzağa itiyorum. Nozül ve tabla çok sıcak, baskı sırasında dokunmuyorum ve yazıcıyı uzun süre yalnız bırakmıyorum.",
+ "04-adim1": "Birinci adım: model buluyorum. Printables ya da Thingiverse'te arayıp yorumlara bakıyorum, kılıflı telefonumun kalınlığını kontrol ediyorum.",
+ "05-adim2": "İkinci adım: dilimleyicide yerleştiriyorum. En geniş düz yüzü tablaya getiriyorum. Yan yatırınca çoğu stand desteksiz ve daha sağlam basılıyor.",
+ "06-adim3": "Üçüncü adım: dilimliyorum. Sıfır virgül iki milimetre katman, yüzde on beş yirmi doluluk ve üç duvar.",
+ "07-adim4": "Dördüncü adım: basıp ilk katmanı izliyorum. İlk katman düzgünse baskının bitmesini bekliyorum.",
+ "08-adim5": "Beşinci adım: çıkarıyorum. Tabla soğuyunca parça genelde kendiliğinden ayrılıyor.",
+ "09-adim6": "Son adım: bitirip deniyorum. Çapakları zımparalıyor, altına keçe ayak yapıştırıyorum. Telefon iki konumda da dengede.",
+ "90-ipucu": "Küçük bir ipucu: parçayı zorlarsan tabla yüzeyi zarar görebilir, soğumasını bekle.",
+ "99-kapanis": "Malzeme listesi ve güncel fiyatlar Protyp uygulamasında. Bir sonraki projede görüşürüz!"
+}
