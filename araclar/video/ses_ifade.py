@@ -1,5 +1,6 @@
 # Anlatımı ifade ifade sentezler: ifade sınırları kesin, kelime zamanları ifade içinde harf sayısına göre.
-# Çıktı: <hedef>/public/ses/<sahne>.wav + <hedef>/src/data/anlatim.json (süre, kelimeler [Caption], ağız zarfı)
+# Kullanım: python3 ses_ifade.py <reels-kök> <proje-id>  (metin: src/data/projeler/<id>/metin.json)
+# Çıktı: public/ses/<id>/<sahne>.wav + src/data/projeler/<id>/anlatim.json (süre, kelimeler [Caption], ağız zarfı)
 import json
 import os
 import re
@@ -9,7 +10,7 @@ import wave
 import numpy as np
 from piper import PiperVoice
 
-from seslendirme import METIN, SES
+from seslendirme import SES
 
 BURADA = os.path.dirname(os.path.abspath(__file__))
 FPS = 30
@@ -36,11 +37,12 @@ def kirp(x, esik=0.01):
     return x[max(0, idx[0] - 200) : idx[-1] + 400]
 
 
-def main(hedef):
+def main(hedef, pid):
+    pdir = os.path.join(hedef, "src", "data", "projeler", pid)
+    METIN = json.load(open(os.path.join(pdir, "metin.json")))
     voice = PiperVoice.load(os.path.join(BURADA, "ses", f"tr_TR-{SES}-medium.onnx"))
     sr = voice.config.sample_rate
-    os.makedirs(os.path.join(hedef, "public", "ses"), exist_ok=True)
-    os.makedirs(os.path.join(hedef, "src", "data"), exist_ok=True)
+    os.makedirs(os.path.join(hedef, "public", "ses", pid), exist_ok=True)
     sonuc = {}
     for ad, metin in METIN.items():
         parcalar, kelimeler = [], []
@@ -66,7 +68,7 @@ def main(hedef):
             t += sure + bosluk
         x = np.concatenate(parcalar)
         x = x / max(1e-6, np.abs(x).max()) * 0.9
-        with wave.open(os.path.join(hedef, "public", "ses", f"{ad}.wav"), "wb") as w:
+        with wave.open(os.path.join(hedef, "public", "ses", pid, f"{ad}.wav"), "wb") as w:
             w.setnchannels(1)
             w.setsampwidth(2)
             w.setframerate(sr)
@@ -80,8 +82,8 @@ def main(hedef):
             z.append(round(float(v), 2))
         sonuc[ad] = {"sure": round(len(x) / sr, 3), "kelimeler": kelimeler, "zarf": z}
         print(ad, round(len(x) / sr, 2), len(kelimeler))
-    json.dump(sonuc, open(os.path.join(hedef, "src", "data", "anlatim.json"), "w"), ensure_ascii=False)
+    json.dump(sonuc, open(os.path.join(pdir, "anlatim.json"), "w"), ensure_ascii=False)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2])
