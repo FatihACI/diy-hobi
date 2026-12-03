@@ -1,0 +1,9 @@
+cikti/
+ses-cikti/
+veri.json
+*.png
+!reels/public/*.png
+*.onnx
+*.onnx.json
+__pycache__/
+!reels/src/data/veri.json
