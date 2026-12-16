@@ -18,12 +18,17 @@ export default function Malzemelerim({ navigation }: P) {
   const ins = useSafeAreaInsets();
   const [q, setQ] = useState("");
   const sonuc = useMemo(() => kalemAra(q), [q]);
-  const benim = st.bende
-    .map((kid) => KALEMLER.get(kid))
-    .filter((k): k is Kalem => !!k)
-    .sort((a, b) => a.ad.localeCompare(b.ad, yerel()));
-  const oneriler = sikKalemler(st.bende, 10);
-  const yapilabilir = yapabilecekler(st.bende).length;
+  // Arama kutusuna her harf girişinde yeniden hesaplanmasın (yapabilecekler tüm projeleri tarar)
+  const benim = useMemo(
+    () =>
+      st.bende
+        .map((kid) => KALEMLER.get(kid))
+        .filter((k): k is Kalem => !!k)
+        .sort((a, b) => a.ad.localeCompare(b.ad, yerel())),
+    [st.bende],
+  );
+  const oneriler = useMemo(() => sikKalemler(st.bende, 10), [st.bende]);
+  const yapilabilir = useMemo(() => yapabilecekler(st.bende).length, [st.bende]);
 
   return (
     <View style={{ flex: 1, backgroundColor: renk.arkaPlan }}>
@@ -95,7 +100,7 @@ export default function Malzemelerim({ navigation }: P) {
           style={({ pressed }) => [s.anaBtn, { opacity: pressed ? 0.9 : 1 }]}
         >
           <Ikon name="hammer-screwdriver" size={20} color="#fff" />
-          <Text style={s.anaBtnYazi}>Yapabileceklerim ({yapilabilir})</Text>
+          <Text style={s.anaBtnYazi}>{t("Yapabileceklerim ({n})", { n: yapilabilir })}</Text>
         </Pressable>
       </View>
     </View>

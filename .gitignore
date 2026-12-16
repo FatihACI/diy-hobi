@@ -48,3 +48,14 @@ google-service-account.json
 
 # Oturum kilidi (aynı anda tek Claude oturumu; araclar/oturum.ps1)
 .oturum-kilidi
+
+# Derleme çıktıları (EAS) ve yamalar — büyük, repoya girmesin
+*.apk
+*.aab
+*.patch
+
+# Video araçları: yerel model/ortam (SadTalker ~2,7 GB torch), geçici dosyalar ve çıktılar
+araclar/video/sadtalker/
+araclar/video/st_tmp/
+araclar/video/reels/out/
+araclar/video/*.log

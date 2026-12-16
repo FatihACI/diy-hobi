@@ -1,6 +1,6 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { createContext, ReactNode, useContext, useEffect, useState } from "react";
-import { BOLUNEN } from "./data/katalog";
+import { BOLUNEN, EVDE } from "./data/katalog";
 import { KALEMLER, MALZEME_KID } from "./data/katalog-dizin";
 import { PROJELER } from "./data/projeler";
 
@@ -62,7 +62,7 @@ export function temizle(x: Partial<Durum>): Durum {
   for (const [eski, v] of Object.entries(x.liste ?? {}))
     for (const kid of BOLUNEN[eski] ?? [eski])
       // ayrılan birleşik kalem → parçaları
-      if (KALEMLER.has(kid) && v && !liste[kid])
+      if (KALEMLER.has(kid) && !EVDE.has(kid) && v && !liste[kid])
         liste[kid] = { projeler: (v.projeler ?? []).filter((p) => projeler.has(p)), alindi: !!v.alindi };
   const tamamlanan: Durum["tamamlanan"] = {};
   for (const [pid, t] of Object.entries(x.tamamlanan ?? {}))
@@ -108,12 +108,12 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         ...x,
         favoriler: x.favoriler.includes(pid) ? x.favoriler.filter((f) => f !== pid) : [...x.favoriler, pid],
       })),
-    // "Bende var" işaretli kalemler listeye eklenmez
+    // "Bende var" işaretli ve evde bulunan kalemler listeye eklenmez
     listeyeEkle: (pid, kidler) =>
       setD((x) => {
         const liste = { ...x.liste };
         for (const kid of kidler) {
-          if (x.bende.includes(kid)) continue;
+          if (x.bende.includes(kid) || EVDE.has(kid)) continue; // "Evde bulunur" kalemler alınmaz
           const m = liste[kid];
           liste[kid] = m
             ? { ...m, projeler: m.projeler.includes(pid) ? m.projeler : [...m.projeler, pid] }

@@ -3,7 +3,7 @@ import { Alert, Pressable, SectionList, Share, Text, View } from "react-native";
 import type { SectionListRenderItem } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Bos, Ikon, tl } from "../components";
-import { useFiyat } from "../fiyat";
+import { linkAc, useFiyat } from "../fiyat";
 import { kategoriBul } from "../data/kategoriler";
 import { KALEMLER } from "../data/katalog-dizin";
 import { PROJELER } from "../data/projeler";
@@ -169,6 +169,7 @@ export default function Liste() {
         alindi={x.alindi}
         altYazi={miktar(x) + (x.f ? ` · ${x.f.magaza}` : "")}
         fiyatYazi={x.f ? tl(x.f.fiyat) : ""}
+        url={x.f?.url}
         ilk={index === 0}
         son={index === section.data.length - 1}
         onAlindi={alindiDegistir}
@@ -217,6 +218,7 @@ type SatirProps = {
   alindi: boolean;
   altYazi: string;
   fiyatYazi: string;
+  url?: string; // en ucuz teklifin mağaza sayfası; dokununca açılır
   ilk: boolean;
   son: boolean;
   onAlindi: (kid: string) => void;
@@ -230,6 +232,7 @@ const ListeSatiri = memo(function ListeSatiri({
   alindi,
   altYazi,
   fiyatYazi,
+  url,
   ilk,
   son,
   onAlindi,
@@ -251,11 +254,25 @@ const ListeSatiri = memo(function ListeSatiri({
           color={alindi ? renk.basari : renk.yaziIkincil}
         />
       </Pressable>
-      <View style={{ flex: 1 }}>
-        <Text style={[yazi.govde, alindi && s.ustuCizili]}>{ad}</Text>
-        <Text style={yazi.kucuk}>{altYazi}</Text>
-      </View>
-      <Text style={{ fontWeight: "700", color: renk.yazi }}>{fiyatYazi}</Text>
+      {/* Ad + fiyat: mağaza linki varsa dokununca ürün sayfası açılır */}
+      <Pressable
+        disabled={!url}
+        onPress={() => url && linkAc(url)}
+        accessibilityRole={url ? "link" : undefined}
+        accessibilityLabel={url ? t("{ad}: mağazada aç", { ad }) : undefined}
+        style={({ pressed }) => [s.satirIc, { opacity: pressed ? 0.6 : 1 }]}
+      >
+        <View style={{ flex: 1 }}>
+          <Text style={[yazi.govde, alindi && s.ustuCizili]}>{ad}</Text>
+          <Text style={yazi.kucuk}>{altYazi}</Text>
+        </View>
+        {!!fiyatYazi && (
+          <View style={s.fiyatKutu}>
+            <Text style={{ fontWeight: "700", color: renk.yazi }}>{fiyatYazi}</Text>
+            {!!url && !alindi && <Ikon name="open-in-new" size={14} color={renk.ana} />}
+          </View>
+        )}
+      </Pressable>
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={t("{ad}: bende var, listeden çıkar", { ad })}
@@ -304,6 +321,8 @@ const s = stil(() => ({
   ilkSatir: { borderTopLeftRadius: kose.m, borderTopRightRadius: kose.m },
   sonSatir: { borderBottomLeftRadius: kose.m, borderBottomRightRadius: kose.m },
   satir: { flexDirection: "row", alignItems: "center", gap: bosluk.m, padding: bosluk.m },
+  satirIc: { flex: 1, flexDirection: "row", alignItems: "center", gap: bosluk.m },
+  fiyatKutu: { flexDirection: "row", alignItems: "center", gap: 4 },
   ayrac: { borderTopWidth: 1, borderColor: renk.cizgi },
   cipler: { flexDirection: "row", flexWrap: "wrap", gap: bosluk.s, marginTop: bosluk.l },
   cip: {

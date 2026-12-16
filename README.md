@@ -120,7 +120,7 @@ npm run format    # tüm kodu Prettier ile biçimlendir
 ## Testler
 
 ```
-npm test                        # uygulama: içerik bütünlüğü + Android ortamında tüm ekranlar ve 61 proje
+npm test                        # uygulama: içerik bütünlüğü + Android ortamında tüm ekranlar ve tüm projeler
 cd fiyat-toplayici && npm test  # fiyat toplayıcı
 ```
 

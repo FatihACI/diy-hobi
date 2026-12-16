@@ -36,7 +36,7 @@ export default function Rozetler({ navigation }: NativeStackScreenProps<RootPara
         geri={navigation.goBack}
       />
 
-      <Text style={s.baslik}>Seviyeler</Text>
+      <Text style={s.baslik}>{t("Seviyeler")}</Text>
       <View style={s.seviyeler}>
         {SEVIYELER.map((l) => {
           const ulasti = x.tamamlanan.length >= l.esik;

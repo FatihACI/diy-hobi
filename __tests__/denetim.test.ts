@@ -3,7 +3,7 @@ import { describe, expect, jest, test } from "@jest/globals";
 import { katla, projeAra } from "../src/data/ara";
 import { kategoriBul } from "../src/data/kategoriler";
 import { PROJELER } from "../src/data/projeler";
-import { fiyatTarihi } from "../src/fiyat";
+import { fiyatTarihi, projeFiyatTarihi } from "../src/fiyat";
 import { temizle, v1Tasi } from "../src/store";
 
 jest.mock("@react-native-async-storage/async-storage", () =>
@@ -47,6 +47,30 @@ describe("Fiyat tarihi", () => {
   });
   test("teklif yoksa dosya tarihine düşer", () => {
     expect(fiyatTarihi({ surum: 1, guncelleme: "2026-11-17", fiyatlar: {} })).toBe("2026-11-17");
+  });
+  // Her gün güncellenen tek bir feed, aylar önce elle girilmiş fiyatları "taze" göstermesin
+  test("proje tarihi: gösterilen fiyatların EN ESKİSİ", () => {
+    const p = PROJELER.find((x) => x.malzemeler.length >= 3)!;
+    const tarihler = ["2026-12-15", "2026-09-01", "2026-12-14"];
+    const f = new Map(
+      p.malzemeler
+        .slice(0, 3)
+        .map((m, i) => [m.id, { magaza: "X", fiyat: 1, url: "https://x", guncelleme: tarihler[i] }]),
+    );
+    expect(projeFiyatTarihi(p, (m) => f.get(m.id))).toBe("2026-09-01");
+    expect(projeFiyatTarihi(p, () => undefined)).toBeNull();
+  });
+});
+
+describe("Evde bulunur kalemler", () => {
+  test("alışveriş listesinde kalmaz (eski kayıtlardan da temizlenir)", () => {
+    const p = PROJELER.find((x) => x.malzemeler.some((m) => m.evde) && x.malzemeler.some((m) => !m.evde))!;
+    const evde = p.malzemeler.find((m) => m.evde)!.kid!;
+    const alinacak = p.malzemeler.find((m) => !m.evde)!.kid!;
+    const sonuc = temizle({
+      liste: { [evde]: { projeler: [p.id], alindi: false }, [alinacak]: { projeler: [p.id], alindi: false } },
+    });
+    expect(Object.keys(sonuc.liste)).toEqual([alinacak]);
   });
 });
 

@@ -72,6 +72,26 @@ describe("arayüz çevirisi", () => {
     expect(eksik(a)).toEqual([]);
   });
 
+  // t() ile sarılmamış düz metin (ör. <Text>Seviyeler</Text>) yukarıdaki testlerden kaçıyordu
+  test("<Text> içinde t() ile sarılmamış düz metin yok", () => {
+    const IZINLI = new Set(["Protyp"]); // marka adı, çevrilmez
+    const bulunan: string[] = [];
+    for (const [p, s] of KAYNAK) {
+      if (!p.endsWith(".tsx")) continue;
+      for (const m of s.matchAll(/<Text\b[^>]*>([\s\S]*?)<\/Text>/g)) {
+        let b = m[1];
+        // {…} ifadelerini içten dışa sil; kapanmamış ifade kalırsa (iç içe <Text>) oradan sonrasını at
+        for (let once = ""; once !== b;) [once, b] = [b, b.replace(/\{[^{}]*\}/g, "")];
+        b = b
+          .split("{")[0]
+          .replace(/<[^<>]*>/g, " ")
+          .trim();
+        if (/\p{L}{2,}/u.test(b) && !IZINLI.has(b)) bulunan.push(`${yol.basename(p)}: ${b}`);
+      }
+    }
+    expect(bulunan).toEqual([]);
+  });
+
   test("şablon parametreleri İngilizcede de var", () => {
     const hatali = Object.entries(EN).filter(([tr, en]) => {
       const p = (s: string) =>

@@ -88,7 +88,7 @@ export default function KategoriDetay({ route, navigation }: P) {
             secenekler={BUTCELER}
             deger={butce}
             sec={setButce}
-            yazi={(x) => (x ? `≤ ${sayiDil(x)} TL` : t("Tümü"))}
+            yazi={(x) => (x ? `≤ ${sayiDil(x)} ₺` : t("Tümü"))}
           />
         )}
         <Cipler etiket={t("Sırala")} secenekler={SIRALAR} deger={sira} sec={setSira} />

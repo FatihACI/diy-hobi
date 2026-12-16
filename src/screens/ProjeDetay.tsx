@@ -10,7 +10,7 @@ import { kategoriAraclari } from "../data/araclar";
 import { kategoriBul } from "../data/kategoriler";
 import { kazanilanlar, ROZETLER } from "../data/rozet";
 import { projeBul } from "../data/projeler";
-import { IkonAdi, Malzeme } from "../data/types";
+import { IkonAdi, Malzeme, Proje } from "../data/types";
 import { RootParams } from "../nav";
 import { ProjeVideo } from "../video";
 import { ilerlemeAl, useStore } from "../store";
@@ -33,7 +33,9 @@ export default function ProjeDetay({ route, navigation }: P) {
   const biten = st.bitenAdimlar[p.id] ?? [];
   const ilerleme = biten.length / p.adimlar.length;
   const fav = st.favoriMi(p.id);
-  const hepsiListede = p.malzemeler.every((m) => st.liste[m.kid!] || st.bendeMi(m.kid!));
+  // "Evde bulunur" kalemler (su, karton, makas…) alışveriş listesine girmez
+  const alinacaklar = p.malzemeler.filter((m) => !m.evde);
+  const hepsiListede = alinacaklar.every((m) => st.liste[m.kid!] || st.bendeMi(m.kid!));
   // Kullanıcıya özel: "bende var" işaretlenenler hariç, eksikleri almanın maliyeti (alet + sarf)
   const fy = useFiyat();
   const maliyet = fy.maliyet(p);
@@ -171,7 +173,7 @@ export default function ProjeDetay({ route, navigation }: P) {
                   </Text>
                 </View>
               )}
-              <FiyatNotu alet={maliyet.alet} />
+              <FiyatNotu alet={maliyet.alet} p={p} />
             </>
           )}
 
@@ -309,7 +311,7 @@ export default function ProjeDetay({ route, navigation }: P) {
           onPress={() =>
             st.listeyeEkle(
               p.id,
-              p.malzemeler.map((m) => m.kid!),
+              alinacaklar.map((m) => m.kid!),
             )
           }
           style={({ pressed }) => [
@@ -420,8 +422,10 @@ function MalzemeGrup({ baslik, liste }: { baslik: string; liste: Malzeme[] }) {
   );
 }
 
-function FiyatNotu({ alet }: { alet: number }) {
+function FiyatNotu({ alet, p }: { alet: number; p: Proje }) {
   const fy = useFiyat();
+  // Tarih: bu projede gösterilen fiyatların en eskisi (her gün güncellenen tek bir feed tümünü "taze" göstermesin)
+  const pt = fy.projeTarih(p);
   let metin = t(
     "Fiyatlar güvenilir mağazalardan toplanır; her malzemede en düşük fiyat gösterilir. Üstteki malzeme maliyeti yalnızca sarf malzemeleri kapsar ve her kalemden bir paket alındığını varsayar; kargo hariçtir.",
   );
@@ -432,9 +436,9 @@ function FiyatNotu({ alet }: { alet: number }) {
   if (fy.durum === "kapali") metin = t("Fiyat servisi henüz bağlanmadı. Fiyatlar yakında burada görünecek.");
   else if (fy.durum === "yukleniyor" && !fy.guncelleme) metin = t("Fiyatlar yükleniyor…");
   else if (fy.durum === "hata" && !fy.guncelleme) metin = t("Fiyatlara ulaşılamadı. İnternet bağlantını kontrol et.");
-  else if (fy.guncelleme) {
-    metin += "\n" + t("Son güncelleme: {tarih}.", { tarih: tarihYaz(fy.guncelleme) });
-    if (fy.eskiMi) {
+  else if (pt.tarih) {
+    metin += "\n" + t("Son güncelleme: {tarih}.", { tarih: tarihYaz(pt.tarih) });
+    if (pt.eski) {
       metin += " " + t("Fiyatlar bir haftadan eski; mağazada değişmiş olabilir.");
       renkNot = renk.uyari;
     }
