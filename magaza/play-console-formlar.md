@@ -83,6 +83,6 @@ Durum: yayın sürümünde **Sentry çökme raporu açık olacak** (DSN girilinc
 ## 10. Hesap ve KVKK (18 Aralık 2026)
 - Giriş: e-posta + kod (Supabase Auth), şifreli giriş yalnız inceleme/test hesabı için.
 - Sunucuda: `profiller` (e-posta, dil, KVKK metin sürümü, bülten onayı) + `onay_kayitlari` (onay/ret geçmişi). RLS açık; herkes yalnız kendi satırını görür. `hesabi_sil()` kullanıcıyı ve tüm verisini siler.
-- Metinler: `docs/kvkk.html`, `docs/kvkk-en.html`, `docs/hesap-silme.html`; gizlilik TR/EN güncellendi. **Yayından önce:** veri sorumlusu adı/adresi ve e-posta gönderim hizmeti adı metinlere yazılmalı.
-- Bülten kutusu boş gelir, hizmete şart değil (6563 s. Kanun). İlk bülten gönderilmeden önce **İYS kaydı** ve onayların İYS'ye yüklenmesi gerekir.
+- Metinler: `docs/kvkk.html`, `docs/kvkk-en.html`, `docs/hesap-silme.html`; gizlilik TR/EN güncellendi. Veri sorumlusu (Mehmet Fatih ACI, 06490 Ankara) ve e-posta hizmeti (Google/Gmail) yazıldı; yayından önce açık adres veya P.K. eklenmeli.
+- **Bülten onayı kaldırıldı (18.12.2026):** İYS kaydı MERSİS istiyor, şirket yok. Uygulama yalnız giriş kodu gönderir; tanıtım/bülten e-postası yok. Şahıs şirketi + İYS kaydı olunca kutucuk geri eklenir (`hesap.tsx` altyapısı ve `bulten_onay` sütunu duruyor).
 - Yurt dışına aktarım (Supabase, e-posta hizmeti, Sentry): KVKK m.9 standart sözleşme + Kurum'a bildirim gerekiyor → avukatla netleştir.

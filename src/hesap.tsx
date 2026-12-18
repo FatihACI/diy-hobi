@@ -43,9 +43,10 @@ async function profilYaz(id: string, eposta: string, bulten: boolean): Promise<P
     bulten_degisti_at: bulten ? simdi : null,
   });
   if (error) throw error;
+  // Bülten onayı şu an sorulmuyor (İYS kaydı yok); yalnız gerçekten verilmişse kaydedilir
   await supabase.from("onay_kayitlari").insert([
     { kullanici_id: id, tur: "kvkk_aydinlatma", deger: true, metin_surum: KVKK_SURUM },
-    { kullanici_id: id, tur: "bulten", deger: bulten, metin_surum: BULTEN_SURUM },
+    ...(bulten ? [{ kullanici_id: id, tur: "bulten", deger: true, metin_surum: BULTEN_SURUM }] : []),
   ]);
   AsyncStorage.setItem(PROFIL_ONBELLEK, JSON.stringify({ ...yeni, id })).catch(() => {});
   return yeni;

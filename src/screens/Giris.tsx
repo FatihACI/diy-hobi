@@ -1,5 +1,5 @@
-// Giriş: e-posta → e-postayla gelen kod (Supabase ayarına göre 6–8 hane) → (ilk kez) KVKK aydınlatma + isteğe bağlı bülten onayı.
-// Uygulama girişsiz açılmaz (kullanıcı kararı, 18 Aralık 2026). Bülten onayı kutusu boş gelir ve hizmete şart değildir.
+// Giriş: e-posta → e-postayla gelen kod (Supabase ayarına göre 6–8 hane) → (ilk kez) KVKK aydınlatma kaydı.
+// Uygulama girişsiz açılmaz (kullanıcı kararı, 18 Aralık 2026). Bülten onayı İYS kaydı olana kadar kaldırıldı (18 Aralık 2026); hesap.tsx altyapısı duruyor, bulten_onay hep false.
 import { useState } from "react";
 import {
   ActivityIndicator,
@@ -28,7 +28,6 @@ export default function Giris() {
   const [eposta, setEposta] = useState("");
   const [kod, setKod] = useState("");
   const [sifre, setSifre] = useState("");
-  const [bulten, setBulten] = useState(false);
   const [mesgul, setMesgul] = useState(false);
   const [hata, setHata] = useState<string | null>(null);
   const profilAdimi = h.durum === "profilYok";
@@ -55,37 +54,20 @@ export default function Giris() {
 
   const kodDogrula = () =>
     calistir(async () => {
-      await h.kodDogrula(eposta, kod, bulten);
+      await h.kodDogrula(eposta, kod, false);
     }, "Kod hatalı ya da süresi dolmuş. Yeni kod iste.");
 
   const sifreIleGir = () =>
     calistir(async () => {
-      await h.sifreIleGiris(eposta, sifre, bulten);
+      await h.sifreIleGiris(eposta, sifre, false);
     }, "E-posta veya şifre hatalı.");
 
-  const profilTamamla = () => calistir(() => h.profilOlustur(bulten), "Kaydedilemedi. İnternet bağlantını kontrol et.");
+  const profilTamamla = () => calistir(() => h.profilOlustur(false), "Kaydedilemedi. İnternet bağlantını kontrol et.");
 
   const kvkkAc = () => linkAc(aktifDil() === "en" ? KVKK_URL_EN : KVKK_URL);
 
   const Onaylar = (
     <View style={{ gap: bosluk.m }}>
-      <Pressable
-        accessibilityRole="checkbox"
-        accessibilityState={{ checked: bulten }}
-        onPress={() => setBulten((b) => !b)}
-        style={s.onaySatir}
-      >
-        <Ikon
-          name={bulten ? "checkbox-marked" : "checkbox-blank-outline"}
-          size={24}
-          color={bulten ? renk.ana : renk.yaziIkincil}
-        />
-        <Text style={[yazi.kucuk, { flex: 1, color: renk.yazi }]}>
-          {t(
-            "Protyp'ten yeni projeler, duyurular ve kampanyalar hakkında e-posta almak istiyorum. (İsteğe bağlı; istediğin zaman Atölyem'den vazgeçebilirsin.)",
-          )}
-        </Text>
-      </Pressable>
       <Text style={yazi.kucuk}>
         {t("Devam ederek kişisel verilerinin işlenmesine ilişkin")}{" "}
         <Text accessibilityRole="link" onPress={kvkkAc} style={s.link}>
@@ -109,7 +91,7 @@ export default function Giris() {
 
         {profilAdimi ? (
           <>
-            <Text style={yazi.govde}>{t("Hesabını tamamlamak için tercihini seç.")}</Text>
+            <Text style={yazi.govde}>{t("Hesabını tamamlamak için devam et.")}</Text>
             {Onaylar}
             <Buton yazi={t("Devam et")} bas={profilTamamla} mesgul={mesgul} />
           </>

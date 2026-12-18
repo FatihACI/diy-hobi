@@ -1,5 +1,5 @@
 // Atölyem: seviye, kısayollar (Elimdekilerle yap, Proje Bulucu, Malzemelerim, Araçlar), rozetler, görünüm, dil.
-import { Alert, Pressable, ScrollView, Switch, Text, View } from "react-native";
+import { Alert, Pressable, ScrollView, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Cubuk, Ikon } from "../components";
 import { rozetDurumlari, seviye } from "../data/rozet";
@@ -173,17 +173,6 @@ export default function Atolye() {
           <Text style={[yazi.govde, { flex: 1 }]} numberOfLines={1}>
             {hesap.eposta}
           </Text>
-        </View>
-        <View style={s.hesapSatir}>
-          <Text style={[yazi.govde, { flex: 1 }]}>{t("Yeni projeler ve kampanyalar e-postayla gelsin")}</Text>
-          <Switch
-            accessibilityLabel={t("Yeni projeler ve kampanyalar e-postayla gelsin")}
-            value={!!hesap.profil?.bulten_onay}
-            onValueChange={(v) =>
-              hesap.bultenDegistir(v).catch(() => Alert.alert(t("Kaydedilemedi. İnternet bağlantını kontrol et.")))
-            }
-            trackColor={{ true: renk.ana, false: renk.cizgi }}
-          />
         </View>
         <Pressable accessibilityRole="link" onPress={() => linkAc(aktifDil() === "en" ? KVKK_URL_EN : KVKK_URL)} hitSlop={8}>
           <Text style={s.hesapLink}>{t("KVKK Aydınlatma Metni")}</Text>

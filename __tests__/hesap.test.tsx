@@ -37,7 +37,7 @@ describe("e-posta doğrulama", () => {
 });
 
 describe("giriş akışı", () => {
-  test("oturum yoksa uygulama yerine giriş ekranı açılır; bülten kutusu boş gelir", async () => {
+  test("oturum yoksa uygulama yerine giriş ekranı açılır; bülten kutusu yok (İYS kaydı yok)", async () => {
     await render(
       <HesapProvider>
         <Kapi />
@@ -45,8 +45,7 @@ describe("giriş akışı", () => {
     );
     expect(await screen.findByText("Protyp'e hoş geldin")).toBeTruthy();
     expect(screen.queryByText(/Uygulama açık/)).toBeNull();
-    const kutu = screen.getByRole("checkbox");
-    expect(kutu.props.accessibilityState.checked).toBe(false);
+    expect(screen.queryByRole("checkbox")).toBeNull();
   });
 
   test("kod gönder → doğrula → profil ve onay kayıtları yazılır, uygulama açılır", async () => {
@@ -56,7 +55,6 @@ describe("giriş akışı", () => {
       </HesapProvider>,
     );
     await fireEvent.changeText(await screen.findByLabelText("E-posta adresi"), "Ayse@Ornek.com");
-    await fireEvent.press(screen.getByRole("checkbox"));
     await fireEvent.press(screen.getByText("Kod gönder"));
     expect(supabase.auth.signInWithOtp).toHaveBeenCalledWith(
       expect.objectContaining({ email: "ayse@ornek.com" }),
@@ -67,9 +65,9 @@ describe("giriş akışı", () => {
     expect(await screen.findByText(/Uygulama açık: ayse@ornek.com/)).toBeTruthy();
 
     const profil = durum.yazilan.find((y: unknown[]) => y[0] === "profiller");
-    expect(profil[2]).toEqual(expect.objectContaining({ bulten_onay: true, kvkk_surum: "2026-12-18" }));
+    expect(profil[2]).toEqual(expect.objectContaining({ bulten_onay: false, kvkk_surum: "2026-12-18" }));
     const onaylar = durum.yazilan.find((y: unknown[]) => y[0] === "onay_kayitlari")[2];
-    expect(onaylar.map((o: { tur: string }) => o.tur)).toEqual(["kvkk_aydinlatma", "bulten"]);
+    expect(onaylar.map((o: { tur: string }) => o.tur)).toEqual(["kvkk_aydinlatma"]);
   });
 
   test("hatalı kod uyarı gösterir, uygulama açılmaz", async () => {
@@ -86,7 +84,7 @@ describe("giriş akışı", () => {
     expect(screen.queryByText(/Uygulama açık/)).toBeNull();
   });
 
-  test("şifreli test hesabı girişi; bülten seçilmezse onay 'hayır' kaydedilir", async () => {
+  test("şifreli test hesabı girişi; bülten onayı hep 'hayır'", async () => {
     await render(
       <HesapProvider>
         <Kapi />
