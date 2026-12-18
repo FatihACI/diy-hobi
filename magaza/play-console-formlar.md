@@ -1,6 +1,6 @@
 # Play Console formları — hazır cevaplar
 
-Hazırlandı: 1 Aralık 2026. Uygulamanın gerçek durumuna göre (kod: `app.json`, `src/sentry.ts`, `docs/gizlilik.html`). Kod değişirse (reklam, analiz, hesap, yeni SDK) bu cevaplar da değişmeli.
+Hazırlandı: 1 Aralık 2026. **18 Aralık 2026: zorunlu e-posta girişi (Supabase) eklendi; 2, 6 ve yeni 10. bölüm buna göre güncellendi.** Uygulamanın gerçek durumuna göre (kod: `app.json`, `src/sentry.ts`, `docs/gizlilik.html`). Kod değişirse (reklam, analiz, hesap, yeni SDK) bu cevaplar da değişmeli.
 Play Console'da yol: **Uygulama içeriği (App content)** sayfası. Parantez içi İngilizce alan adları.
 
 ## 1. Gizlilik politikası (Privacy policy)
@@ -8,7 +8,8 @@ Play Console'da yol: **Uygulama içeriği (App content)** sayfası. Parantez iç
 - (EN sayfa: `/privacy.html` — Play tek URL istiyor; TR sayfası EN'e bağlantı veriyor, yeterli.)
 
 ## 2. Uygulama erişimi (App access)
-- **"Tüm işlevler özel erişim gerektirmeden kullanılabilir" (All functionality is available without special access).** Hesap/giriş yok.
+- **"İşlevlerin tamamı veya bir kısmı kısıtlı" (All or some functionality is restricted)** — uygulama girişsiz açılmaz.
+- Talimat ekle (Add instructions): ad "İnceleme hesabı", kullanıcı adı `inceleme@...` (Supabase panelinde **şifreli ve onaylı** kullanıcı olarak oluşturulur), şifre: panelde verdiğin şifre. Açıklama: "Giriş ekranında altta 'Şifreyle giriş (test hesabı)' bağlantısına dokunun, e-posta ve şifreyi girip 'Giriş yap'a basın. Normal kullanıcılar e-postalarına gelen kodla giriş yapar."
 
 ## 3. Reklamlar (Ads)
 - **Hayır, uygulamam reklam içermiyor.**
@@ -36,8 +37,9 @@ Durum: yayın sürümünde **Sentry çökme raporu açık olacak** (DSN girilinc
 |---|---|
 | Uygulama zorunlu kullanıcı verisi topluyor veya paylaşıyor mu? | **Evet** |
 | Toplanan tüm veriler aktarımda şifreleniyor mu? (encrypted in transit) | **Evet** (HTTPS) |
-| Hesap oluşturma yöntemi | **Hesap yok** |
-| Kullanıcılar verilerinin silinmesini isteyebilir mi? | **Evet** — protyp.app@gmail.com'a yazarak; ayrıca raporlar 90 gün sonra otomatik silinir |
+| Hesap oluşturma yöntemi | **Kullanıcı adı ve diğer kimlik doğrulama** → e-posta + tek kullanımlık kod (OTP) |
+| Hesap silme bağlantısı (Delete account URL) | `https://fatihaci.github.io/diy-hobi/hesap-silme.html` |
+| Kullanıcılar verilerinin silinmesini isteyebilir mi? | **Evet** — uygulamada Atölyem → Hesap → Hesabımı sil; ya da hesap silme sayfası / e-posta |
 
 **Veri türleri** (yalnız bunlar işaretlenir)
 | Veri türü | Toplanıyor | Paylaşılıyor | Zorunlu mu | Amaç |
@@ -45,11 +47,15 @@ Durum: yayın sürümünde **Sentry çökme raporu açık olacak** (DSN girilinc
 | Uygulama bilgileri ve performans → **Kilitlenme günlükleri** (Crash logs) | Evet | **Hayır*** | Zorunlu | Analiz (Analytics) |
 | Uygulama bilgileri ve performans → **Teşhis bilgileri** (Diagnostics) | Evet | **Hayır*** | Zorunlu | Analiz |
 | Cihaz veya diğer kimlikler (Device or other IDs) | **Evet (temkinli)**** | Hayır | Zorunlu | Analiz |
+| Kişisel bilgiler → **E-posta adresi** (Email address) | Evet | Hayır*** | Zorunlu | Uygulama işlevselliği; Hesap yönetimi; Geliştirici iletişimi / pazarlama (yalnız onay verenler) |
+| Kişisel bilgiler → **Kullanıcı kimlikleri** (User IDs) | Evet | Hayır*** | Zorunlu | Hesap yönetimi; Uygulama işlevselliği |
 
 \* Sentry "hizmet sağlayıcı" (service provider): veriyi bizim adımıza işliyor. Play tanımına göre hizmet sağlayıcıya aktarım **paylaşım sayılmaz**.
 \*\* Sentry, çökmesiz oturum oranı (`enableAutoSessionTracking`) için rastgele bir kurulum kimliği üretir; kişiyle ilişkili değil ama Play'in "cihaz veya diğer kimlikler" tanımına girebilir. Temkinli cevap: işaretle. İstemezsen alternatif: `src/sentry.ts`'te `enableAutoSessionTracking: false` yap → bu satır kalkar, sadece çökme raporu kalır (oturum oranını kaybedersin). Karar senin; varsayılan önerim **işaretle, kodu değiştirme**.
 
-**İşaretlenmeyenler** (hepsi Hayır): konum, kişisel bilgiler (ad, e-posta, kimlik), finansal bilgi, sağlık, mesajlar, fotoğraf/video, ses, dosyalar, takvim, kişiler, uygulama etkinliği (etkileşimler, arama geçmişi), web geçmişi.
+\*\*\* Supabase (hesap/veritabanı, AB-Frankfurt) ve e-posta gönderim hizmeti "hizmet sağlayıcı" → paylaşım sayılmaz.
+
+**İşaretlenmeyenler** (hepsi Hayır): konum, kişisel bilgiler (ad, adres, telefon), finansal bilgi, sağlık, mesajlar, fotoğraf/video, ses, dosyalar, takvim, kişiler, uygulama etkinliği (etkileşimler, arama geçmişi), web geçmişi.
 - Favoriler, alışveriş listesi, "bende var", dil ayarı **yalnızca telefonda** kalıyor → toplanmış sayılmaz.
 - Fiyat dosyası indirme (GitHub) ve video kapakları (YouTube): kullanıcı verisi gönderilmiyor → beyan gerekmez.
 
@@ -73,3 +79,10 @@ Durum: yayın sürümünde **Sentry çökme raporu açık olacak** (DSN girilinc
 - [ ] Gizlilik sayfası açılıyor
 - [ ] Mağaza görselleri: `magaza/gorseller/` (ikon, öne çıkan görsel TR/EN) + telefondan ekran görüntüleri
 - [ ] Mağaza metni: `magaza/play-store.md`
+
+## 10. Hesap ve KVKK (18 Aralık 2026)
+- Giriş: e-posta + kod (Supabase Auth), şifreli giriş yalnız inceleme/test hesabı için.
+- Sunucuda: `profiller` (e-posta, dil, KVKK metin sürümü, bülten onayı) + `onay_kayitlari` (onay/ret geçmişi). RLS açık; herkes yalnız kendi satırını görür. `hesabi_sil()` kullanıcıyı ve tüm verisini siler.
+- Metinler: `docs/kvkk.html`, `docs/kvkk-en.html`, `docs/hesap-silme.html`; gizlilik TR/EN güncellendi. **Yayından önce:** veri sorumlusu adı/adresi ve e-posta gönderim hizmeti adı metinlere yazılmalı.
+- Bülten kutusu boş gelir, hizmete şart değil (6563 s. Kanun). İlk bülten gönderilmeden önce **İYS kaydı** ve onayların İYS'ye yüklenmesi gerekir.
+- Yurt dışına aktarım (Supabase, e-posta hizmeti, Sentry): KVKK m.9 standart sözleşme + Kurum'a bildirim gerekiyor → avukatla netleştir.

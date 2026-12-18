@@ -2,8 +2,8 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { DarkTheme, DefaultTheme, NavigationContainer, NavigationState } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { StatusBar } from "expo-status-bar";
-import { useRef } from "react";
-import { useWindowDimensions, View } from "react-native";
+import { ReactNode, useRef } from "react";
+import { ActivityIndicator, useWindowDimensions, View } from "react-native";
 import { SafeAreaProvider, useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ikon } from "./src/components";
 import { IkonAdi } from "./src/data/types";
@@ -11,6 +11,7 @@ import { RootParams } from "./src/nav";
 import Araclar, { AracDetay } from "./src/screens/Araclar";
 import Atolye from "./src/screens/Atolye";
 import Bulucu from "./src/screens/Bulucu";
+import Giris from "./src/screens/Giris";
 import Favoriler from "./src/screens/Favoriler";
 import KategoriDetay from "./src/screens/KategoriDetay";
 import Kategoriler from "./src/screens/Kategoriler";
@@ -27,6 +28,7 @@ import { IlkAcilisUyarisi } from "./src/uyari";
 import { StoreProvider, useStore } from "./src/store";
 import { TemaProvider, useTema } from "./src/tema";
 import { DilProvider } from "./src/dil";
+import { HesapProvider, useHesap } from "./src/hesap";
 import { aktifDil, t } from "./src/i18n";
 import { renk } from "./src/theme";
 
@@ -129,6 +131,20 @@ function Gezinme({ durumRef }: { durumRef: { current?: NavigationState } }) {
     </NavigationContainer>
   );
 }
+// Giriş kapısı: oturum + profil yoksa uygulama yerine giriş ekranı gösterilir
+function Kapi({ children }: { children: ReactNode }) {
+  const { durum } = useHesap();
+  useTema(); // tema değişince giriş ekranı da yeniden çizilsin
+  if (durum === "yukleniyor")
+    return (
+      <View style={{ flex: 1, alignItems: "center", justifyContent: "center", backgroundColor: renk.arkaPlan }}>
+        <ActivityIndicator color={renk.ana} size="large" />
+      </View>
+    );
+  if (durum !== "hazir") return <Giris />;
+  return <>{children}</>;
+}
+
 function App() {
   const gezinmeDurumu = useRef<NavigationState | undefined>(undefined);
   return (
@@ -138,7 +154,11 @@ function App() {
           <FiyatProvider>
             <TemaProvider>
               <DilProvider>
-                <Gezinme durumRef={gezinmeDurumu} />
+                <HesapProvider>
+                  <Kapi>
+                    <Gezinme durumRef={gezinmeDurumu} />
+                  </Kapi>
+                </HesapProvider>
               </DilProvider>
             </TemaProvider>
           </FiyatProvider>

@@ -1,5 +1,5 @@
 // Atölyem: seviye, kısayollar (Elimdekilerle yap, Proje Bulucu, Malzemelerim, Araçlar), rozetler, görünüm, dil.
-import { Pressable, ScrollView, Text, View } from "react-native";
+import { Alert, Pressable, ScrollView, Switch, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Cubuk, Ikon } from "../components";
 import { rozetDurumlari, seviye } from "../data/rozet";
@@ -11,7 +11,10 @@ import { ilerlemeAl, useStore } from "../store";
 import { useTema } from "../tema";
 import { bosluk, golge, kose, renk, stil, TemaTercihi, yazi } from "../theme";
 import { DilTercihi, useDil } from "../dil";
-import { t, tn } from "../i18n";
+import { aktifDil, t, tn } from "../i18n";
+import { useHesap } from "../hesap";
+import { linkAc } from "../fiyat";
+import { KVKK_URL, KVKK_URL_EN } from "../sabitler";
 
 const GORUNUM: { deger: TemaTercihi; etiket: string; ikon: IkonAdi }[] = [
   { deger: "sistem", etiket: "Sistem", ikon: "cellphone-cog" },
@@ -31,6 +34,7 @@ export default function Atolye() {
   const nav = useNav();
   const tema = useTema();
   const dil = useDil();
+  const hesap = useHesap();
   const ust = useSafeAreaInsets().top;
   const x = ilerlemeAl(st);
   const sv = seviye(x.tamamlanan.length);
@@ -160,6 +164,63 @@ export default function Atolye() {
           );
         })}
       </View>
+
+      {/* Hesap */}
+      <Text style={[yazi.baslik, { marginTop: bosluk.xl, marginBottom: bosluk.m }]}>{t("Hesap")}</Text>
+      <View style={s.hesapKart}>
+        <View style={s.hesapSatir}>
+          <Ikon name="email-outline" size={20} color={renk.yaziIkincil} />
+          <Text style={[yazi.govde, { flex: 1 }]} numberOfLines={1}>
+            {hesap.eposta}
+          </Text>
+        </View>
+        <View style={s.hesapSatir}>
+          <Text style={[yazi.govde, { flex: 1 }]}>{t("Yeni projeler ve kampanyalar e-postayla gelsin")}</Text>
+          <Switch
+            accessibilityLabel={t("Yeni projeler ve kampanyalar e-postayla gelsin")}
+            value={!!hesap.profil?.bulten_onay}
+            onValueChange={(v) =>
+              hesap.bultenDegistir(v).catch(() => Alert.alert(t("Kaydedilemedi. İnternet bağlantını kontrol et.")))
+            }
+            trackColor={{ true: renk.ana, false: renk.cizgi }}
+          />
+        </View>
+        <Pressable accessibilityRole="link" onPress={() => linkAc(aktifDil() === "en" ? KVKK_URL_EN : KVKK_URL)} hitSlop={8}>
+          <Text style={s.hesapLink}>{t("KVKK Aydınlatma Metni")}</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          hitSlop={8}
+          onPress={() =>
+            Alert.alert(t("Çıkış yap"), t("Hesabından çıkılsın mı? Telefondaki listelerin silinmez."), [
+              { text: t("Vazgeç"), style: "cancel" },
+              { text: t("Çıkış yap"), onPress: () => hesap.cikis() },
+            ])
+          }
+        >
+          <Text style={s.hesapLink}>{t("Çıkış yap")}</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          hitSlop={8}
+          onPress={() =>
+            Alert.alert(
+              t("Hesabımı sil"),
+              t("Hesabın ve sunucudaki tüm verilerin (e-posta, onay kayıtları) kalıcı olarak silinir. Bu işlem geri alınamaz."),
+              [
+                { text: t("Vazgeç"), style: "cancel" },
+                {
+                  text: t("Kalıcı olarak sil"),
+                  style: "destructive",
+                  onPress: () => hesap.hesabiSil().catch(() => Alert.alert(t("Silinemedi. İnternet bağlantını kontrol et."))),
+                },
+              ],
+            )
+          }
+        >
+          <Text style={[s.hesapLink, { color: renk.tehlike }]}>{t("Hesabımı sil")}</Text>
+        </Pressable>
+      </View>
     </ScrollView>
   );
 }
@@ -247,4 +308,7 @@ const s = stil(() => ({
   },
   segmentSecili: { backgroundColor: renk.kart, ...golge },
   segmentYazi: { fontWeight: "600", color: renk.yaziIkincil },
+  hesapKart: { backgroundColor: renk.kart, borderRadius: kose.l, padding: bosluk.l, gap: bosluk.l, ...golge },
+  hesapSatir: { flexDirection: "row", alignItems: "center", gap: bosluk.s },
+  hesapLink: { color: renk.ana, fontWeight: "700", fontSize: 15 },
 }));
