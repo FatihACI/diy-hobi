@@ -9,7 +9,7 @@ Play Console'da yol: **Uygulama içeriği (App content)** sayfası. Parantez iç
 
 ## 2. Uygulama erişimi (App access)
 - **"İşlevlerin tamamı veya bir kısmı kısıtlı" (All or some functionality is restricted)** — uygulama girişsiz açılmaz.
-- Talimat ekle (Add instructions): ad "İnceleme hesabı", kullanıcı adı `inceleme@...` (Supabase panelinde **şifreli ve onaylı** kullanıcı olarak oluşturulur), şifre: panelde verdiğin şifre. Açıklama: "Giriş ekranında altta 'Şifreyle giriş (test hesabı)' bağlantısına dokunun, e-posta ve şifreyi girip 'Giriş yap'a basın. Normal kullanıcılar e-postalarına gelen kodla giriş yapar."
+- Talimat ekle (Add instructions): ad "İnceleme hesabı", kullanıcı adı `protyp.app+inceleme@gmail.com` (Supabase panelinde **şifreli ve onaylı** kullanıcı olarak oluşturuldu, 18.12.2026), şifre: panelde verdiğin şifre. Açıklama: "Giriş ekranında altta 'Şifreyle giriş (test hesabı)' bağlantısına dokunun, e-posta ve şifreyi girip 'Giriş yap'a basın. Normal kullanıcılar e-postalarına gelen kodla giriş yapar."
 
 ## 3. Reklamlar (Ads)
 - **Hayır, uygulamam reklam içermiyor.**
