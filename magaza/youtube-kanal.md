@@ -6,7 +6,7 @@ Amaç: uygulamada videosu eksik olan ya da yabancı/yakın eşleşme video kulla
 ## 1. Kanal ayarları (bir kez, ~15 dk)
 
 **Kanal açıklaması (Hakkında):**
-> Evde yapılabilen hobi projeleri: ahşap, epoksi, pirografi, terraryum, kuş evi, bahçe ve daha fazlası. Her videoda adım adım yapım, gerçek malzeme listesi ve güvenlik notları. Malzeme listesi ve Türkiye'deki en uygun fiyatlar Protyp uygulamasında.
+> Evde yapılabilen hobi projeleri: ahşap, epoksi, pirografi, terraryum, kuş evi, bahçe ve daha fazlası. Her videoda adım adım yapım, gerçek malzeme listesi ve güvenlik notları. Malzeme listesi ve Türkiye'deki mağazalardan örnek fiyatlar Protyp uygulamasında.
 > İletişim: protyp.app@gmail.com
 
 **Anahtar kelimeler:** kendin yap, DIY, hobi, el işi, evde hobi, epoksi, pirografi, terraryum, kuş evi, ahşap işleri, Protyp

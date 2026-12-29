@@ -1,6 +1,6 @@
 # Protyp
 
-Evde yapılabilecek hobi projelerini adım adım anlatan, malzeme listesini (BOM) ve güvenilir mağazalardaki en düşük fiyatı gösteren Android uygulaması. Expo / React Native ile yazıldı.
+Evde yapılabilecek hobi projelerini adım adım anlatan, malzeme listesini (BOM) ve güvenilir mağazalardan örnek fiyatları gösteren Android uygulaması. Expo / React Native ile yazıldı.
 
 ## Çizimleri kontrol etme
 

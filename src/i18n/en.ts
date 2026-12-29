@@ -49,9 +49,6 @@ export const EN: Record<string, string> = {
   "Beğendiğin projelerde ♡ simgesine dokun.": "Tap ♡ on projects you like.",
   "Bir alan seç, projeleri keşfet.": "Pick an area, explore projects.",
   "Bir kabın hacmi (suyla ölç)": "Volume of one container (measure with water)",
-  'Bir projenin Adımlar sekmesinde "Projeyi tamamladım" düğmesine dokunduğunda burada görünür.':
-    'Projects appear here when you tap "I finished this project" on a project\'s Steps tab.',
-  "Bir projeyi açıp 'Malzemeleri listeye ekle'ye dokun.": "Open a project and tap 'Add materials to list'.",
   "Bir şeyler ters gitti": "Something went wrong",
   "Biraz deneyimim var": "I have some experience",
   "Birden fazla seçebilirsin. Hiç seçmezsen hepsine bakarız.":
@@ -104,7 +101,6 @@ export const EN: Record<string, string> = {
   "Elektrik birim fiyatını kendi faturandan gir. Ortalama güç, ısıtma tablası açıkken çoğu masaüstü yazıcıda 100–150 W arasıdır.":
     "Take the electricity price from your own bill. With the heated bed on, most desktop printers average 100–150 W.",
   "Elimdekilerle yap": "Make with what I have",
-  "Elinde olmayan aletler için ek: en az {tutar}.": "Extra for tools you don't have: at least {tutar}.",
   "Elindekileri ekle; sana uygun projeleri bulalım.": "Add what you have; we'll find projects that fit.",
   "Elindekilerle en fazla 2 eksikle yapılabilecek proje bulunamadı. Birkaç alet daha ekle.":
     "No project can be made with at most 2 missing items. Add a few more tools.",
@@ -132,10 +128,10 @@ export const EN: Record<string, string> = {
   "Fiyat yakında": "Price coming soon",
   "Fiyatlar bir haftadan eski; mağazada değişmiş olabilir.":
     "Prices are over a week old and may have changed in store.",
-  "Fiyatlar güvenilir mağazalardan toplanır; her malzemede en düşük fiyat gösterilir. Üstteki malzeme maliyeti yalnızca sarf malzemeleri kapsar ve her kalemden bir paket alındığını varsayar; kargo hariçtir.":
-    "Prices are collected from trusted Turkish stores; the lowest price is shown for each material. The material cost above covers consumables only, assumes one pack of each item and excludes shipping.",
-  "Fiyatlar mağazalardan toplanır, değişebilir ve kargo hariçtir. Satın almadan önce mağazada kontrol et.":
-    "Prices are collected from Turkish stores, may change and exclude shipping. Check the store before buying.",
+  "Fiyatlar örnektir: her malzeme için güvenilir bir mağazadaki uygun bir ürünün fiyatı gösterilir. Daha ucuzu veya pahalısı bulunabilir. Üstteki malzeme maliyeti yalnızca sarf malzemeleri kapsar ve her kalemden bir paket alındığını varsayar; kargo hariçtir.":
+    "Prices are examples: for each material we show the price of one suitable product at a trusted Turkish store. You may find cheaper or more expensive ones. The material cost above covers consumables only, assumes one pack of each item and excludes shipping.",
+  "Fiyatlar örnektir, değişebilir ve kargo hariçtir. Satın almadan önce mağazada kontrol et.":
+    "Prices are examples from Turkish stores, may change and exclude shipping. Check the store before buying.",
   "Fiyatlar yükleniyor…": "Loading prices…",
   "Fiyatlara ulaşılamadı. İnternet bağlantını kontrol et.": "Couldn't load prices. Check your internet connection.",
   Genişlik: "Width",
@@ -248,7 +244,6 @@ export const EN: Record<string, string> = {
     "Projects are for information only. Read each project's safety notes before you start.",
   "Projeler: {liste}": "Projects: {liste}",
   "Projeleri göster": "Show projects",
-  "Projeyi tamamladım": "I finished this project",
   "Protyp kanalı": "Protyp channel",
   Rozetler: "Badges",
   Seviyeler: "Levels",
@@ -263,7 +258,6 @@ export const EN: Record<string, string> = {
   Seçkin: "Featured",
   "Seçkin koleksiyon": "Featured collection",
   "Seçkin proje: ayrıntılı anlatım": "Featured project: detailed guide",
-  "Seçkin projeler: adım adım": "Featured projects: step by step",
   Sistem: "System",
   "Son eklenenler": "Recently added",
   "Son güncelleme: {tarih}.": "Last updated: {tarih}.",
@@ -282,7 +276,6 @@ export const EN: Record<string, string> = {
   Sırala: "Sort",
   "Tamamlanan projeler ({n})": "Completed projects ({n})",
   "Tamamlandı işaretini geri al": "Undo completed",
-  "Tamamlandı · {tarih} (geri al)": "Completed · {tarih} (undo)",
   "Tek eksik": "One missing",
   "Tek seferde suyun yarısından fazlasını değiştirmek balıkları strese sokabilir.":
     "Changing more than half the water at once can stress fish.",
@@ -409,4 +402,35 @@ export const EN: Record<string, string> = {
   "Kod gönderilemedi. E-posta adresini ve internet bağlantını kontrol et.": "Couldn't send the code. Check your email address and internet connection.",
   "Kod hatalı ya da süresi dolmuş. Yeni kod iste.": "The code is wrong or has expired. Request a new one.",
   "E-posta veya şifre hatalı.": "Wrong email or password.",
+  "Bir projeyi açıp 'Malzemeleri listeye ekle'ye dokun.": "Open a project and tap 'Add materials to list'.",
+  // "Bu projeyi yaptım", geri bildirim, örnek fiyat (29 Aralık 2026)
+  "{n} seçkin proje": "{n} featured project|{n} featured projects",
+  "En ayrıntılı anlatımlar: adım süreleri, kontrol noktaları ve sık yapılan hatalar.":
+    "Our most detailed guides: step times, checkpoints and common mistakes.",
+  "Bitirdin mi?": "Finished?",
+  "Bu projeyi yaptım": "I made this project",
+  "Bu projeyi yaptın · {tarih}": "You made this project · {tarih}",
+  "Bir projenin sayfasında 'Bu projeyi yaptım' düğmesine dokunduğunda burada görünür.":
+    "Projects appear here when you tap 'I made this project' on their page.",
+  "Eline sağlık!": "Nice work!",
+  "Geri al": "Undo",
+  Yaptım: "Made it",
+  "Nasıl geçti? Seç, e-postayla bize yaz.": "How did it go? Pick one and email us.",
+  "Kolay oldu": "It was easy",
+  Zorlandım: "I struggled",
+  "Önerim var": "I have a suggestion",
+  "Hata veya öneri": "Problem or suggestion",
+  "Hata bildir veya öneri yaz": "Report a problem or suggest something",
+  "Bize yaz": "Contact us",
+  "Seçince e-posta uygulaman açılır; mesajını yazıp gönderirsin.":
+    "Pick one to open your email app, then write and send your message.",
+  "Hata bildir": "Report a problem",
+  "Öneri yaz": "Suggest something",
+  "Proje iste": "Request a project",
+  "E-posta uygulaman açılır": "Opens your email app",
+  "Mesajını buraya yaz:": "Write your message here:",
+  "E-posta uygulaması açılamadı": "Couldn't open an email app",
+  "Bize şu adresten yazabilirsin: {eposta}": "You can write to us at: {eposta}",
+  "Örnek fiyat": "Example price",
+  "Elinde olmayan aletler için ek: yaklaşık {tutar}.": "Extra for tools you don't have: about {tutar}.",
 };

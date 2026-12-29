@@ -1,6 +1,8 @@
 // Uygulama dışı sabit adresler. GitHub Pages: repo Settings → Pages → main /docs
 export const GIZLILIK_URL = "https://fatihaci.github.io/diy-hobi/gizlilik.html";
 export const GIZLILIK_URL_EN = "https://fatihaci.github.io/diy-hobi/privacy.html";
+// Kullanıcıların yazdığı adres (geri bildirim)
+export const ILETISIM_EPOSTA = "protyp.app@gmail.com";
 // KVKK aydınlatma metni ve hesap silme sayfaları (GitHub Pages, docs/)
 export const KVKK_URL = "https://fatihaci.github.io/diy-hobi/kvkk.html";
 export const KVKK_URL_EN = "https://fatihaci.github.io/diy-hobi/kvkk-en.html";

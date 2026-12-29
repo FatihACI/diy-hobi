@@ -5,6 +5,7 @@ import { Pressable, ScrollView, Text, useWindowDimensions, View } from "react-na
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { AdimCizim, adimCizimVar, KAGIT_RENGI, KAGIT_YAZI, ProjeCizim } from "../cizimler";
 import { Ikon, Rozet, tl, ZorlukRozet } from "../components";
+import { GeriBildirimDugmeleri, geriBildirimAc } from "../geriBildirim";
 import { linkAc, tarihYaz, useFiyat } from "../fiyat";
 import { kategoriAraclari } from "../data/araclar";
 import { kategoriBul } from "../data/kategoriler";
@@ -44,22 +45,6 @@ export default function ProjeDetay({ route, navigation }: P) {
   const bendeSayi = p.malzemeler.length - eksikler.length;
   const araclar = kategoriAraclari(p.kategoriId, p.id);
   const tamam = st.tamamlandiMi(p.id);
-  const hepsiBitti = biten.length === p.adimlar.length;
-  const [yeniRozet, setYeniRozet] = useState<string[]>([]);
-  const tamamla = () => {
-    if (tamam) {
-      st.tamamlaDegistir(p.id);
-      setYeniRozet([]);
-      return;
-    }
-    // Bu tamamlamayla kazanılacak rozetler (kutlama mesajı için)
-    const once = new Set(kazanilanlar(ilerlemeAl(st)));
-    const sonra = kazanilanlar(
-      ilerlemeAl({ ...st, tamamlanan: { ...st.tamamlanan, [p.id]: new Date().toISOString() } }),
-    );
-    setYeniRozet(sonra.filter((id) => !once.has(id)).map((id) => t(ROZETLER.find((x) => x.id === id)!.ad)));
-    st.tamamlaDegistir(p.id);
-  };
 
   return (
     <View style={{ flex: 1, backgroundColor: renk.arkaPlan }}>
@@ -112,6 +97,7 @@ export default function ProjeDetay({ route, navigation }: P) {
             </Bilgi>
           </View>
           <View style={{ flexDirection: "row", gap: 6, flexWrap: "wrap" }}>
+            {tamam && <Rozet ikon="trophy" metin={t("Yaptım")} fg={renk.basari} bg={renk.basariAcik} />}
             {p.altin && (
               <Rozet ikon="star" metin={t("Seçkin proje: ayrıntılı anlatım")} fg={renk.vurgu} bg={renk.vurguAcik} />
             )}
@@ -194,41 +180,6 @@ export default function ProjeDetay({ route, navigation }: P) {
                 <View style={s.ilerlemeBar}>
                   <View style={[s.ilerlemeDolu, { width: `${ilerleme * 100}%`, backgroundColor: k.renkler[0] }]} />
                 </View>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={tamam ? t("Tamamlandı işaretini geri al") : t("Projeyi tamamladım")}
-                  onPress={tamamla}
-                  style={[
-                    s.tamamBtn,
-                    tamam
-                      ? { backgroundColor: renk.basariAcik, borderColor: renk.basari }
-                      : hepsiBitti
-                        ? { backgroundColor: renk.basari, borderColor: renk.basari }
-                        : null,
-                  ]}
-                >
-                  <Ikon
-                    name={tamam ? "trophy" : "flag-checkered"}
-                    size={18}
-                    color={tamam ? renk.basari : hepsiBitti ? "#fff" : renk.yaziIkincil}
-                  />
-                  <Text
-                    style={{ fontWeight: "700", color: tamam ? renk.basari : hepsiBitti ? "#fff" : renk.yaziIkincil }}
-                  >
-                    {tamam
-                      ? t("Tamamlandı · {tarih} (geri al)", { tarih: tarihDil(st.tamamlanan[p.id]) })
-                      : t("Projeyi tamamladım")}
-                  </Text>
-                </Pressable>
-                {tamam && yeniRozet.length > 0 && (
-                  <View style={s.kutlama}>
-                    <Ikon name="party-popper" size={18} color={renk.uyari} />
-                    <Text style={[yazi.kucuk, { flex: 1, color: renk.yazi }]}>
-                      {t("Yeni rozet:")} <Text style={{ fontWeight: "700" }}>{yeniRozet.join(", ")}</Text>.{" "}
-                      {t("Atölyem'de gör.")}
-                    </Text>
-                  </View>
-                )}
               </View>
               {p.adimlar.map((a, i) => {
                 const ok = biten.includes(i);
@@ -301,6 +252,9 @@ export default function ProjeDetay({ route, navigation }: P) {
               </Text>
             </ScrollView>
           )}
+
+          {/* Her sekmenin sonunda: projeyi yapan kişi hangi sekmede olursa olsun bulsun */}
+          <YaptimKart p={p} hepsiBitti={biten.length === p.adimlar.length} />
         </View>
       </ScrollView>
 
@@ -327,6 +281,86 @@ export default function ProjeDetay({ route, navigation }: P) {
   );
 }
 
+// "Bu projeyi yaptım" + yapınca kısa kutlama ve tek dokunuşla geri bildirim
+function YaptimKart({ p, hepsiBitti }: { p: Proje; hepsiBitti: boolean }) {
+  const st = useStore();
+  const tamam = st.tamamlandiMi(p.id);
+  const [yeniRozet, setYeniRozet] = useState<string[]>([]);
+  const degistir = () => {
+    if (tamam) setYeniRozet([]);
+    else {
+      // Bu tamamlamayla kazanılacak rozetler (kutlama mesajı için)
+      const once = new Set(kazanilanlar(ilerlemeAl(st)));
+      const sonra = kazanilanlar(
+        ilerlemeAl({ ...st, tamamlanan: { ...st.tamamlanan, [p.id]: new Date().toISOString() } }),
+      );
+      setYeniRozet(sonra.filter((id) => !once.has(id)).map((id) => t(ROZETLER.find((x) => x.id === id)!.ad)));
+    }
+    st.tamamlaDegistir(p.id);
+  };
+
+  if (!tamam)
+    return (
+      <View style={s.yaptimKart}>
+        <Text style={yazi.altBaslik}>{t("Bitirdin mi?")}</Text>
+        <Pressable
+          accessibilityRole="button"
+          onPress={degistir}
+          style={({ pressed }) => [s.yaptimBtn, hepsiBitti && s.yaptimBtnDolu, { opacity: pressed ? 0.85 : 1 }]}
+        >
+          <Ikon name="trophy-outline" size={20} color={hepsiBitti ? "#fff" : renk.basari} />
+          <Text style={[s.yaptimYazi, hepsiBitti && { color: "#fff" }]}>{t("Bu projeyi yaptım")}</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityHint={t("E-posta uygulaman açılır")}
+          onPress={() => geriBildirimAc(t("Hata veya öneri"), p)}
+          hitSlop={8}
+          style={{ alignSelf: "center", paddingVertical: bosluk.s }}
+        >
+          <Text style={{ color: renk.ana, fontWeight: "600" }}>{t("Hata bildir veya öneri yaz")}</Text>
+        </Pressable>
+      </View>
+    );
+
+  return (
+    <View style={[s.yaptimKart, { borderColor: renk.basari }]}>
+      <View style={{ flexDirection: "row", alignItems: "center", gap: bosluk.s }}>
+        <Ikon name="trophy" size={24} color={renk.basari} />
+        <View style={{ flex: 1 }}>
+          <Text style={yazi.altBaslik}>{t("Eline sağlık!")}</Text>
+          <Text style={yazi.kucuk}>{t("Bu projeyi yaptın · {tarih}", { tarih: tarihDil(st.tamamlanan[p.id]) })}</Text>
+        </View>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t("Tamamlandı işaretini geri al")}
+          onPress={degistir}
+          hitSlop={12}
+        >
+          <Text style={{ color: renk.yaziIkincil, fontWeight: "600" }}>{t("Geri al")}</Text>
+        </Pressable>
+      </View>
+      {yeniRozet.length > 0 && (
+        <View style={s.kutlama}>
+          <Ikon name="party-popper" size={18} color={renk.uyari} />
+          <Text style={[yazi.kucuk, { flex: 1, color: renk.yazi }]}>
+            {t("Yeni rozet:")} <Text style={{ fontWeight: "700" }}>{yeniRozet.join(", ")}</Text>. {t("Atölyem'de gör.")}
+          </Text>
+        </View>
+      )}
+      <Text style={yazi.govde}>{t("Nasıl geçti? Seç, e-postayla bize yaz.")}</Text>
+      <GeriBildirimDugmeleri
+        proje={p}
+        secenekler={[
+          { ikon: "emoticon-happy-outline", konu: t("Kolay oldu") },
+          { ikon: "emoticon-confused-outline", konu: t("Zorlandım") },
+          { ikon: "lightbulb-on-outline", konu: t("Önerim var") },
+        ]}
+      />
+    </View>
+  );
+}
+
 function Bilgi({ ikon, etiket, children }: { ikon: IkonAdi; etiket: string; children: React.ReactNode }) {
   return (
     <View style={s.bilgi}>
@@ -348,9 +382,12 @@ function MalzemeGrup({ baslik, liste }: { baslik: string; liste: Malzeme[] }) {
   if (!liste.length) return null;
   return (
     <View style={{ marginBottom: bosluk.l }}>
-      <Text style={[yazi.altBaslik, { marginBottom: bosluk.s }]}>
-        {baslik} ({liste.length})
-      </Text>
+      <View style={s.grupBaslik}>
+        <Text style={yazi.altBaslik}>
+          {baslik} ({liste.length})
+        </Text>
+        {liste.some((m) => fy.enUcuz(m)) && <Text style={yazi.kucuk}>{t("Örnek fiyat")}</Text>}
+      </View>
       <View style={s.liste}>
         {liste.map((m, i) => {
           const teklifler = [...fy.teklifler(m)].sort((x, y) => x.fiyat - y.fiyat);
@@ -427,9 +464,9 @@ function FiyatNotu({ alet, p }: { alet: number; p: Proje }) {
   // Tarih: bu projede gösterilen fiyatların en eskisi (her gün güncellenen tek bir feed tümünü "taze" göstermesin)
   const pt = fy.projeTarih(p);
   let metin = t(
-    "Fiyatlar güvenilir mağazalardan toplanır; her malzemede en düşük fiyat gösterilir. Üstteki malzeme maliyeti yalnızca sarf malzemeleri kapsar ve her kalemden bir paket alındığını varsayar; kargo hariçtir.",
+    "Fiyatlar örnektir: her malzeme için güvenilir bir mağazadaki uygun bir ürünün fiyatı gösterilir. Daha ucuzu veya pahalısı bulunabilir. Üstteki malzeme maliyeti yalnızca sarf malzemeleri kapsar ve her kalemden bir paket alındığını varsayar; kargo hariçtir.",
   );
-  if (alet > 0) metin += "\n" + t("Elinde olmayan aletler için ek: en az {tutar}.", { tutar: tl(alet) });
+  if (alet > 0) metin += "\n" + t("Elinde olmayan aletler için ek: yaklaşık {tutar}.", { tutar: tl(alet) });
   // Amazon Ortaklar Programı açıklaması (zorunlu)
   metin += "\n" + t("Bir Amazon Ortağı olarak Protyp, uygun alışverişlerden kazanç elde eder.");
   let renkNot: string = renk.yaziIkincil;
@@ -567,16 +604,33 @@ const s = stil(() => ({
   },
   ilerlemeBar: { height: 8, borderRadius: 4, backgroundColor: renk.cizgi, overflow: "hidden" },
   ilerlemeDolu: { height: 8, borderRadius: 4 },
-  tamamBtn: {
+  grupBaslik: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: bosluk.s,
+  },
+  yaptimKart: {
+    backgroundColor: renk.kart,
+    borderRadius: kose.l,
+    borderWidth: 1,
+    borderColor: renk.cizgi,
+    padding: bosluk.l,
+    gap: bosluk.m,
+    marginTop: bosluk.xl,
+  },
+  yaptimBtn: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
-    gap: 6,
-    paddingVertical: 10,
-    borderRadius: kose.s,
-    borderWidth: 1,
-    borderColor: renk.cizgi,
+    gap: 8,
+    minHeight: 48,
+    borderRadius: kose.m,
+    borderWidth: 1.5,
+    borderColor: renk.basari,
   },
+  yaptimBtnDolu: { backgroundColor: renk.basari },
+  yaptimYazi: { color: renk.basari, fontWeight: "700", fontSize: 16 },
   kutlama: {
     flexDirection: "row",
     alignItems: "center",

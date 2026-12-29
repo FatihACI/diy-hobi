@@ -255,7 +255,7 @@ test("Atölyem ekranları gezilir; proje tamamlanınca rozet kazanılır; koyu t
   await fireEvent.press((await screen.findAllByText(p.ad))[0]);
   expect(await screen.findByText("Hesapla: Epoksi reçine miktarı")).toBeTruthy();
   await fireEvent.press(screen.getByText("Adımlar"));
-  await fireEvent.press(await screen.findByLabelText("Projeyi tamamladım"));
+  await fireEvent.press(await screen.findByText("Bu projeyi yaptım"));
   expect(await screen.findByText(/Yeni rozet:/)).toBeTruthy();
   await geri();
 
