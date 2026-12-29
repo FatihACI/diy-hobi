@@ -182,47 +182,63 @@ export default function Atolye() {
       {/* Hesap */}
       <Text style={[yazi.baslik, { marginTop: bosluk.xl, marginBottom: bosluk.m }]}>{t("Hesap")}</Text>
       <View style={s.hesapKart}>
-        <View style={s.hesapSatir}>
-          <Ikon name="email-outline" size={20} color={renk.yaziIkincil} />
-          <Text style={[yazi.govde, { flex: 1 }]} numberOfLines={1}>
-            {hesap.eposta}
-          </Text>
-        </View>
-        <Pressable accessibilityRole="link" onPress={() => linkAc(aktifDil() === "en" ? KVKK_URL_EN : KVKK_URL)} hitSlop={8}>
-          <Text style={s.hesapLink}>{t("KVKK Aydınlatma Metni")}</Text>
-        </Pressable>
-        <Pressable
-          accessibilityRole="button"
-          hitSlop={8}
-          onPress={() =>
-            Alert.alert(t("Çıkış yap"), t("Hesabından çıkılsın mı? Telefondaki listelerin silinmez."), [
-              { text: t("Vazgeç"), style: "cancel" },
-              { text: t("Çıkış yap"), onPress: () => hesap.cikis() },
-            ])
-          }
-        >
-          <Text style={s.hesapLink}>{t("Çıkış yap")}</Text>
-        </Pressable>
-        <Pressable
-          accessibilityRole="button"
-          hitSlop={8}
-          onPress={() =>
-            Alert.alert(
-              t("Hesabımı sil"),
-              t("Hesabın ve sunucudaki tüm verilerin (e-posta, onay kayıtları) kalıcı olarak silinir. Bu işlem geri alınamaz."),
-              [
-                { text: t("Vazgeç"), style: "cancel" },
-                {
-                  text: t("Kalıcı olarak sil"),
-                  style: "destructive",
-                  onPress: () => hesap.hesabiSil().catch(() => Alert.alert(t("Silinemedi. İnternet bağlantını kontrol et."))),
-                },
-              ],
-            )
-          }
-        >
-          <Text style={[s.hesapLink, { color: renk.tehlike }]}>{t("Hesabımı sil")}</Text>
-        </Pressable>
+        {hesap.eposta ? (
+          <>
+            <View style={s.hesapSatir}>
+              <Ikon name="email-outline" size={20} color={renk.yaziIkincil} />
+              <Text style={[yazi.govde, { flex: 1 }]} numberOfLines={1}>
+                {hesap.eposta}
+              </Text>
+            </View>
+            {hesap.durum === "profilYok" && (
+              <Pressable accessibilityRole="button" onPress={() => nav.navigate("Giris")} hitSlop={8}>
+                <Text style={s.hesapLink}>{t("Hesabını tamamla")}</Text>
+              </Pressable>
+            )}
+            <Pressable accessibilityRole="link" onPress={() => linkAc(aktifDil() === "en" ? KVKK_URL_EN : KVKK_URL)} hitSlop={8}>
+              <Text style={s.hesapLink}>{t("KVKK Aydınlatma Metni")}</Text>
+            </Pressable>
+            <Pressable
+              accessibilityRole="button"
+              hitSlop={8}
+              onPress={() =>
+                Alert.alert(t("Çıkış yap"), t("Hesabından çıkılsın mı? Telefondaki listelerin silinmez."), [
+                  { text: t("Vazgeç"), style: "cancel" },
+                  { text: t("Çıkış yap"), onPress: () => hesap.cikis() },
+                ])
+              }
+            >
+              <Text style={s.hesapLink}>{t("Çıkış yap")}</Text>
+            </Pressable>
+            <Pressable
+              accessibilityRole="button"
+              hitSlop={8}
+              onPress={() =>
+                Alert.alert(
+                  t("Hesabımı sil"),
+                  t("Hesabın ve sunucudaki tüm verilerin (e-posta, onay kayıtları) kalıcı olarak silinir. Bu işlem geri alınamaz."),
+                  [
+                    { text: t("Vazgeç"), style: "cancel" },
+                    {
+                      text: t("Kalıcı olarak sil"),
+                      style: "destructive",
+                      onPress: () => hesap.hesabiSil().catch(() => Alert.alert(t("Silinemedi. İnternet bağlantını kontrol et."))),
+                    },
+                  ],
+                )
+              }
+            >
+              <Text style={[s.hesapLink, { color: renk.tehlike }]}>{t("Hesabımı sil")}</Text>
+            </Pressable>
+          </>
+        ) : (
+          <>
+            <Text style={yazi.govde}>{t("Hesap açman gerekmez; tüm projeler ve listeler girişsiz çalışır.")}</Text>
+            <Pressable accessibilityRole="button" onPress={() => nav.navigate("Giris")} hitSlop={8}>
+              <Text style={s.hesapLink}>{t("Giriş yap")}</Text>
+            </Pressable>
+          </>
+        )}
       </View>
     </ScrollView>
   );

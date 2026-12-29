@@ -1,4 +1,4 @@
-// Hesap: zorunlu e-posta girişi (6 haneli kod), KVKK aydınlatma kaydı, isteğe bağlı bülten onayı, çıkış ve hesap silme.
+// Hesap: isteğe bağlı e-posta girişi (6 haneli kod), KVKK aydınlatma kaydı, isteğe bağlı bülten onayı, çıkış ve hesap silme.
 // Veri: Supabase "profiller" + "onay_kayitlari" tabloları (RLS: herkes yalnız kendi satırını görür).
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import type { Session } from "@supabase/supabase-js";
@@ -7,7 +7,7 @@ import { aktifDil } from "./i18n";
 import { supabase } from "./supabase";
 
 // Metin değişirse sürüm değişir; kullanıcının hangi metni gördüğü kayda geçer
-export const KVKK_SURUM = "2026-12-18";
+export const KVKK_SURUM = "2026-12-29";
 export const BULTEN_SURUM = "2026-12-18";
 const PROFIL_ONBELLEK = "protyp-profil-v1";
 

@@ -1,6 +1,8 @@
 // Giriş: e-posta → e-postayla gelen kod (Supabase ayarına göre 6–8 hane) → (ilk kez) KVKK aydınlatma kaydı.
-// Uygulama girişsiz açılmaz (kullanıcı kararı, 18 Aralık 2026). Bülten onayı İYS kaydı olana kadar kaldırıldı (18 Aralık 2026); hesap.tsx altyapısı duruyor, bulten_onay hep false.
-import { useState } from "react";
+// Giriş isteğe bağlıdır (kullanıcı kararı, 29 Aralık 2026): uygulama hesapsız açılır, bu ekrana Atölyem → Hesap'tan gelinir.
+// Bülten onayı İYS kaydı olana kadar kaldırıldı (18 Aralık 2026); hesap.tsx altyapısı duruyor, bulten_onay hep false.
+import type { NativeStackScreenProps } from "@react-navigation/native-stack";
+import { useEffect, useState } from "react";
 import {
   ActivityIndicator,
   KeyboardAvoidingView,
@@ -12,35 +14,43 @@ import {
   View,
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ikon } from "../components";
+import { Ikon, UstBaslik } from "../components";
 import { linkAc } from "../fiyat";
 import { epostaGecerli, useHesap } from "../hesap";
 import { aktifDil, t } from "../i18n";
+import { RootParams } from "../nav";
 import { KVKK_URL, KVKK_URL_EN } from "../sabitler";
 import { bosluk, kose, renk, stil, yazi } from "../theme";
 
 type Adim = "eposta" | "kod" | "sifre";
 
-export default function Giris() {
+export default function Giris({ navigation }: NativeStackScreenProps<RootParams, "Giris">) {
   const h = useHesap();
-  const ust = useSafeAreaInsets().top;
+  const ins = useSafeAreaInsets();
   const [adim, setAdim] = useState<Adim>("eposta");
   const [eposta, setEposta] = useState("");
   const [kod, setKod] = useState("");
   const [sifre, setSifre] = useState("");
-  const [mesgul, setMesgul] = useState(false);
+  const [istek, setIstek] = useState(false);
   const [hata, setHata] = useState<string | null>(null);
   const profilAdimi = h.durum === "profilYok";
+  // Kod doğrulandıktan sonra profil gelene kadar da düğme meşgul kalır
+  const mesgul = istek || h.durum === "yukleniyor";
+
+  // Giriş tamamlanınca geldiği ekrana döner
+  useEffect(() => {
+    if (h.durum === "hazir") navigation.goBack();
+  }, [h.durum, navigation]);
 
   const calistir = async (is: () => Promise<void>, hataMetni: string) => {
     setHata(null);
-    setMesgul(true);
+    setIstek(true);
     try {
       await is();
     } catch {
       setHata(t(hataMetni));
     } finally {
-      setMesgul(false);
+      setIstek(false);
     }
   };
 
@@ -82,12 +92,14 @@ export default function Giris() {
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: renk.arkaPlan }} behavior={Platform.OS === "ios" ? "padding" : undefined}>
       <ScrollView
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={{ padding: bosluk.l, paddingTop: ust + bosluk.xl, gap: bosluk.l }}
+        contentContainerStyle={{
+          padding: bosluk.l,
+          paddingTop: ins.top + bosluk.l,
+          paddingBottom: bosluk.xxl + ins.bottom,
+          gap: bosluk.l,
+        }}
       >
-        <View style={s.logo}>
-          <Ikon name="lightbulb-on-outline" size={36} color={renk.ana} />
-        </View>
-        <Text style={yazi.dev}>{profilAdimi ? t("Son bir adım") : t("Protyp'e hoş geldin")}</Text>
+        <UstBaslik baslik={profilAdimi ? t("Son bir adım") : t("Giriş yap")} geri={navigation.goBack} />
 
         {profilAdimi ? (
           <>
@@ -100,7 +112,7 @@ export default function Giris() {
             <Text style={yazi.govde}>
               {adim === "sifre"
                 ? t("Test hesabı için e-posta ve şifreni gir.")
-                : t("Devam etmek için e-posta adresinle giriş yap. Sana bir giriş kodu göndereceğiz; şifre gerekmez.")}
+                : t("Hesap isteğe bağlıdır; uygulamayı girişsiz de kullanabilirsin. E-posta adresini yaz, sana bir giriş kodu göndereceğiz; şifre gerekmez.")}
             </Text>
             <TextInput
               accessibilityLabel={t("E-posta adresi")}
@@ -192,14 +204,6 @@ function Buton({ yazi: y, bas, mesgul, kapali }: { yazi: string; bas: () => void
 }
 
 const s = stil(() => ({
-  logo: {
-    width: 64,
-    height: 64,
-    borderRadius: 20,
-    backgroundColor: renk.anaAcik,
-    alignItems: "center",
-    justifyContent: "center",
-  },
   girdi: {
     backgroundColor: renk.kart,
     borderWidth: 1,

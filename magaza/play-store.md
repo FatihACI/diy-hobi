@@ -37,7 +37,7 @@ BAŞLAMAK İÇİN
 • Favoriler, arama ve kategori filtreleri
 
 GİZLİLİK
-Hesap yok, reklam yok, analiz/izleme aracı yok. Favorilerin ve listelerin yalnızca telefonunda saklanır. Uygulama yalnızca internet izni kullanır.
+Hesap açmadan kullanabilirsin. Reklam yok, analiz/izleme aracı yok. Favorilerin ve listelerin yalnızca telefonunda saklanır. İstersen e-posta adresinle hesap açabilirsin; hesabını uygulamadan silebilirsin. Uygulama çökerse kişisel bilgi içermeyen bir hata raporu gönderilir. Uygulama yalnızca internet izni kullanır.
 
 Not: Fiyatlar örnektir ve mağazalarda değişebilir; satın alma mağazanın kendi sitesinde yapılır. Uygulama Türkçe ve İngilizce kullanılabilir.
 
@@ -74,6 +74,6 @@ GETTING STARTED
 • Favorites, search and category filters
 
 PRIVACY
-No account, no ads, no analytics or tracking. Your favorites and lists are stored only on your phone. The app uses internet permission only.
+No account needed. No ads, no analytics or tracking. Your favorites and lists are stored only on your phone. You can create an optional account with your email and delete it in the app. If the app crashes, an error report without personal information is sent. The app uses internet permission only.
 
 Note: Prices are examples and may change at the stores; purchases are made on the store's own website. Store prices are from Turkish retailers, so they are most useful in Turkey. The app is available in Turkish and English.

@@ -11,6 +11,7 @@ export type RootParams = {
   Araclar: undefined;
   Arac: { id: string };
   Rozetler: undefined;
+  Giris: undefined;
 };
 
 export const useNav = () => useNavigation<NativeStackNavigationProp<RootParams>>();

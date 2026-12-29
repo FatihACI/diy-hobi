@@ -2,8 +2,8 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { DarkTheme, DefaultTheme, NavigationContainer, NavigationState } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { StatusBar } from "expo-status-bar";
-import { ReactNode, useRef } from "react";
-import { ActivityIndicator, useWindowDimensions, View } from "react-native";
+import { useRef } from "react";
+import { useWindowDimensions, View } from "react-native";
 import { SafeAreaProvider, useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ikon } from "./src/components";
 import { IkonAdi } from "./src/data/types";
@@ -28,7 +28,7 @@ import { IlkAcilisUyarisi } from "./src/uyari";
 import { StoreProvider, useStore } from "./src/store";
 import { TemaProvider, useTema } from "./src/tema";
 import { DilProvider } from "./src/dil";
-import { HesapProvider, useHesap } from "./src/hesap";
+import { HesapProvider } from "./src/hesap";
 import { aktifDil, t } from "./src/i18n";
 import { renk } from "./src/theme";
 
@@ -121,6 +121,7 @@ function Gezinme({ durumRef }: { durumRef: { current?: NavigationState } }) {
         <Stack.Screen name="Araclar" component={Araclar} />
         <Stack.Screen name="Arac" component={AracDetay} />
         <Stack.Screen name="Rozetler" component={Rozetler} />
+        <Stack.Screen name="Giris" component={Giris} />
       </Stack.Navigator>
       {/* Durum çubuğu zemini: kaydırılan içerik saat/pil simgelerinin altına girmesin */}
       <View
@@ -130,19 +131,6 @@ function Gezinme({ durumRef }: { durumRef: { current?: NavigationState } }) {
       <IlkAcilisUyarisi />
     </NavigationContainer>
   );
-}
-// Giriş kapısı: oturum + profil yoksa uygulama yerine giriş ekranı gösterilir
-function Kapi({ children }: { children: ReactNode }) {
-  const { durum } = useHesap();
-  useTema(); // tema değişince giriş ekranı da yeniden çizilsin
-  if (durum === "yukleniyor")
-    return (
-      <View style={{ flex: 1, alignItems: "center", justifyContent: "center", backgroundColor: renk.arkaPlan }}>
-        <ActivityIndicator color={renk.ana} size="large" />
-      </View>
-    );
-  if (durum !== "hazir") return <Giris />;
-  return <>{children}</>;
 }
 
 function App() {
@@ -155,9 +143,7 @@ function App() {
             <TemaProvider>
               <DilProvider>
                 <HesapProvider>
-                  <Kapi>
-                    <Gezinme durumRef={gezinmeDurumu} />
-                  </Kapi>
+                  <Gezinme durumRef={gezinmeDurumu} />
                 </HesapProvider>
               </DilProvider>
             </TemaProvider>
