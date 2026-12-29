@@ -110,7 +110,10 @@ export const BISIKLET_EK: Proje[] = [
       ["Kontrol", "Balata kalınlığı 1 mm'nin altındaysa değiştir."],
       ["Sök", "Tekerleği çıkar, emniyet pimini çekip balataları al."],
       ["Pistonları it", "Pistonları plastik levyeyle düz şekilde geri it."],
-      ["Tak", "Yeni balataları yayla birlikte tak, pimi geri tak, tekerleği yerleştir."],
+      [
+        "Tak",
+        "Yeni balataları yayla birlikte tak, pimi geri tak, tekerleği yerleştir. Binmeden önce gidondaki fren kolunu sertleşene kadar birkaç kez sık; ilk sıkışta kol boşa gider. Kol sertleşmiyorsa sürme.",
+      ],
       ["Alıştır", "20–30 kez orta hızdan kontrollü frenleme yaparak balataları alıştır."],
     ],
     ["Balatalara ve diske yağlı elle dokunma; frenleme gücü düşer."],
@@ -138,8 +141,11 @@ export const BISIKLET_EK: Proje[] = [
       ["Sıvıyı doğrula", "Frenin mineral yağ mı DOT mu kullandığını kontrol et; asla karıştırma."],
       ["Hazırla", "Balataları çıkar, ara parçayı (bleed block) tak, levyeyi yatay konuma getir."],
       ["Bas", "Alttan şırıngayla sıvıyı yukarı it, üstteki kaba hava kabarcıklarını taşı."],
-      ["Kapat", "Kabarcık kalmayınca vidaları kapat, temizle."],
-      ["Test", "Levye sert ve tutarlı olmalı; değilse işlemi tekrarla."],
+      [
+        "Kapat",
+        "Kabarcık kalmayınca vidaları kapat, sızan sıvıyı temizle. Ara parçayı çıkar, balataları ve emniyet pimini geri tak; tekerleği söktüysen yerine tak.",
+      ],
+      ["Test", "Balatalar takılıyken levyeyi birkaç kez sık; sert ve tutarlı olmalı. Değilse sürme, işlemi tekrarla."],
     ],
     ["İlk kez yapıyorsan üreticinin video rehberini adım adım takip et."],
     [

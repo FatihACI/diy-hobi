@@ -190,10 +190,16 @@ export const TEKNIK_EV: Proje[] = [
     ],
     adimlar: [
       a("Aşınmayı kontrol et", "Balatadaki oluklar kaybolmuşsa değiştir."),
-      a("Eskisini sök", "Fren kolunu sıkıp kablo yuvasını çıkar, balata somununu alyanla gevşetip balatayı çıkar."),
+      a(
+        "Eskisini sök",
+        "Jantın iki yanındaki fren kollarını elinle birbirine bastırıp kablo yuvasını çıkar, balata somununu alyanla gevşetip balatayı çıkar.",
+      ),
       a("Yenisini tak", "Yeni balatayı jant yüzeyine tam oturacak, lastiğe değmeyecek yükseklikte konumlandır."),
       a("Açı ver", "Balatanın ön ucu jantla temas ederken arka uçta 1 mm boşluk kalsın (toe-in); ötmeyi önler."),
-      a("Kablo gerginliği", "Balatalar jante 1–2 mm mesafede olacak şekilde kablo ayar vidasını çevir."),
+      a(
+        "Kablo gerginliği",
+        "Fren kollarını yine birbirine bastırıp kablo yuvasını yerine tak. Balatalar jante 1–2 mm mesafede olacak şekilde kablo ayar vidasını çevir.",
+      ),
       a("Test et", "Fren kolunu sık; kol gidona değmeden fren tam tutmalı. Önce düşük hızda dene."),
     ],
     ipuclari: ["Jant yüzeyini alkolle temizlemek frenleme gücünü belirgin artırır."],
