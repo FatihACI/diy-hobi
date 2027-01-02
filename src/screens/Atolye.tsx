@@ -11,6 +11,7 @@ import { ilerlemeAl, useStore } from "../store";
 import { useTema } from "../tema";
 import { bosluk, golge, kose, renk, stil, TemaTercihi, yazi } from "../theme";
 import { DilTercihi, useDil } from "../dil";
+import { GeriBildirimDugmeleri } from "../geriBildirim";
 import { aktifDil, t, tn } from "../i18n";
 import { useHesap } from "../hesap";
 import { linkAc } from "../fiyat";
@@ -120,6 +121,19 @@ export default function Atolye() {
           </View>
         ))}
       </ScrollView>
+
+      {/* Geri bildirim */}
+      <Text style={[yazi.baslik, { marginTop: bosluk.xl, marginBottom: bosluk.xs }]}>{t("Bize yaz")}</Text>
+      <Text style={[yazi.kucuk, { marginBottom: bosluk.m }]}>
+        {t("Seçince e-posta uygulaman açılır; mesajını yazıp gönderirsin.")}
+      </Text>
+      <GeriBildirimDugmeleri
+        secenekler={[
+          { ikon: "bug-outline", konu: t("Hata bildir") },
+          { ikon: "lightbulb-on-outline", konu: t("Öneri yaz") },
+          { ikon: "hammer-screwdriver", konu: t("Proje iste") },
+        ]}
+      />
 
       {/* Görünüm */}
       <Text style={[yazi.baslik, { marginTop: bosluk.xl, marginBottom: bosluk.m }]}>{t("Görünüm")}</Text>

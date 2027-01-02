@@ -13,7 +13,7 @@ export const UYARI_MADDELERI = [
   "Projeler bilgilendirme amaçlıdır. Uygulamaya başlamadan önce her projenin güvenlik notlarını oku.",
   "Kesici aletler, sıcak tutkal, havya, kostik soda, reçine, elektrik ve şarjlı piller gibi riskli işlerde koruyucu ekipman kullan; emin değilsen bir uzmana danış.",
   "Çocuklar projeleri yalnızca yetişkin gözetiminde yapmalı; yaş önerilerine uy.",
-  "Fiyatlar mağazalardan toplanır, değişebilir ve kargo hariçtir. Satın almadan önce mağazada kontrol et.",
+  "Fiyatlar örnektir, değişebilir ve kargo hariçtir. Satın almadan önce mağazada kontrol et.",
   "Uygulamadaki bilgileri kendi sorumluluğunda uygularsın.",
 ];
 

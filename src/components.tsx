@@ -108,7 +108,7 @@ export function KategoriKart({
 // ── Proje kartı ──
 export function ProjeKart({ p, onPress, yatay }: { p: Proje; onPress: () => void; yatay?: boolean }) {
   const k = kategoriBul(p.kategoriId);
-  const { favoriMi, favoriDegistir } = useStore();
+  const { favoriMi, favoriDegistir, tamamlandiMi } = useStore();
   const fav = favoriMi(p.id);
   const mal = useFiyat().maliyet(p);
   return (
@@ -142,6 +142,9 @@ export function ProjeKart({ p, onPress, yatay }: { p: Proje; onPress: () => void
           {p.ozet}
         </Text>
         <View style={{ flexDirection: "row", gap: 6, flexWrap: "wrap" }}>
+          {tamamlandiMi(p.id) && (
+            <Rozet ikon="trophy" metin={t("Yaptım")} fg={renk.basari} bg={renk.basariAcik} />
+          )}
           {p.altin && <Rozet ikon="star" metin={t("Seçkin")} fg={renk.vurgu} bg={renk.vurguAcik} />}
           <ZorlukRozet z={p.zorluk} />
           <Rozet ikon="clock-outline" metin={sureDil(p.sure)} />

@@ -15,10 +15,15 @@ const SAYFA = 30;
 
 // "Yeni başlayanlar için": her gün farklı 5 kolay proje (hep aynı 5 proje görünmesin)
 const KOLAYLAR = PROJELER.filter((p) => p.zorluk === "Kolay");
-// Derin içeriği hazır olan seçkin projeler önce
-const SECKINLER = PROJELER.filter((p) => p.altin).sort((a, b) => Number(!!b.sikHatalar) - Number(!!a.sikHatalar));
+// Altın 40: ayrıntılı anlatımlı projeler. Hepsi listelenir, her gün farklı projeyle başlar
+const SECKINLER = PROJELER.filter((p) => p.altin);
+const gunSayisi = () => Math.floor(Date.now() / 86400000);
+function gununSeckinleri() {
+  const bas = (gunSayisi() * 3) % SECKINLER.length;
+  return [...SECKINLER.slice(bas), ...SECKINLER.slice(0, bas)];
+}
 function gununKolaylari() {
-  const gun = Math.floor(Date.now() / 86400000);
+  const gun = gunSayisi();
   const bas = (gun * 5) % KOLAYLAR.length;
   return [...KOLAYLAR, ...KOLAYLAR].slice(bas, bas + 5);
 }
@@ -36,6 +41,7 @@ export default function Kesfet() {
     setLimit(SAYFA);
   };
 
+  const [seckinler] = useState(gununSeckinleri);
   const [onecikan] = useState(gununKolaylari);
   const yeni = useMemo(() => sonEklenenler(6), []);
 
@@ -70,6 +76,23 @@ export default function Kesfet() {
         </View>
       ) : (
         <>
+          {/* Altın 40 açılışta ilk sırada */}
+          <View style={s.yatayPad}>
+            <Text style={s.seckinBaslik}>{tn("{n} seçkin proje", SECKINLER.length)}</Text>
+            <Text style={s.seckinAlt}>
+              {t("En ayrıntılı anlatımlar: adım süreleri, kontrol noktaları ve sık yapılan hatalar.")}
+            </Text>
+          </View>
+          <FlatList
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            data={seckinler}
+            keyExtractor={(p) => p.id}
+            contentContainerStyle={{ paddingHorizontal: bosluk.l, gap: bosluk.m, paddingBottom: 6 }}
+            renderItem={({ item }) => (
+              <ProjeKart yatay p={item} onPress={() => nav.navigate("Proje", { id: item.id })} />
+            )}
+          />
           <View style={s.yatayPad}>
             <Pressable
               accessibilityRole="button"
@@ -104,19 +127,6 @@ export default function Kesfet() {
             )}
           />
 
-          <View style={s.yatayPad}>
-            <Bolum baslik={t("Seçkin projeler: adım adım")} />
-          </View>
-          <FlatList
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            data={SECKINLER}
-            keyExtractor={(p) => p.id}
-            contentContainerStyle={{ paddingHorizontal: bosluk.l, gap: bosluk.m, paddingBottom: 6 }}
-            renderItem={({ item }) => (
-              <ProjeKart yatay p={item} onPress={() => nav.navigate("Proje", { id: item.id })} />
-            )}
-          />
           <View style={s.yatayPad}>
             <Bolum baslik={t("Yeni başlayanlar için")} />
           </View>
@@ -170,5 +180,7 @@ const s = stil(() => ({
     alignItems: "center",
     justifyContent: "center",
   },
+  seckinBaslik: { ...yazi.baslik, marginTop: bosluk.xl },
+  seckinAlt: { ...yazi.kucuk, marginTop: 2, marginBottom: bosluk.m },
   selam: { ...yazi.kucuk, fontSize: 14, marginBottom: 2 },
 }));

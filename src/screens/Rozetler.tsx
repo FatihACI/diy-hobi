@@ -90,7 +90,7 @@ export default function Rozetler({ navigation }: NativeStackScreenProps<RootPara
       <Text style={s.baslik}>{t("Tamamlanan projeler ({n})", { n: biten.length })}</Text>
       {biten.length === 0 ? (
         <Text style={yazi.kucuk}>
-          {t('Bir projenin Adımlar sekmesinde "Projeyi tamamladım" düğmesine dokunduğunda burada görünür.')}
+          {t("Bir projenin sayfasında 'Bu projeyi yaptım' düğmesine dokunduğunda burada görünür.")}
         </Text>
       ) : (
         <View style={{ gap: bosluk.m }}>
