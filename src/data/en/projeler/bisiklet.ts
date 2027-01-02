@@ -115,7 +115,10 @@ export const EN_BISIKLET: Record<string, ProjeCeviri> = {
         "Set the angle",
         "Leave a 1 mm gap at the rear of the pad while the front touches the rim (toe-in); it prevents squealing.",
       ],
-      ["Cable tension", "Turn the cable adjuster so the pads sit 1–2 mm from the rim."],
+      [
+        "Cable tension",
+        "Squeeze the brake arms together again and hook the cable noodle back in. Turn the cable adjuster so the pads sit 1–2 mm from the rim.",
+      ],
       [
         "Test",
         "Squeeze the brake lever; the brake should grip fully before the lever touches the handlebar. Test at low speed first.",
@@ -202,7 +205,10 @@ export const EN_BISIKLET: Record<string, ProjeCeviri> = {
       ["Check", "If the pad thickness is below 1 mm, replace them."],
       ["Remove", "Remove the wheel, pull the retaining pin and take out the pads."],
       ["Push back the pistons", "Push the pistons back straight with a plastic lever."],
-      ["Fit", "Fit the new pads with the spring, refit the pin and put the wheel back."],
+      [
+        "Fit",
+        "Fit the new pads with the spring, refit the pin and put the wheel back. Before riding, squeeze the brake lever on the handlebar several times until it turns firm; the first squeeze goes slack. If it doesn't firm up, don't ride.",
+      ],
       ["Bed in", "Bed in the pads with 20–30 controlled stops from medium speed."],
     ],
     ipuclari: ["Don't touch the pads and rotor with oily hands; braking power drops."],
@@ -220,8 +226,14 @@ export const EN_BISIKLET: Record<string, ProjeCeviri> = {
       ["Check the fluid", "Check whether the brake uses mineral oil or DOT; never mix them."],
       ["Prepare", "Remove the pads, fit the bleed block and bring the lever level."],
       ["Push", "Push fluid up from the bottom with a syringe, carrying air bubbles into the cup at the top."],
-      ["Close", "When no bubbles remain, close the screws and clean up."],
-      ["Test", "The lever should be firm and consistent; if not, repeat the process."],
+      [
+        "Close",
+        "When no bubbles remain, close the screws and clean up any spilled fluid. Remove the bleed block and refit the pads and retaining pin; put the wheel back if you removed it.",
+      ],
+      [
+        "Test",
+        "With the pads fitted, squeeze the lever several times; it should be firm and consistent. If not, don't ride; repeat the process.",
+      ],
     ],
     ipuclari: ["If it's your first time, follow the manufacturer's video guide step by step."],
     guvenlik: [
